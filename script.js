@@ -30,7 +30,7 @@
   const youLabel = document.getElementById("clock-you-label");
   const diffEl = document.getElementById("clock-diff");
 
-  if (youLabel && youTz !== MY_TZ) youLabel.textContent = `You · ${city}`;
+  if (youLabel && youTz !== MY_TZ) youLabel.textContent = `Your time · ${city}`;
 
   const tick = () => {
     const now = new Date();
@@ -49,6 +49,35 @@
   tick();
   setInterval(tick, 20000);
 
+  /* ---------- Hero: the word "voice." in each project's own typeface ---------- */
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const VOICES = [
+    { f: '"Archivo", sans-serif', c: "#f2c230", s: "normal", w: 850, x: "118%" },
+    { f: '"Libre Caslon Display", Georgia, serif', c: "#fff3e3", s: "normal", w: 400, x: "100%" },
+    { f: '"Fraunces", Georgia, serif', c: "#f2c7d3", s: "italic", w: 400, x: "100%" },
+    { f: '"Cormorant Garamond", Georgia, serif', c: "#c9a961", s: "italic", w: 500, x: "100%" },
+    { f: '"Marcellus", Georgia, serif', c: "#d6b3f2", s: "normal", w: 400, x: "100%" },
+    { f: '"Bricolage Grotesque", sans-serif', c: "#ffc93c", s: "normal", w: 800, x: "100%" },
+    { f: '"Fraunces", Georgia, serif', c: "#f08a4b", s: "normal", w: 600, x: "100%" },
+    { f: '"Plus Jakarta Sans", sans-serif', c: "#7dd3b0", s: "normal", w: 800, x: "100%" },
+  ];
+  const voice = document.getElementById("voice");
+  if (voice && !reduce) {
+    let v = 0;
+    const apply = (o) => {
+      Object.assign(voice.style, { fontFamily: o.f, color: o.c, fontStyle: o.s, fontWeight: o.w, fontStretch: o.x });
+    };
+    setInterval(() => {
+      if (document.hidden) return;
+      voice.classList.add("is-out");
+      setTimeout(() => {
+        v = (v + 1) % VOICES.length;
+        apply(VOICES[v]);
+        voice.classList.remove("is-out");
+      }, 280);
+    }, 1700);
+  }
+
   /* ---------- Shared data ---------- */
   const items = [...document.querySelectorAll(".item[data-key]")];
   const nameOf = (item) => item.querySelector("h3")?.textContent.trim() || "";
@@ -64,6 +93,18 @@
     return f;
   };
 
+  /* ---------- The page takes the theme of whatever is in the middle of the screen ---------- */
+  const themed = [document.querySelector(".hero"), ...items, document.getElementById("process"), document.getElementById("contact")];
+  const setTheme = (el) => {
+    const t = el.dataset.theme || "intro";
+    if (document.body.dataset.theme !== t) document.body.dataset.theme = t;
+  };
+  const themeObserver = new IntersectionObserver(
+    (entries) => entries.forEach((e) => e.isIntersecting && setTheme(e.target)),
+    { rootMargin: "-50% 0px -50% 0px" }
+  );
+  themed.forEach((el) => el && themeObserver.observe(el));
+
   /* ---------- Desktop: one sticky phone that follows the scroll ---------- */
   const phone = document.getElementById("phone");
   const screen = document.getElementById("phone-screen");
@@ -73,8 +114,8 @@
   const fitPhone = () => {
     if (!phone) return;
     const col = phone.parentElement.clientWidth;
-    const byHeight = (window.innerHeight - 64 - 80) / 868;
-    const byWidth = (col - 24) / 390;
+    const byHeight = (window.innerHeight - 64 - 90) / 868;
+    const byWidth = (col - 48) / 414;
     const s = Math.max(0.5, Math.min(0.9, byHeight, byWidth));
     phone.style.setProperty("--s", s.toFixed(3));
   };
@@ -92,12 +133,14 @@
   const activate = (item) => {
     if (!item || item === active) return;
     active = item;
-    items.forEach((i) => i.classList.toggle("is-active", i === item));
     const el = screenFor(item);
     screen.querySelectorAll(".is-on").forEach((n) => n.classList.remove("is-on"));
     el?.classList.add("is-on");
     if (caption) caption.textContent = nameOf(item);
-    // Warm up the next site so the switch feels instant.
+    if (!reduce) {
+      phone.classList.add("is-switching");
+      setTimeout(() => phone.classList.remove("is-switching"), 350);
+    }
     const next = items[items.indexOf(item) + 1];
     if (next) (window.requestIdleCallback || ((cb) => setTimeout(cb, 600)))(() => screenFor(next));
   };
@@ -121,13 +164,15 @@
   const closeLive = (box) => {
     box.querySelector("iframe")?.remove();
     box.querySelector(".close-live")?.remove();
+    box.classList.remove("is-live");
     box.querySelector("img")?.removeAttribute("hidden");
     const btn = box.querySelector(".try");
     if (btn) { btn.hidden = false; btn.focus(); }
   };
 
   const openLive = (box, item) => {
-    document.querySelectorAll(".item-phone iframe").forEach((f) => closeLive(f.parentElement));
+    document.querySelectorAll(".item-phone.is-live").forEach(closeLive);
+    box.classList.add("is-live");
     const scale = box.clientWidth / 390;
     const frame = makeFrame(item, Math.round(box.clientHeight / scale));
     frame.loading = "eager";
@@ -147,8 +192,7 @@
     const item = box.closest(".item");
     const key = box.dataset.poster;
     if (key === "cooperam") {
-      const priv = document.querySelector(".phone-private").cloneNode(true);
-      box.appendChild(priv);
+      box.appendChild(document.querySelector(".phone-private").cloneNode(true));
       return;
     }
     const img = new Image(585, 1266);
