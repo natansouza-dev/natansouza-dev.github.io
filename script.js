@@ -354,51 +354,45 @@
     counters.forEach((c) => io.observe(c));
   }
 
-  /* ================= Contact: a conversation that writes itself ================= */
-  const chatBody = $("chat-body");
-  const typingEl = $("chat-typing");
-  const SCRIPT = [
-    { who: "me", text: "Hi Natan! I saw your portfolio." },
-    { who: "me", text: "I run a small business and our website feels old. Can you help?" },
-    { who: "nat", text: "Hi! Yes, happily. Tell me what you do and who your customers are." },
-    { who: "nat", text: "I'll send you a clear quote within 24 hours." },
-  ];
-  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-  const stamp = () => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit" }).format(new Date());
-  const addMsg = (who, html) => {
-    const m = document.createElement("div");
-    m.className = `msg ${who}`;
-    m.innerHTML = html;
-    chatBody.appendChild(m);
-    while (chatBody.children.length > 5) chatBody.firstChild.remove();
-    return m;
-  };
-  const playChat = async () => {
-    chatBody.innerHTML = "";
-    for (const line of SCRIPT) {
-      if (line.who === "me") {
-        for (let i = 1; i <= line.text.length; i++) { typingEl.textContent = line.text.slice(0, i); await wait(28); }
-        await wait(250);
-        typingEl.textContent = "Message";
-        addMsg("me", `${line.text}<small>${stamp()}</small>`);
-        await wait(700);
-      } else {
-        const t = addMsg("nat typing", "<i></i><i></i><i></i>");
-        await wait(1300);
-        t.remove();
-        addMsg("nat", `${line.text}<small>${stamp()}</small>`);
-        await wait(900);
-      }
-    }
-  };
-  if (chatBody) {
-    if (reduce) SCRIPT.forEach((l) => addMsg(l.who, `${l.text}<small>${stamp()}</small>`));
-    else {
-      let played = false;
-      new IntersectionObserver(([e]) => {
-        if (e.isIntersecting && !played) { played = true; playChat(); }
-      }, { threshold: 0.4 }).observe($("chat"));
-    }
+  /* ================= Process: the browser builds the site as you scroll ================= */
+  const track = $("pr-track");
+  if (track) {
+    const stepsLi = [...document.querySelectorAll("#pr-steps li")];
+    const screens = [...document.querySelectorAll(".scr")];
+    const urls = ["notes.txt", "brand-identity.png", "index.html", "yourbusiness.com"];
+    const fill = $("pr-fill");
+    let shown = -1;
+    const onScroll = () => {
+      const r = track.getBoundingClientRect();
+      const total = r.height - innerHeight;
+      const p = Math.min(1, Math.max(0, -r.top / total));
+      fill.parentElement.style.setProperty("--p", p.toFixed(3));
+      const s = Math.min(3, Math.floor(p * 4 * 0.999));
+      if (s === shown) return;
+      shown = s;
+      stepsLi.forEach((li, i) => li.classList.toggle("is-on", i === s));
+      screens.forEach((sc, i) => sc.classList.toggle("is-on", i === s));
+      $("br-url").textContent = urls[s];
+    };
+    addEventListener("scroll", onScroll, { passive: true });
+    addEventListener("resize", onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ================= Manifesto: templates flip into real identities ================= */
+  const mf = document.querySelector(".manifesto");
+  if (mf) {
+    const flips = [...mf.querySelectorAll(".flip")];
+    flips.forEach((f, i) => {
+      f.style.setProperty("--i", i);
+      f.addEventListener("click", () => f.classList.toggle("is-tpl"));
+      f.addEventListener("mouseenter", (e) => e.pointerType !== "touch" && f.classList.add("is-tpl"));
+      f.addEventListener("mouseleave", () => f.classList.remove("is-tpl"));
+    });
+    if (reduce) mf.classList.add("is-in");
+    else new IntersectionObserver(([e], o) => {
+      if (e.isIntersecting) { mf.classList.add("is-in"); o.disconnect(); }
+    }, { threshold: 0.25 }).observe(mf);
   }
 
   /* ================= Clocks ================= */
@@ -410,7 +404,14 @@
     const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" }).formatToParts(now).map((x) => [x.type, x.value]));
     return Math.round((Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - now.getTime()) / 60000);
   };
-  if (youTz !== MY_TZ) $("clock-you-label").textContent = `You · ${youTz.split("/").pop().replace(/_/g, " ")}`;
+  const youCity = youTz.split("/").pop().replace(/_/g, " ");
+  const CODES = { London: "LON", "New York": "NYC", "Los Angeles": "LAX", Chicago: "CHI", Toronto: "YTO", Vancouver: "YVR", Sydney: "SYD", Melbourne: "MEL", Lisbon: "LIS", Paris: "PAR", Berlin: "BER", Dublin: "DUB", Madrid: "MAD", Amsterdam: "AMS", "Sao Paulo": "SAO", Cuiaba: "CGB", Denver: "DEN", Phoenix: "PHX", Auckland: "AKL", Zurich: "ZRH", Rome: "ROM" };
+  if (youTz !== MY_TZ && $("tk-code")) {
+    $("tk-code").textContent = CODES[youCity] || youCity.slice(0, 3).toUpperCase();
+    $("clock-you-label").textContent = youCity;
+  } else if ($("tk-code")) {
+    $("clock-you-label").textContent = "Your city";
+  }
   const hands = (face, tz) => {
     if (!face) return;
     const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", hour: "numeric", minute: "numeric", second: "numeric" }).formatToParts(new Date()).map((x) => [x.type, +x.value]));
