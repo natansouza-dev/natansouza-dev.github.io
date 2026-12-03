@@ -25,6 +25,8 @@
   const ring = $("ring");
   const scene = $("scene");
   ring.style.setProperty("--step", `${STEP}deg`);
+  // keep the same gap between phones whatever the number of projects
+  scene.style.setProperty("--r", `calc(var(--pw) * ${(0.528 / Math.sin(Math.PI / N)).toFixed(3)})`);
   const cards = projects.map((p, i) => {
     const b = document.createElement("button");
     b.type = "button";
@@ -209,7 +211,7 @@
   };
 
   const openLive = (p) => {
-    if (!p.src) { window.open(p.site, "_blank", "noopener"); return; }
+    if (!p.src) { if (p.site) window.open(p.site, "_blank", "noopener"); return; }
     stopAuto();
     lastFocus = document.activeElement;
     liveScreen.innerHTML = "";
@@ -262,6 +264,8 @@
     ['"Bricolage Grotesque", sans-serif', "#a62c50", "normal", 800, "100%"],
     ['"Fraunces", Georgia, serif', "#a8461a", "normal", 600, "100%"],
     ['"Montserrat", sans-serif', "#08154c", "normal", 800, "100%"],
+    ['"Montserrat", sans-serif', "#0b6f7d", "normal", 400, "100%"],
+    ['"Plus Jakarta Sans", sans-serif', "#1e7a3e", "normal", 800, "100%"],
   ];
   const voice = $("voice");
   if (voice && !reduce) {

@@ -19,6 +19,8 @@
 
 /* Themes, taken from each project's own stylesheet */
 [data-theme="cooperam"] { --bg:#08154c; --bg2:#1a2f9a; --fg:#f4f1e8; --soft:rgba(244,241,232,.74); --line:rgba(244,241,232,.2); --accent:#ffd84d; --on-accent:#08154c; --name-font:"Montserrat",var(--display); --name-style:normal; --name-weight:800; --name-case:uppercase; --name-track:.02em; }
+[data-theme="paladsys"] { --bg:#030d15; --bg2:#0b3a46; --fg:#f2f2f2; --soft:#b9c3c9; --line:rgba(242,242,242,.16); --accent:#1fb8cc; --on-accent:#030d15; --name-font:"Montserrat",var(--display); --name-style:normal; --name-weight:400; --name-case:lowercase; --name-track:-.03em; }
+[data-theme="alma"]     { --bg:#1e7a3e; --bg2:#2f9a55; --fg:#ffffff; --soft:#dcefe2; --line:rgba(255,255,255,.22); --accent:#f2c230; --on-accent:#123d20; --name-font:"Plus Jakarta Sans",var(--display); --name-style:normal; --name-weight:800; --name-case:none; --name-track:-.04em; }
 [data-theme="munal"]    { --bg:#fff3e3; --bg2:#f6dcb8; --fg:#092a65; --soft:#3f4a66; --line:rgba(9,42,101,.2); --accent:#092a65; --on-accent:#fff3e3; --name-font:"Libre Caslon Display",Georgia,serif; --name-style:normal; --name-weight:400; --name-case:none; --name-track:-.01em; }
 [data-theme="vanilla"]  { --bg:#f3ebe2; --bg2:#f2c7d3; --fg:#3a2419; --soft:#5e4c43; --line:rgba(58,36,25,.18); --accent:#b84d6d; --on-accent:#fff; --name-font:"Fraunces",Georgia,serif; --name-style:italic; --name-weight:400; --name-case:none; --name-track:-.02em; }
 [data-theme="ostuni"]   { --bg:#1c283a; --bg2:#2c3d58; --fg:#f8f4ec; --soft:#c9cdd4; --line:rgba(201,169,97,.35); --accent:#c9a961; --on-accent:#1c283a; --name-font:"Cormorant Garamond",Georgia,serif; --name-style:italic; --name-weight:500; --name-case:none; --name-track:0; }
@@ -346,6 +348,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
 .proof li { border-top: 2px solid var(--ink); padding-top: .7rem; }
 .proof strong { display: block; font-size: clamp(2.6rem, 9vw, 3.6rem); font-weight: 900; font-stretch: 122%; letter-spacing: -.05em; line-height: 1; font-variant-numeric: tabular-nums; }
 .proof span { display: block; margin-top: .3rem; font: .74rem/1.4 var(--mono); color: #4a463e; }
+.soon { display: inline-flex; align-items: center; padding: .7rem 1.1rem; border-radius: 999px; border: 1.5px dashed var(--line); color: var(--soft); font: 500 .8rem var(--mono); }
 .proof-note { margin-top: 1.2rem; font: .72rem var(--mono); color: #5c574c; }
 /* phones: the fan comes right after the words, the numbers after the fan */
 @media (max-width: 999px) {
@@ -355,7 +358,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
   .fan-wrap { order: 1; margin-bottom: .5rem; }
 }
 
-.fan-wrap { --ch: 300px; --cw: 100px; --step: 8deg; position: relative; height: calc(var(--ch) + 2.5rem); margin-top: 2.5rem; }
+.fan-wrap { --ch: 300px; --cw: 96px; --step: 6.6deg; position: relative; height: calc(var(--ch) + 2.5rem); margin-top: 2.5rem; }
 .fan { list-style: none; margin: 0; padding: 0; position: absolute; left: 50%; bottom: 1.2rem; width: 0; height: 0; }
 .chip {
   position: absolute; left: calc(var(--cw) / -2); bottom: 0; width: var(--cw); height: var(--ch);
@@ -363,7 +366,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
   border: 1px solid rgba(0,0,0,.1); border-radius: 14px; cursor: pointer; font: inherit;
   background: var(--bg); color: var(--fg); box-shadow: 0 12px 30px -14px rgba(0,0,0,.45);
   transform-origin: 50% calc(100% - 18px);
-  transform: rotate(calc((var(--i) - 3.5) * var(--step) * var(--open, 0))) translateY(var(--lift, 0));
+  transform: rotate(calc((var(--i) - 4.5) * var(--step) * var(--open, 0))) translateY(var(--lift, 0));
   transition: transform .9s var(--ease) calc(var(--i) * 60ms), box-shadow .3s;
 }
 .manifesto.is-in .chip { --open: 1; }
@@ -427,7 +430,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
 @media (min-width: 700px) {
   .pr-row { grid-template-columns: repeat(2, 1fr); gap: 3.5rem 2rem; }
   .proof { grid-template-columns: repeat(4, 1fr); }
-  .fan-wrap { --ch: 420px; --cw: 140px; --step: 10deg; }
+  .fan-wrap { --ch: 420px; --cw: 132px; --step: 8.4deg; }
   .c-aa { font-size: 3.6rem; }
   .c-name { font-size: .7rem; }
   .postcard { grid-template-columns: 1fr 1fr; gap: 0; padding: 3rem; }
@@ -445,7 +448,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
   .manifesto { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: end; gap: 2rem; padding-bottom: 0; }
   .mf-copy { padding-bottom: 5rem; }
   .mf-title { font-size: clamp(2.8rem, 4.6vw, 4.6rem); max-width: 14ch; }
-  .fan-wrap { --ch: 520px; --cw: 160px; --step: 11deg; height: 640px; margin: 0; }
+  .fan-wrap { --ch: 520px; --cw: 150px; --step: 9deg; height: 640px; margin: 0; }
   .c-aa { font-size: 4.2rem; }
 }
 
