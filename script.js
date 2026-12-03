@@ -1,232 +1,264 @@
-// Natan Souza portfolio: clocks, sticky live phone (desktop), tap-to-try previews (mobile).
+// Natan Souza portfolio v3: the wheel, the live view, the clocks.
 (() => {
   "use strict";
 
-  const MY_TZ = "America/Cuiaba";
-  const desktop = window.matchMedia("(min-width: 1000px)");
-
-  /* ---------- Clocks ---------- */
-  const fmt = (tz) =>
-    new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: tz });
-
-  // Minutes east of UTC for a time zone, at the current moment.
-  const offsetMinutes = (tz) => {
-    const now = new Date();
-    const parts = Object.fromEntries(
-      new Intl.DateTimeFormat("en-US", {
-        timeZone: tz, hourCycle: "h23",
-        year: "numeric", month: "2-digit", day: "2-digit",
-        hour: "2-digit", minute: "2-digit", second: "2-digit",
-      }).formatToParts(now).map((p) => [p.type, p.value])
-    );
-    const asUtc = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute, parts.second);
-    return Math.round((asUtc - now.getTime()) / 60000);
-  };
-
-  const youTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
-  const city = youTz.split("/").pop().replace(/_/g, " ");
-  const meEl = document.getElementById("clock-me");
-  const youEl = document.getElementById("clock-you");
-  const youLabel = document.getElementById("clock-you-label");
-  const diffEl = document.getElementById("clock-diff");
-
-  if (youLabel && youTz !== MY_TZ) youLabel.textContent = `Your time · ${city}`;
-
-  const tick = () => {
-    const now = new Date();
-    if (meEl) meEl.textContent = fmt(MY_TZ).format(now);
-    if (youEl) youEl.textContent = fmt(youTz).format(now);
-    if (diffEl) {
-      const diff = (offsetMinutes(youTz) - offsetMinutes(MY_TZ)) / 60;
-      if (diff === 0) diffEl.textContent = "Same time";
-      else {
-        const h = Math.abs(diff);
-        const label = Number.isInteger(h) ? h : h.toFixed(1);
-        diffEl.textContent = `${label}h ${diff > 0 ? "ahead" : "behind"}`;
-      }
-    }
-  };
-  tick();
-  setInterval(tick, 20000);
-
-  /* ---------- Hero: the word "voice." in each project's own typeface ---------- */
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = (id) => document.getElementById(id);
+
+  /* ================= Data from the project list ================= */
+  const list = [...document.querySelectorAll("#projects > li")];
+  const projects = list.map((li) => ({
+    li,
+    key: li.dataset.key,
+    theme: li.dataset.theme,
+    poster: li.dataset.poster,
+    src: li.dataset.src || null,
+    site: li.dataset.site || li.dataset.src,
+    isPrivate: li.hasAttribute("data-private"),
+    scores: li.dataset.scores ? li.dataset.scores.split(",").map(Number) : null,
+    name: li.querySelector(".p-name").textContent.trim(),
+  }));
+  const N = projects.length;
+  const STEP = 360 / N;
+
+  /* ================= Build the ring ================= */
+  const ring = $("ring");
+  const scene = $("scene");
+  ring.style.setProperty("--step", `${STEP}deg`);
+  const cards = projects.map((p, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "card";
+    b.style.setProperty("--i", i);
+    b.setAttribute("aria-label", `${String(i + 1).padStart(2, "0")} ${p.name}`);
+    b.innerHTML = `<span class="card-frame"><img src="${p.poster}" alt="" width="464" height="1004" ${i === 0 ? 'fetchpriority="high"' : ""} decoding="async"></span><span class="card-label" aria-hidden="true">${String(i + 1).padStart(2, "0")} ${p.name}</span>`;
+    b.addEventListener("click", () => {
+      if (moved) return;
+      if (i === current) openLive(p);
+      else goTo(nearest(i));
+    });
+    ring.appendChild(b);
+    return b;
+  });
+
+  /* ================= State ================= */
+  let pos = 0;            // unbounded position so the ring always takes the short way round
+  let current = 0;        // 0..N-1
+  const mod = (n) => ((n % N) + N) % N;
+  const nearest = (i) => {
+    // the unbounded position for index i closest to the current one
+    const d = mod(i - current);
+    return pos + (d > N / 2 ? d - N : d);
+  };
+
+  const info = $("info");
+  const count = $("count");
+  const marquee = $("marquee");
+
+  const renderInfo = (p) => {
+    const li = p.li;
+    const scores = p.scores
+      ? `<p class="p-scores" aria-label="Google Lighthouse mobile scores">${["Speed", "Accessibility", "Best practices"]
+          .map((l, k) => `<span><b style="--v:${p.scores[k]}">${p.scores[k]}</b>${l}</span>`).join("")}</p>`
+      : "";
+    info.innerHTML =
+      li.querySelector(".p-meta").outerHTML +
+      `<h2 class="p-name">${p.name}</h2>` +
+      li.querySelector(".p-text").outerHTML +
+      scores +
+      `<p class="p-links">${p.src ? `<button type="button" class="try">Try it live</button>` : ""}${li.querySelector(".p-links").innerHTML}</p>`;
+    info.querySelector(".try")?.addEventListener("click", () => openLive(p));
+  };
+
+  const renderMarquee = (p) => {
+    const one = `<span>${p.name}</span>`;
+    const apply = () => { marquee.innerHTML = one.repeat(8); marquee.classList.remove("is-swapping"); };
+    if (reduce || !marquee.innerHTML) return apply();
+    marquee.classList.add("is-swapping");
+    setTimeout(apply, 300);
+  };
+
+  const goTo = (newPos, { silent } = {}) => {
+    pos = newPos;
+    current = mod(pos);
+    ring.style.setProperty("--rot", `${-pos * STEP}deg`);
+    cards.forEach((c, i) => {
+      c.classList.toggle("is-front", i === current);
+      c.tabIndex = i === current ? 0 : -1;
+    });
+    const p = projects[current];
+    document.body.dataset.theme = p.theme;
+    count.textContent = `${String(current + 1).padStart(2, "0")} / ${String(N).padStart(2, "0")}`;
+    renderInfo(p);
+    renderMarquee(p);
+    if (!silent) stopAuto();
+  };
+
+  $("prev").addEventListener("click", () => goTo(pos - 1));
+  $("next").addEventListener("click", () => goTo(pos + 1));
+  scene.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { e.preventDefault(); goTo(pos + 1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); goTo(pos - 1); }
+    if (e.key === "Enter" && e.target === scene) openLive(projects[current]);
+  });
+
+  /* ================= Drag / swipe ================= */
+  let startX = null, startPos = 0, moved = false;
+  const pxPerStep = () => Math.max(150, scene.clientWidth / 3);
+  scene.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    startX = e.clientX; startPos = pos; moved = false;
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (startX === null) return;
+    const dx = e.clientX - startX;
+    if (!moved && Math.abs(dx) < 8) return;
+    if (!moved) { moved = true; ring.classList.add("is-dragging"); stopAuto(); }
+    ring.style.setProperty("--rot", `${-(startPos - dx / pxPerStep()) * STEP}deg`);
+  });
+  const endDrag = (e) => {
+    if (startX === null) return;
+    const dx = (e.clientX ?? startX) - startX;
+    startX = null;
+    ring.classList.remove("is-dragging");
+    if (moved) {
+      // a short flick always turns one step; a long drag can turn several
+      const steps = dx / pxPerStep();
+      const turn = Math.abs(steps) < 1 ? Math.sign(steps) : Math.round(steps);
+      goTo(startPos - turn);
+    }
+    setTimeout(() => (moved = false), 0);
+  };
+  window.addEventListener("pointerup", endDrag);
+  window.addEventListener("pointercancel", endDrag);
+
+  /* ================= Auto-turn until the visitor takes over ================= */
+  let auto = null;
+  const startAuto = () => {
+    if (reduce) return;
+    auto = setInterval(() => {
+      if (document.hidden || !$("live").hidden) return;
+      const r = scene.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      goTo(pos + 1, { silent: true });
+    }, 4200);
+  };
+  const stopAuto = () => { clearInterval(auto); auto = null; };
+  ["pointerenter", "focusin"].forEach((ev) => $("work").addEventListener(ev, stopAuto, { once: true }));
+
+  /* ================= Intro: the ring spins into place ================= */
+  goTo(0, { silent: true });
+  if (!reduce) {
+    ring.classList.add("is-intro");
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      ring.style.transition = "transform 1.8s cubic-bezier(.16,.84,.2,1)";
+      ring.classList.remove("is-intro");
+      setTimeout(() => (ring.style.transition = ""), 1900);
+    }));
+  }
+  startAuto();
+
+  /* ================= Live view ================= */
+  const live = $("live");
+  const liveDevice = $("live-device");
+  const liveScreen = $("live-screen");
+  let lastFocus = null;
+
+  const fitLive = () => {
+    const desk = innerWidth >= 1000;
+    const h = innerHeight - (desk ? 64 : 150);
+    const w = desk ? innerWidth * 0.45 : innerWidth - 32;
+    const s = Math.min(1, h / 864, w / 410);
+    liveDevice.style.setProperty("--s", s.toFixed(3));
+  };
+
+  const openLive = (p) => {
+    if (!p.src) { window.open(p.site, "_blank", "noopener"); return; }
+    stopAuto();
+    lastFocus = document.activeElement;
+    liveScreen.innerHTML = "";
+    const f = document.createElement("iframe");
+    f.src = p.src;
+    f.title = `${p.name}, live website`;
+    liveScreen.appendChild(f);
+    $("live-name").textContent = p.name;
+    $("live-open").href = p.src;
+    $("live-open-m").href = p.src;
+    fitLive();
+    live.hidden = false;
+    document.body.style.overflow = "hidden";
+    $("live-x").focus();
+  };
+  const closeLive = () => {
+    live.hidden = true;
+    liveScreen.innerHTML = "";
+    document.body.style.overflow = "";
+    lastFocus?.focus?.();
+  };
+  $("live-x").addEventListener("click", closeLive);
+  $("live-close").addEventListener("click", closeLive);
+  live.addEventListener("click", (e) => { if (e.target === live) closeLive(); });
+  document.addEventListener("keydown", (e) => {
+    if (live.hidden) return;
+    if (e.key === "Escape") closeLive();
+    if (e.key === "Tab") {
+      // keep focus inside the dialog
+      const f = [...live.querySelectorAll("a[href], button, iframe")].filter((el) => el.offsetParent !== null);
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  window.addEventListener("resize", () => !live.hidden && fitLive(), { passive: true });
+
+  /* ================= Header turns solid after the wheel ================= */
+  const top = document.querySelector(".top");
+  new IntersectionObserver(([e]) => top.classList.toggle("is-solid", !e.isIntersecting), { rootMargin: "-60px 0px 0px 0px" })
+    .observe($("work"));
+
+  /* ================= "voice." in each project's typeface ================= */
   const VOICES = [
-    { f: '"Archivo", sans-serif', c: "#f2c230", s: "normal", w: 850, x: "118%" },
-    { f: '"Libre Caslon Display", Georgia, serif', c: "#fff3e3", s: "normal", w: 400, x: "100%" },
-    { f: '"Fraunces", Georgia, serif', c: "#f2c7d3", s: "italic", w: 400, x: "100%" },
-    { f: '"Cormorant Garamond", Georgia, serif', c: "#c9a961", s: "italic", w: 500, x: "100%" },
-    { f: '"Marcellus", Georgia, serif', c: "#d6b3f2", s: "normal", w: 400, x: "100%" },
-    { f: '"Bricolage Grotesque", sans-serif', c: "#ffc93c", s: "normal", w: 800, x: "100%" },
-    { f: '"Fraunces", Georgia, serif', c: "#f08a4b", s: "normal", w: 600, x: "100%" },
-    { f: '"Plus Jakarta Sans", sans-serif', c: "#7dd3b0", s: "normal", w: 800, x: "100%" },
+    ['"Archivo", sans-serif', "#f2c230", "normal", 850, "118%"],
+    ['"Libre Caslon Display", Georgia, serif', "#fff3e3", "normal", 400, "100%"],
+    ['"Fraunces", Georgia, serif', "#f2c7d3", "italic", 400, "100%"],
+    ['"Cormorant Garamond", Georgia, serif', "#c9a961", "italic", 500, "100%"],
+    ['"Marcellus", Georgia, serif', "#d6b3f2", "normal", 400, "100%"],
+    ['"Bricolage Grotesque", sans-serif', "#ffc93c", "normal", 800, "100%"],
+    ['"Fraunces", Georgia, serif', "#f08a4b", "normal", 600, "100%"],
+    ['"Montserrat", sans-serif', "#ffd84d", "normal", 800, "100%"],
   ];
-  const voice = document.getElementById("voice");
+  const voice = $("voice");
   if (voice && !reduce) {
     let v = 0;
-    const apply = (o) => {
-      Object.assign(voice.style, { fontFamily: o.f, color: o.c, fontStyle: o.s, fontWeight: o.w, fontStretch: o.x });
-    };
     setInterval(() => {
       if (document.hidden) return;
       voice.classList.add("is-out");
       setTimeout(() => {
         v = (v + 1) % VOICES.length;
-        apply(VOICES[v]);
+        const [f, c, s, w, x] = VOICES[v];
+        Object.assign(voice.style, { fontFamily: f, color: c, fontStyle: s, fontWeight: w, fontStretch: x });
         voice.classList.remove("is-out");
-      }, 280);
-    }, 1700);
+      }, 250);
+    }, 1600);
   }
 
-  /* ---------- Shared data ---------- */
-  const items = [...document.querySelectorAll(".item[data-key]")];
-  const nameOf = (item) => item.querySelector("h3")?.textContent.trim() || "";
-
-  const makeFrame = (item, height) => {
-    const f = document.createElement("iframe");
-    f.src = item.dataset.src;
-    f.title = `${nameOf(item)}, live website`;
-    f.loading = "lazy";
-    f.width = 390;
-    f.height = height;
-    f.dataset.for = item.dataset.key;
-    return f;
+  /* ================= Clocks ================= */
+  const MY_TZ = "America/Cuiaba";
+  const youTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+  const fmt = (tz) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: tz });
+  const offset = (tz) => {
+    const now = new Date();
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" }).formatToParts(now).map((x) => [x.type, x.value]));
+    return Math.round((Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - now.getTime()) / 60000);
   };
-
-  /* ---------- The page takes the theme of whatever is in the middle of the screen ---------- */
-  const themed = [document.querySelector(".hero"), ...items, document.getElementById("process"), document.getElementById("contact")];
-  const setTheme = (el) => {
-    const t = el.dataset.theme || "intro";
-    if (document.body.dataset.theme !== t) document.body.dataset.theme = t;
+  if (youTz !== MY_TZ) $("clock-you-label").textContent = `Your time · ${youTz.split("/").pop().replace(/_/g, " ")}`;
+  const tick = () => {
+    const now = new Date();
+    $("clock-me").textContent = fmt(MY_TZ).format(now);
+    $("clock-you").textContent = fmt(youTz).format(now);
+    const d = (offset(youTz) - offset(MY_TZ)) / 60;
+    $("clock-diff").textContent = d === 0 ? "Same time" : `${Math.abs(d)}h ${d > 0 ? "ahead" : "behind"}`;
   };
-  const themeObserver = new IntersectionObserver(
-    (entries) => entries.forEach((e) => e.isIntersecting && setTheme(e.target)),
-    { rootMargin: "-50% 0px -50% 0px" }
-  );
-  themed.forEach((el) => el && themeObserver.observe(el));
-
-  /* ---------- Desktop: one sticky phone that follows the scroll ---------- */
-  const phone = document.getElementById("phone");
-  const screen = document.getElementById("phone-screen");
-  const caption = document.getElementById("phone-name");
-  let active = null;
-
-  const fitPhone = () => {
-    if (!phone) return;
-    const col = phone.parentElement.clientWidth;
-    const byHeight = (window.innerHeight - 64 - 90) / 868;
-    const byWidth = (col - 48) / 414;
-    const s = Math.max(0.5, Math.min(0.9, byHeight, byWidth));
-    phone.style.setProperty("--s", s.toFixed(3));
-  };
-
-  const screenFor = (item) => {
-    let el = screen.querySelector(`[data-for="${item.dataset.key}"]`);
-    if (!el && item.dataset.src) {
-      el = makeFrame(item, 844);
-      el.loading = "eager";
-      screen.appendChild(el);
-    }
-    return el;
-  };
-
-  const activate = (item) => {
-    if (!item || item === active) return;
-    active = item;
-    const el = screenFor(item);
-    screen.querySelectorAll(".is-on").forEach((n) => n.classList.remove("is-on"));
-    el?.classList.add("is-on");
-    if (caption) caption.textContent = nameOf(item);
-    if (!reduce) {
-      phone.classList.add("is-switching");
-      setTimeout(() => phone.classList.remove("is-switching"), 350);
-    }
-    const next = items[items.indexOf(item) + 1];
-    if (next) (window.requestIdleCallback || ((cb) => setTimeout(cb, 600)))(() => screenFor(next));
-  };
-
-  let observer = null;
-  const startDesktop = () => {
-    fitPhone();
-    activate(items[0]);
-    observer = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && activate(e.target)),
-      { rootMargin: "-45% 0px -45% 0px" }
-    );
-    items.forEach((i) => observer.observe(i));
-  };
-  const stopDesktop = () => {
-    observer?.disconnect();
-    observer = null;
-  };
-
-  /* ---------- Mobile: poster, then "Try it live" ---------- */
-  const closeLive = (box) => {
-    box.querySelector("iframe")?.remove();
-    box.querySelector(".close-live")?.remove();
-    box.classList.remove("is-live");
-    box.querySelector("img")?.removeAttribute("hidden");
-    const btn = box.querySelector(".try");
-    if (btn) { btn.hidden = false; btn.focus(); }
-  };
-
-  const openLive = (box, item) => {
-    document.querySelectorAll(".item-phone.is-live").forEach(closeLive);
-    box.classList.add("is-live");
-    const scale = box.clientWidth / 390;
-    const frame = makeFrame(item, Math.round(box.clientHeight / scale));
-    frame.loading = "eager";
-    frame.style.transform = `scale(${scale})`;
-    box.querySelector("img")?.setAttribute("hidden", "");
-    box.querySelector(".try").hidden = true;
-    const close = document.createElement("button");
-    close.type = "button";
-    close.className = "close-live";
-    close.textContent = "Close";
-    close.setAttribute("aria-label", `Close: ${nameOf(item)} preview`);
-    close.addEventListener("click", () => closeLive(box));
-    box.append(frame, close);
-  };
-
-  document.querySelectorAll(".item-phone").forEach((box) => {
-    const item = box.closest(".item");
-    const key = box.dataset.poster;
-    if (key === "cooperam") {
-      box.appendChild(document.querySelector(".phone-private").cloneNode(true));
-      return;
-    }
-    const img = new Image(585, 1266);
-    img.src = `img/work/${key}.jpg`;
-    img.alt = `${nameOf(item)} website on a phone`;
-    img.loading = "lazy";
-    img.decoding = "async";
-    box.appendChild(img);
-    if (item.dataset.src) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "try";
-      btn.textContent = "Try it live";
-      btn.setAttribute("aria-label", `Try it live: ${nameOf(item)}`);
-      btn.addEventListener("click", () => openLive(box, item));
-      box.appendChild(btn);
-    }
-  });
-
-  /* ---------- Mode switching ---------- */
-  const onMode = () => (desktop.matches ? startDesktop() : stopDesktop());
-  desktop.addEventListener("change", onMode);
-  window.addEventListener("resize", () => desktop.matches && fitPhone(), { passive: true });
-  onMode();
-
-  /* ---------- Copy email ---------- */
-  const copyBtn = document.getElementById("copy-email");
-  const status = document.getElementById("copy-status");
-  copyBtn?.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(copyBtn.dataset.email);
-      status.textContent = "Email copied.";
-    } catch {
-      status.textContent = copyBtn.dataset.email;
-    }
-  });
+  tick();
+  setInterval(tick, 20000);
 })();
