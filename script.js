@@ -254,14 +254,14 @@
 
   /* ================= "voice." in each project's typeface ================= */
   const VOICES = [
-    ['"Archivo", sans-serif', "#f2c230", "normal", 850, "118%"],
-    ['"Libre Caslon Display", Georgia, serif', "#fff3e3", "normal", 400, "100%"],
-    ['"Fraunces", Georgia, serif', "#f2c7d3", "italic", 400, "100%"],
-    ['"Cormorant Garamond", Georgia, serif', "#c9a961", "italic", 500, "100%"],
-    ['"Marcellus", Georgia, serif', "#d6b3f2", "normal", 400, "100%"],
-    ['"Bricolage Grotesque", sans-serif', "#ffc93c", "normal", 800, "100%"],
-    ['"Fraunces", Georgia, serif', "#f08a4b", "normal", 600, "100%"],
-    ['"Montserrat", sans-serif', "#ffd84d", "normal", 800, "100%"],
+    ['"Archivo", sans-serif', "#7a5a00", "normal", 850, "118%"],
+    ['"Libre Caslon Display", Georgia, serif', "#092a65", "normal", 400, "100%"],
+    ['"Fraunces", Georgia, serif', "#a5405f", "italic", 400, "100%"],
+    ['"Cormorant Garamond", Georgia, serif', "#1c283a", "italic", 500, "100%"],
+    ['"Marcellus", Georgia, serif', "#173a2f", "normal", 400, "100%"],
+    ['"Bricolage Grotesque", sans-serif', "#a62c50", "normal", 800, "100%"],
+    ['"Fraunces", Georgia, serif', "#a8461a", "normal", 600, "100%"],
+    ['"Montserrat", sans-serif', "#08154c", "normal", 800, "100%"],
   ];
   const voice = $("voice");
   if (voice && !reduce) {
@@ -354,80 +354,45 @@
     counters.forEach((c) => io.observe(c));
   }
 
-  /* ================= Process: the browser builds the site as you scroll ================= */
-  const track = $("pr-track");
-  if (track) {
-    const stepsLi = [...document.querySelectorAll("#pr-steps li")];
-    const screens = [...document.querySelectorAll(".scr")];
-    const urls = ["notes.txt", "brand-identity.png", "index.html", "yourbusiness.com"];
-    const fill = $("pr-fill");
-    let shown = -1;
-    const onScroll = () => {
-      const r = track.getBoundingClientRect();
-      const total = r.height - innerHeight;
-      const p = Math.min(1, Math.max(0, -r.top / total));
-      fill.parentElement.style.setProperty("--p", p.toFixed(3));
-      const s = Math.min(3, Math.floor(p * 4 * 0.999));
-      if (s === shown) return;
-      shown = s;
-      stepsLi.forEach((li, i) => li.classList.toggle("is-on", i === s));
-      screens.forEach((sc, i) => sc.classList.toggle("is-on", i === s));
-      $("br-url").textContent = urls[s];
+  /* ================= Process: the giant numbers fill up one by one ================= */
+  const prRow = $("pr-row");
+  if (prRow) {
+    const steps = [...prRow.querySelectorAll(".pr-step")];
+    const setOn = (k) => steps.forEach((s, i) => s.classList.toggle("is-on", i === k));
+    const wide = matchMedia("(min-width: 1000px)");
+    let cur = 0, timer = null, visible = false, paused = false;
+    const cycle = () => {
+      clearInterval(timer);
+      if (!wide.matches || !visible || reduce) return;
+      timer = setInterval(() => { if (!paused && !document.hidden) setOn(cur = (cur + 1) % steps.length); }, 2600);
     };
-    addEventListener("scroll", onScroll, { passive: true });
-    addEventListener("resize", onScroll, { passive: true });
-    onScroll();
-  }
-
-  /* ================= Manifesto: templates flip into real identities ================= */
-  const mf = document.querySelector(".manifesto");
-  if (mf) {
-    const flips = [...mf.querySelectorAll(".flip")];
-    flips.forEach((f, i) => {
-      f.style.setProperty("--i", i);
-      f.addEventListener("click", () => f.classList.toggle("is-tpl"));
-      f.addEventListener("mouseenter", (e) => e.pointerType !== "touch" && f.classList.add("is-tpl"));
-      f.addEventListener("mouseleave", () => f.classList.remove("is-tpl"));
+    // Desktop: all four columns are on screen, so they take turns; hover picks one.
+    steps.forEach((s, i) => {
+      s.addEventListener("mouseenter", () => { if (wide.matches) { paused = true; setOn(cur = i); } });
+      s.addEventListener("mouseleave", () => { paused = false; });
     });
-    if (reduce) mf.classList.add("is-in");
-    else new IntersectionObserver(([e], o) => {
-      if (e.isIntersecting) { mf.classList.add("is-in"); o.disconnect(); }
-    }, { threshold: 0.25 }).observe(mf);
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; cycle(); }, { threshold: 0.3 }).observe(prRow);
+    // Phones and tablets: the number in the middle of the screen fills as you scroll.
+    const mid = new IntersectionObserver((entries) => {
+      if (wide.matches) return;
+      entries.forEach((e) => { if (e.isIntersecting) setOn(cur = steps.indexOf(e.target)); });
+    }, { rootMargin: "-40% 0px -40% 0px" });
+    steps.forEach((s) => mid.observe(s));
+    wide.addEventListener("change", cycle);
   }
 
-  /* ================= Clocks ================= */
-  const MY_TZ = "America/Cuiaba";
-  const youTz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
-  const fmt = (tz) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: tz });
-  const offset = (tz) => {
-    const now = new Date();
-    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" }).formatToParts(now).map((x) => [x.type, x.value]));
-    return Math.round((Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - now.getTime()) / 60000);
-  };
-  const youCity = youTz.split("/").pop().replace(/_/g, " ");
-  const CODES = { London: "LON", "New York": "NYC", "Los Angeles": "LAX", Chicago: "CHI", Toronto: "YTO", Vancouver: "YVR", Sydney: "SYD", Melbourne: "MEL", Lisbon: "LIS", Paris: "PAR", Berlin: "BER", Dublin: "DUB", Madrid: "MAD", Amsterdam: "AMS", "Sao Paulo": "SAO", Cuiaba: "CGB", Denver: "DEN", Phoenix: "PHX", Auckland: "AKL", Zurich: "ZRH", Rome: "ROM" };
-  if (youTz !== MY_TZ && $("tk-code")) {
-    $("tk-code").textContent = CODES[youCity] || youCity.slice(0, 3).toUpperCase();
-    $("clock-you-label").textContent = youCity;
-  } else if ($("tk-code")) {
-    $("clock-you-label").textContent = "Your city";
+  /* ================= Manifesto + contact: animate in once ================= */
+  document.querySelectorAll(".manifesto, .contact").forEach((sec) => {
+    if (reduce) { sec.classList.add("is-in"); return; }
+    new IntersectionObserver(([e], o) => {
+      if (e.isIntersecting) { sec.classList.add("is-in"); o.disconnect(); }
+    }, { threshold: 0.2 }).observe(sec);
+  });
+
+  /* ================= Postmark carries today's date ================= */
+  const pm = $("pm-date");
+  if (pm) {
+    const d = new Date();
+    pm.innerHTML = `${String(d.getDate()).padStart(2, "0")} ${d.toLocaleString("en-GB", { month: "short" }).toUpperCase()}<br>${d.getFullYear()}`;
   }
-  const hands = (face, tz) => {
-    if (!face) return;
-    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", hour: "numeric", minute: "numeric", second: "numeric" }).formatToParts(new Date()).map((x) => [x.type, +x.value]));
-    face.querySelector(".h").style.setProperty("--a", `${(p.hour % 12) * 30 + p.minute * 0.5}deg`);
-    face.querySelector(".m").style.setProperty("--a", `${p.minute * 6 + p.second * 0.1}deg`);
-    face.querySelector(".s").style.setProperty("--a", `${p.second * 6}deg`);
-  };
-  const tick = () => {
-    const now = new Date();
-    $("clock-me").textContent = fmt(MY_TZ).format(now);
-    $("clock-you").textContent = fmt(youTz).format(now);
-    const d = (offset(youTz) - offset(MY_TZ)) / 60;
-    $("clock-diff").textContent = d === 0 ? "Same time zone" : `You're ${Math.abs(d)}h ${d > 0 ? "ahead" : "behind"}`;
-    hands($("face-me"), MY_TZ);
-    hands($("face-you"), youTz);
-  };
-  tick();
-  setInterval(tick, 1000);
 })();

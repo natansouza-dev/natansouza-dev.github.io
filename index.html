@@ -20,8 +20,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
   <!-- The projects' own typefaces: loaded without blocking the page -->
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -158,133 +158,70 @@
       </div>
     </section>
 
-    <!-- ================= PROCESS: a website that builds itself as you scroll ================= -->
+    <!-- ================= PROCESS: four giant numbers that fill up ================= -->
     <section class="process" id="process" aria-labelledby="process-title">
-      <div class="pr-track" id="pr-track">
-        <div class="pr-sticky">
-          <div class="pr-left">
-            <p class="eyebrow">How it works</p>
-            <h2 id="process-title" class="pr-title">Clear quote. Written scope. <mark>No surprises.</mark></h2>
-            <ol class="pr-steps" id="pr-steps">
-              <li class="is-on"><span class="pr-n">01</span><div><h3>Discovery</h3><p>A short call or a few messages. What do your customers need to find, and what should they do next?</p></div></li>
-              <li><span class="pr-n">02</span><div><h3>Identity</h3><p>Your colours, your logo, your story, turned into a look nobody else has.</p></div></li>
-              <li><span class="pr-n">03</span><div><h3>Build</h3><p>Mobile first, accessible and fast, with short progress updates along the way.</p></div></li>
-              <li><span class="pr-n">04</span><div><h3>Launch</h3><p>Live, tested on real phones, with a round of revisions included.</p></div></li>
-            </ol>
-            <div class="pr-bar" aria-hidden="true"><i id="pr-fill"></i></div>
-          </div>
-
-          <div class="browser" aria-hidden="true">
-            <div class="br-top"><i></i><i></i><i></i><span class="br-url" id="br-url">notes.txt</span></div>
-            <div class="br-screen">
-              <div class="scr scr-1 is-on">
-                <p class="note n1">Who are your customers?</p>
-                <p class="note n2">Families nearby, after work</p>
-                <p class="note n3">Goal: more table bookings</p>
-                <p class="note n4">Menu must be easy on a phone!</p>
-              </div>
-              <div class="scr scr-2">
-                <div class="id-aa">Aa</div>
-                <div class="id-sw"><i style="--c:#092a65"></i><i style="--c:#fff3e3"></i><i style="--c:#a8814a"></i><i style="--c:#1d2433"></i></div>
-                <p class="id-lab"><b>Display</b> Libre Caslon</p>
-                <p class="id-lab"><b>Body</b> Source Sans 3</p>
-                <div class="id-logo">M</div>
-              </div>
-              <div class="scr scr-3">
-                <pre class="code"><span class="ln"><b class="t">&lt;header</b> <b class="a">class</b>=<b class="s">"hero"</b><b class="t">&gt;</b></span>
-<span class="ln">  <b class="t">&lt;h1&gt;</b>Say hello to Munal<b class="t">&lt;/h1&gt;</b></span>
-<span class="ln">  <b class="t">&lt;a</b> <b class="a">href</b>=<b class="s">"#menu"</b><b class="t">&gt;</b>See the menu<b class="t">&lt;/a&gt;</b></span>
-<span class="ln"><b class="t">&lt;/header&gt;</b></span>
-<span class="ln"><b class="c">/* mobile first */</b></span>
-<span class="ln"><b class="a">.menu</b> { <b class="k">display</b>: grid; }</span></pre>
-                <div class="lh"><span class="lh-ring"></span><span>Accessibility <b>100</b></span></div>
-              </div>
-              <div class="scr scr-4">
-                <img src="img/work/munal.webp" alt="" width="464" height="1004" loading="lazy">
-                <span class="live-pill"><i class="dot"></i> Live</span>
-                <ul class="checks"><li>Mobile</li><li>Fast</li><li>Accessible</li></ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <p class="eyebrow">How it works</p>
+      <h2 id="process-title" class="pr-title">Clear quote. Written scope. <mark>No surprises.</mark></h2>
+      <ol class="pr-row" id="pr-row">
+        <li class="pr-step is-on"><span class="pr-n" aria-hidden="true">01</span><h3>Discovery</h3><p>A short call or a few messages. What do your customers need to find, and what should they do next?</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">02</span><h3>Identity</h3><p>Your colours, your logo, your story, turned into a look nobody else has.</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">03</span><h3>Build</h3><p>Mobile first, accessible and fast, with short progress updates along the way.</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">04</span><h3>Launch</h3><p>Live, tested on real phones, with a round of revisions included.</p></li>
+      </ol>
     </section>
 
-    <!-- ================= MANIFESTO: templates turn into identities ================= -->
+    <!-- ================= MANIFESTO: a paint-chip fan of the eight identities ================= -->
     <section class="manifesto" aria-labelledby="manifesto-title">
-      <div class="mf-head">
+      <div class="mf-copy">
         <p class="eyebrow">The rule</p>
-        <h2 id="manifesto-title" class="mf-title">No <span class="strike">templates<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 60 10, 120 34, 180 18 S 270 12, 296 22"/></svg></span>.<br>Every business gets its own <span class="voice-wrap"><span class="voice" id="voice">voice.</span></span></h2>
-        <p class="mf-hint"><span class="hint-desk">Hover a card to see the template it could have been.</span><span class="hint-mob">Tap a card to see the template it could have been.</span></p>
+        <h2 id="manifesto-title" class="mf-title">No <span class="strike">templates<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 60 10, 120 34, 180 18 S 270 12, 296 22"/></svg></span>. Every business gets its own <span class="voice-wrap"><span class="voice" id="voice">voice.</span></span></h2>
+        <p class="mf-sub">Eight businesses, eight palettes, eight typefaces. Fan through them like a paint deck, and tap a colour to see its website.</p>
+        <ul class="proof" aria-label="In numbers">
+          <li><strong data-count="8">8</strong><span>projects built</span></li>
+          <li><strong data-count="8">8</strong><span>identities, none alike</span></li>
+          <li><strong data-count="99">99</strong><span>average accessibility, out of 100</span></li>
+          <li><strong data-count="24" data-suffix="h">24h</strong><span>to reply</span></li>
+        </ul>
+        <p class="proof-note">Scores: Google Lighthouse, mobile test, December 2026.</p>
       </div>
 
-      <ul class="ids" id="ids" aria-label="Eight identities">
-        <li class="flip" data-theme="cooperam"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 01</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Cooperam</span></div></div></li>
-        <li class="flip" data-theme="munal"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 02</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Munal Tandoori</span></div></div></li>
-        <li class="flip" data-theme="vanilla"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 03</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Vanilla Patisserie</span></div></div></li>
-        <li class="flip" data-theme="ostuni"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 04</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Ostuni</span></div></div></li>
-        <li class="flip" data-theme="lila"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 05</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Lila Thai</span></div></div></li>
-        <li class="flip" data-theme="cafejoy"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 06</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Cafe Joy</span></div></div></li>
-        <li class="flip" data-theme="fogo"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 07</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Fogo Lento</span></div></div></li>
-        <li class="flip" data-theme="lumen"><div class="flip-in"><div class="f-tpl" aria-hidden="true"><span class="t-aa">Aa</span><span class="t-l"></span><span class="t-l s"></span><span class="t-k">Template 08</span></div><div class="f-id"><span class="i-aa">Aa</span><span class="i-sw"><i></i><i></i><i></i></span><span class="i-name">Lumen Dental</span></div></div></li>
-      </ul>
-
-      <ul class="proof" aria-label="In numbers">
-        <li><strong data-count="8">8</strong><span>projects built</span></li>
-        <li><strong data-count="8">8</strong><span>different identities</span></li>
-        <li><strong data-count="99">99</strong><span>average accessibility score, out of 100</span></li>
-        <li><strong data-count="24" data-suffix="h">24h</strong><span>to reply to your message</span></li>
-      </ul>
-      <p class="proof-note">Scores: Google Lighthouse, mobile test, December 2026.</p>
+      <div class="fan-wrap">
+        <ul class="fan" id="fan" aria-label="The eight identities">
+          <li><button class="chip" data-theme="cooperam" data-goto="cooperam" style="--i:0"><span class="c-aa">Aa</span><span class="c-name">Cooperam</span><span class="c-hex">#08154C</span></button></li>
+          <li><button class="chip" data-theme="munal" data-goto="munal" style="--i:1"><span class="c-aa">Aa</span><span class="c-name">Munal Tandoori</span><span class="c-hex">#FFF3E3</span></button></li>
+          <li><button class="chip" data-theme="vanilla" data-goto="vanilla" style="--i:2"><span class="c-aa">Aa</span><span class="c-name">Vanilla Patisserie</span><span class="c-hex">#F3EBE2</span></button></li>
+          <li><button class="chip" data-theme="ostuni" data-goto="ostuni" style="--i:3"><span class="c-aa">Aa</span><span class="c-name">Ostuni</span><span class="c-hex">#1C283A</span></button></li>
+          <li><button class="chip" data-theme="lila" data-goto="lila" style="--i:4"><span class="c-aa">Aa</span><span class="c-name">Lila Thai</span><span class="c-hex">#173A2F</span></button></li>
+          <li><button class="chip" data-theme="cafejoy" data-goto="cafejoy" style="--i:5"><span class="c-aa">Aa</span><span class="c-name">Cafe Joy</span><span class="c-hex">#FFC93C</span></button></li>
+          <li><button class="chip" data-theme="fogo" data-goto="fogo" style="--i:6"><span class="c-aa">Aa</span><span class="c-name">Fogo Lento</span><span class="c-hex">#14110F</span></button></li>
+          <li><button class="chip" data-theme="lumen" data-goto="lumen" style="--i:7"><span class="c-aa">Aa</span><span class="c-name">Lumen Dental</span><span class="c-hex">#E3F6EE</span></button></li>
+        </ul>
+        <span class="fan-pin" aria-hidden="true"></span>
+      </div>
     </section>
 
-    <!-- ================= CONTACT: a boarding pass from Cuiabá to the visitor ================= -->
+    <!-- ================= CONTACT: a postcard from Campo Grande ================= -->
     <section id="contact" class="contact" aria-labelledby="contact-title">
-      <div class="ct-head">
-        <p class="eyebrow">Contact</p>
-        <h2 id="contact-title" class="contact-big">Your business<br>is next<span class="ipe-dot" aria-hidden="true"></span></h2>
-        <p class="contact-sub">Here's your ticket. Tell me what you do and who your customers are, and I'll reply within 24 hours.</p>
-      </div>
-
-      <div class="ticket">
-        <div class="tk-main">
-          <p class="tk-brand"><span class="mark-ns" aria-hidden="true">ns</span> Boarding pass <span class="tk-sep">·</span> Remote, worldwide</p>
-          <div class="tk-route">
-            <div class="tk-city">
-              <b>CGB</b>
-              <span>Cuiabá, Brazil</span>
-              <time id="clock-me">--:--</time>
-            </div>
-            <div class="tk-path" aria-hidden="true">
-              <svg viewBox="0 0 200 60" preserveAspectRatio="none"><path id="tk-arc" d="M4 52 Q 100 -14 196 52"/></svg>
-              <span class="tk-plane">✈</span>
-            </div>
-            <div class="tk-city tk-to">
-              <b id="tk-code">YOU</b>
-              <span id="clock-you-label">Your city</span>
-              <time id="clock-you">--:--</time>
-            </div>
-          </div>
-          <p class="tk-gap" id="clock-diff">UTC−4</p>
-          <dl class="tk-fields">
-            <div><dt>Passenger</dt><dd>Your business</dd></div>
-            <div><dt>Flight</dt><dd>NS 024</dd></div>
-            <div><dt>Class</dt><dd>Made to measure</dd></div>
-            <div><dt>Reply</dt><dd>Within 24h</dd></div>
-          </dl>
-          <p class="tk-alt">
-            <a href="mailto:work.natansouza@gmail.com?subject=New%20project">work.natansouza@gmail.com <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/natansouza-dev" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-          </p>
+      <article class="postcard">
+        <div class="pc-msg">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title" class="pc-title">Wish your business was online?</h2>
+          <p class="pc-text">Tell me what you do and who your customers are. I reply within 24 hours, from Campo Grande, Brazil.</p>
+          <p class="pc-sig">Natan</p>
         </div>
-        <a class="tk-stub" href="https://wa.me/5567996277029?text=Hi%20Natan%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">
-          <span class="tk-k">Gate</span>
-          <span class="tk-gate">WhatsApp</span>
-          <span class="tk-board">Board now <span aria-hidden="true">→</span></span>
-          <span class="tk-num">+55 67 99627-7029</span>
-          <span class="tk-code" aria-hidden="true"></span>
-        </a>
-      </div>
+        <div class="pc-addr">
+          <div class="pc-stamp"><img src="img/natan-240.webp" alt="" width="240" height="240" loading="lazy"></div>
+          <div class="pc-postmark" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="pm-c" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#pm-c">CAMPO GRANDE · MS · BRAZIL ·</textPath></text></svg>
+            <span id="pm-date">2026</span>
+          </div>
+          <div class="pc-lines">
+            <a class="pc-wa" href="https://wa.me/5567996277029?text=Hi%20Natan%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener"><small>WhatsApp</small>+55 67 99627-7029 <span aria-hidden="true">→</span></a>
+            <a href="mailto:work.natansouza@gmail.com?subject=New%20project"><small>Email</small>work.natansouza@gmail.com</a>
+            <a href="https://github.com/natansouza-dev" target="_blank" rel="noopener"><small>GitHub</small>natansouza-dev</a>
+          </div>
+        </div>
+      </article>
     </section>
   </main>
 
