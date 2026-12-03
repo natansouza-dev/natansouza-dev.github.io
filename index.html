@@ -56,6 +56,7 @@
         <div class="info" id="info" aria-live="polite"></div>
         <div class="controls">
           <button class="ctrl" type="button" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="dots" id="dots" role="group" aria-label="Jump to a project"></div>
           <p class="count" id="count" aria-hidden="true">01 / 08</p>
           <button class="ctrl" type="button" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         </div>
@@ -114,26 +115,47 @@
       </ol>
     </section>
 
-    <!-- ================= MANIFESTO ================= -->
-    <section id="about" class="manifesto" aria-labelledby="about-title">
-      <p class="eyebrow">About</p>
-      <h2 id="about-title" class="big">
-        No templates.<br>
-        Every business gets<br>
-        its own <span class="voice-wrap"><span class="voice" id="voice">voice.</span></span>
-      </h2>
-      <div class="about-cols">
-        <p>I'm Natan, a full-stack web developer in Cuiabá, Brazil. Before I write a line of code I study the business: its colours, its logo, its customers, what people ask on the phone. The website grows out of that.</p>
-        <p>Then I build it to be fast, accessible and easy to use on a phone, because that's where most customers will meet you first.</p>
+    <!-- ================= THE DEVELOPER ================= -->
+    <section id="about" class="dev" aria-labelledby="dev-title">
+      <div class="dev-visual" aria-hidden="true">
+        <div class="orbit" id="orbit">
+          <svg class="ring-svg r1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <svg class="ring-svg r2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <div class="avatar" id="avatar"><img src="img/natan.webp" alt="" width="420" height="420" loading="lazy" decoding="async"></div>
+          <div class="sats" id="sats">
+            <span class="sat" data-k="fe">React</span>
+            <span class="sat" data-k="fe">JavaScript</span>
+            <span class="sat" data-k="be">PHP</span>
+            <span class="sat" data-k="fe">HTML</span>
+            <span class="sat" data-k="be">Python</span>
+            <span class="sat" data-k="fe">CSS</span>
+            <span class="sat" data-k="be">MySQL</span>
+            <span class="sat" data-k="tool">Git</span>
+            <span class="sat" data-k="tool">Vercel</span>
+          </div>
+          <span class="glyph g1">&lt;/&gt;</span><span class="glyph g2">{ }</span><span class="glyph g3">=&gt;</span><span class="glyph g4">;</span>
+        </div>
       </div>
 
-      <ul class="proof" aria-label="In numbers">
-        <li><strong data-count="8">8</strong><span>projects built</span></li>
-        <li><strong data-count="8">8</strong><span>different identities</span></li>
-        <li><strong data-count="99">99</strong><span>average accessibility score, out of 100</span></li>
-        <li><strong>24h</strong><span>to reply to your message</span></li>
-      </ul>
-      <p class="proof-note">Scores: Google Lighthouse, mobile test, December 2026.</p>
+      <div class="dev-copy">
+        <p class="eyebrow">The developer</p>
+        <h2 id="dev-title" class="dev-title">Hi, I'm Natan.<br><span>I build the whole thing.</span></h2>
+        <p class="dev-lede">Front end, back end, database and deploy. You talk to one person, from the first message to the day it goes live.</p>
+
+        <ul class="skills" aria-label="Skills">
+          <li><span class="sk-k">Front end</span><span class="sk-v">React · JavaScript · HTML · CSS</span></li>
+          <li><span class="sk-k">Back end</span><span class="sk-v">PHP · Python · MySQL</span></li>
+          <li><span class="sk-k">Ship it</span><span class="sk-v">Git · GitHub · Vercel</span></li>
+        </ul>
+
+        <p class="eyebrow eyebrow-sm">What I can build for you</p>
+        <ul class="services">
+          <li><button type="button" data-goto="cooperam"><span class="sv-n">01</span><span class="sv-t">Web systems</span><span class="sv-d">Logins, dashboards, schedules, payments.</span><span class="sv-see">See Cooperam <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="munal"><span class="sv-n">02</span><span class="sv-t">Redesigns</span><span class="sv-d">Keep everything you have. Make it work on a phone.</span><span class="sv-see">See Munal Tandoori <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="vanilla"><span class="sv-n">03</span><span class="sv-t">Business websites</span><span class="sv-d">An identity drawn from your shop, plus tools your customers use.</span><span class="sv-see">See Vanilla Patisserie <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="lumen"><span class="sv-n">04</span><span class="sv-t">Landing pages</span><span class="sv-d">One page, one goal: a booking, a call, an order.</span><span class="sv-see">See Lumen Dental <span aria-hidden="true">↑</span></span></button></li>
+        </ul>
+      </div>
     </section>
 
     <!-- ================= PROCESS ================= -->
@@ -146,24 +168,59 @@
         <li><span class="step-n">03</span><h3>Build</h3><p>Mobile first, accessible and fast, with short progress updates along the way.</p></li>
         <li><span class="step-n">04</span><h3>Launch</h3><p>Live, tested on real phones, with a round of revisions included.</p></li>
       </ol>
-      <p class="stack"><span>Stack</span> React · JavaScript · HTML · CSS · PHP · Python · MySQL · Git · Vercel</p>
+    </section>
+
+    <!-- ================= MANIFESTO + NUMBERS ================= -->
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <h2 id="manifesto-title" class="big">
+        No templates.<br>
+        Every business gets<br>
+        its own <span class="voice-wrap"><span class="voice" id="voice">voice.</span></span>
+      </h2>
+      <ul class="proof" aria-label="In numbers">
+        <li><strong data-count="8">8</strong><span>projects built</span></li>
+        <li><strong data-count="8">8</strong><span>different identities</span></li>
+        <li><strong data-count="99">99</strong><span>average accessibility score, out of 100</span></li>
+        <li><strong data-count="24" data-suffix="h">24h</strong><span>to reply to your message</span></li>
+      </ul>
+      <p class="proof-note">Scores: Google Lighthouse, mobile test, December 2026.</p>
     </section>
 
     <!-- ================= CONTACT ================= -->
     <section id="contact" class="contact" aria-labelledby="contact-title">
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-title" class="contact-big">Your business<br>is next<span class="ipe-dot" aria-hidden="true"></span></h2>
-      <p class="contact-sub">Tell me what you do and who your customers are. I'll reply within 24 hours.</p>
-      <ul class="contact-list">
-        <li><a href="https://wa.me/5567996277029?text=Hi%20Natan%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener"><span class="c-k">WhatsApp</span><span class="c-v">+55 67 99627-7029</span><span class="c-a" aria-hidden="true">→</span></a></li>
-        <li><a href="mailto:work.natansouza@gmail.com?subject=New%20project"><span class="c-k">Email</span><span class="c-v">work.natansouza@gmail.com</span><span class="c-a" aria-hidden="true">→</span></a></li>
-        <li><a href="https://github.com/natansouza-dev" target="_blank" rel="noopener"><span class="c-k">GitHub</span><span class="c-v">natansouza-dev</span><span class="c-a" aria-hidden="true">→</span></a></li>
-      </ul>
-      <dl class="clocks" aria-label="Time zones">
-        <div><dt>My time · Brazil</dt><dd id="clock-me">--:--</dd></div>
-        <div><dt id="clock-you-label">Your time</dt><dd id="clock-you">--:--</dd></div>
-        <div><dt>Gap</dt><dd id="clock-diff">UTC−4</dd></div>
-      </dl>
+      <div class="contact-copy">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title" class="contact-big">Your business<br>is next<span class="ipe-dot" aria-hidden="true"></span></h2>
+        <p class="contact-sub">Tell me what you do and who your customers are. I'll reply within 24 hours.</p>
+
+        <div class="tiles">
+          <a class="tile" href="mailto:work.natansouza@gmail.com?subject=New%20project">
+            <span class="tile-k">Email</span><span class="tile-v">work.natansouza<wbr>@gmail.com</span><span class="tile-a" aria-hidden="true">↗</span>
+          </a>
+          <a class="tile" href="https://github.com/natansouza-dev" target="_blank" rel="noopener">
+            <span class="tile-k">GitHub</span><span class="tile-v">natansouza-dev</span><span class="tile-a" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="clocks" aria-label="Time zones">
+          <figure class="clock"><div class="face" id="face-me" aria-hidden="true"><i class="h"></i><i class="m"></i><i class="s"></i></div><figcaption><span>Me · Cuiabá</span><b id="clock-me">--:--</b></figcaption></figure>
+          <figure class="clock"><div class="face" id="face-you" aria-hidden="true"><i class="h"></i><i class="m"></i><i class="s"></i></div><figcaption><span id="clock-you-label">You</span><b id="clock-you">--:--</b></figcaption></figure>
+          <p class="gap" id="clock-diff">UTC−4</p>
+        </div>
+      </div>
+
+      <div class="chat-wrap">
+        <div class="chat" id="chat" aria-hidden="true">
+          <div class="chat-top"><img src="img/natan-240.webp" alt="" width="40" height="40" loading="lazy"><div><b>Natan Souza</b><span><i class="dot"></i> online</span></div></div>
+          <div class="chat-body" id="chat-body"></div>
+          <div class="chat-input"><span id="chat-typing">Message</span><i class="chat-send"></i></div>
+        </div>
+        <a class="wa" href="https://wa.me/5567996277029?text=Hi%20Natan%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">
+          <span class="wa-k">Fastest way</span>
+          <span class="wa-v">Message me on WhatsApp</span>
+          <span class="wa-n">+55 67 99627-7029</span>
+        </a>
+      </div>
     </section>
   </main>
 
