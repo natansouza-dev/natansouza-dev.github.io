@@ -99,7 +99,7 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 .lang + .top-cta { margin-left: .4rem; }
 .mark-name { white-space: nowrap; }
 /* Small phones: WhatsApp shows only its icon, so the name, language and WhatsApp fit on one line */
-@media (max-width: 459px) { .top-cta span { display: none; } .top-cta { width: 36px; padding: 0; justify-content: center; } }
+@media (max-width: 459px) { .top-cta span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } .top-cta { width: 36px; padding: 0; justify-content: center; } }
 @media (max-width: 339px) { .mark-name { display: none; } }
 @media (max-width: 699px) { .top { gap: .5rem; } .lang + .top-cta { margin-left: 0; } }
 
