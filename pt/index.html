@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Natan Souza · Desenvolvedor web</title>
+  <meta name="description" content="Natan Souza cria sites e sistemas web, cada um com identidade própria. Gire a roda e teste cada projeto ao vivo.">
+  <meta name="theme-color" content="#08154c">
+  <link rel="canonical" href="https://natansouza-dev.github.io/pt/">
+  <link rel="alternate" hreflang="en" href="https://natansouza-dev.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://natansouza-dev.github.io/pt/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Natan Souza · Desenvolvedor web">
+  <meta property="og:description" content="Dez projetos, dez identidades. Gire a roda e teste cada site ao vivo.">
+  <meta property="og:url" content="https://natansouza-dev.github.io/pt/">
+  <meta property="og:image" content="https://natansouza-dev.github.io/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+  <!-- The projects' own typefaces: loaded without blocking the page -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-theme="cooperam">
+  <a class="skip" href="#projects">Pular para a lista de projetos</a>
+
+  <header class="top">
+    <a class="mark" href="#top"><span class="mark-ns" aria-hidden="true">ns</span><span class="mark-name">Natan Souza</span></a>
+    <nav class="top-nav" aria-label="Principal">
+      <a href="#work">Projetos</a>
+      <a href="#about">Sobre</a>
+      <a href="#contact">Contato</a>
+    </nav>
+    <a class="lang" href="/" hreflang="en" lang="en" title="View in English">EN<span aria-hidden="true">/</span><b>PT</b></a>
+    <a class="top-cta" href="https://wa.me/5567996277029?text=Ol%C3%A1%20Natan%2C%20vi%20seu%20portf%C3%B3lio" target="_blank" rel="noopener"><span class="dot" aria-hidden="true"></span>WhatsApp</a>
+  </header>
+
+  <main id="top">
+    <!-- ================= THE WHEEL ================= -->
+    <section id="work" class="wheel" aria-labelledby="wheel-title" aria-roledescription="carousel">
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+      <div class="wheel-head">
+        <h1 id="wheel-title" class="wheel-title">Natan Souza <span>cria sites com personalidade.</span></h1>
+        <p class="wheel-hint" aria-hidden="true"><span class="hint-desk">Arraste, use as setas ou clique num celular.</span><span class="hint-mob">Deslize os celulares.</span></p>
+      </div>
+
+      <div class="scene" id="scene" tabindex="0" aria-label="Roda de projetos. Use as setas esquerda e direita para girar.">
+        <div class="ring" id="ring"></div>
+      </div>
+
+      <div class="wheel-foot">
+        <div class="info" id="info" aria-live="polite"></div>
+        <div class="controls">
+          <button class="ctrl" type="button" id="prev" aria-label="Projeto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="dots" id="dots" role="group" aria-label="Jump to a project"></div>
+          <p class="count" id="count" aria-hidden="true">01 / 10</p>
+          <button class="ctrl" type="button" id="next" aria-label="Próximo projeto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <!-- Source of truth for every project. With JavaScript it feeds the wheel; without it, it is a plain list. -->
+      <ol class="projects" id="projects" aria-label="Projetos">
+        <li data-key="cooperam" data-theme="cooperam" data-poster="../img/work/cooperam.webp" data-site="https://sistemacooperam.com.br" data-private>
+          <p class="p-meta"><span class="tag">Em produção</span> Sistema web · Brasil</p>
+          <h2 class="p-name">Cooperam</h2>
+          <p class="p-text">Diárias, escalas e pagamentos dos cooperados de uma cooperativa de trabalho, com login em duas etapas e modo claro e escuro. No ar e em uso.</p>
+          <p class="p-links"><a class="go" href="https://sistemacooperam.com.br" target="_blank" rel="noopener">Acessar o sistema <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li data-key="paladsys" data-theme="paladsys" data-poster="../img/work/paladsys-pt.webp" data-site="https://novo.paladsys.com/" data-private>
+          <p class="p-meta"><span class="tag">No ar</span> Site institucional · Brasil</p>
+          <h2 class="p-name">Paladsys</h2>
+          <p class="p-text">O site de uma empresa brasileira que desenvolve e opera tecnologia de computação em nuvem e resiliência de dados. Escuro, preciso e sereno, feito para conquistar a confiança de grandes organizações.</p>
+          <p class="p-links"><a class="go" href="https://novo.paladsys.com/" target="_blank" rel="noopener">Acessar o site <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li data-key="alma" data-theme="alma" data-poster="../img/work/alma-pt.webp">
+          <p class="p-meta"><span class="tag">Em breve</span> Sistema web · Brasil</p>
+          <h2 class="p-name">Alma Pantaneira</h2>
+          <p class="p-text">Gestão financeira para os Médicos do Pantanal. Login por e-mail ou CPF, no verde e amarelo do próprio brasão da equipe. Lançamento em breve.</p>
+          <p class="p-links"><span class="soon">Ainda não publicado</span></p>
+        </li>
+        <li data-key="munal" data-theme="munal" data-poster="../img/work/munal-pt.webp" data-src="/munal-tandoori-concept/" data-scores="87,100,96">
+          <p class="p-meta">Restaurante nepalês · Putney, Londres</p>
+          <h2 class="p-name">Munal Tandoori</h2>
+          <p class="p-text">123 pratos resgatados de um PDF. Cada preço, nível de pimenta e aviso de castanhas num só arquivo de dados, um cardápio que mostra uma seção por vez e busca.</p>
+          <p class="p-links"><a class="go" href="/munal-tandoori-concept/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/munal-tandoori-concept" target="_blank" rel="noopener">Código</a></p>
+        </li>
+        <li data-key="vanilla" data-theme="vanilla" data-poster="../img/work/vanilla-pt.webp" data-src="/vanilla-patisserie-concept/" data-scores="91,96,100">
+          <p class="p-meta">Confeitaria · Roehampton, Londres</p>
+          <h2 class="p-name">Vanilla Patisserie</h2>
+          <p class="p-text">Um montador de bolos para brincar: tamanho, massa, recheio, cobertura. O bolo cortado muda na hora, e o pedido vai direto para a loja.</p>
+          <p class="p-links"><a class="go" href="/vanilla-patisserie-concept/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/vanilla-patisserie-concept" target="_blank" rel="noopener">Código</a></p>
+        </li>
+        <li data-key="ostuni" data-theme="ostuni" data-poster="../img/work/ostuni-pt.webp" data-src="/ostuni-restaurant-concept/" data-scores="100,100,100">
+          <p class="p-meta">Restaurante italiano · Putney, Londres</p>
+          <h2 class="p-name">Ostuni</h2>
+          <p class="p-text">Azul-marinho e dourado, como o restaurante já se veste. Massa fresca desenhada à mão que ganha movimento, e um cardápio servido etapa por etapa.</p>
+          <p class="p-links"><a class="go" href="/ostuni-restaurant-concept/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/ostuni-restaurant-concept" target="_blank" rel="noopener">Código</a></p>
+        </li>
+        <li data-key="lila" data-theme="lila" data-poster="../img/work/lila-pt.webp" data-src="/lila-thai-concept/" data-scores="100,100,100">
+          <p class="p-meta">Restaurante tailandês · Putney, Londres</p>
+          <h2 class="p-name">Lila Thai</h2>
+          <p class="p-text">"Lila" quer dizer lilás, e o salão é uma selva. Verde profundo, roxo de orquídea, uma orquídea que floresce na chegada e um aviso de "aberto agora" em tempo real.</p>
+          <p class="p-links"><a class="go" href="/lila-thai-concept/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/lila-thai-concept" target="_blank" rel="noopener">Código</a></p>
+        </li>
+        <li data-key="cafejoy" data-theme="cafejoy" data-poster="../img/work/cafejoy-pt.webp" data-src="/cafe-joy-concept/" data-scores="95,100,100">
+          <p class="p-meta">Café de bairro · Roehampton, Londres</p>
+          <h2 class="p-name">Cafe Joy</h2>
+          <p class="p-text">Os preços ficavam numa lousa atrás do balcão. Agora cabem no bolso, com um seletor de bebidas que mostra o preço de cada tamanho.</p>
+          <p class="p-links"><a class="go" href="/cafe-joy-concept/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/cafe-joy-concept" target="_blank" rel="noopener">Código</a></p>
+        </li>
+        <li data-key="fogo" data-theme="fogo" data-poster="../img/work/fogo-pt.webp" data-src="/fogo-lento/" data-scores="100,100,100">
+          <p class="p-meta"><span class="tag">Demo</span> Churrascaria brasileira</p>
+          <h2 class="p-name">Fogo Lento</h2>
+          <p class="p-text">Carvão, brasa e fogo baixo. Faíscas flutuando, cardápio em abas e reserva de mesa com validação de formulário.</p>
+          <p class="p-links"><a class="go" href="/fogo-lento/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/fogo-lento" target="_blank" rel="noopener">Código</a></p>
+        </li>
+        <li data-key="lumen" data-theme="lumen" data-poster="../img/work/lumen-pt.webp" data-src="/lumen-dental/" data-scores="100,100,100">
+          <p class="p-meta"><span class="tag">Demo</span> Clínica odontológica</p>
+          <h2 class="p-name">Lumen Dental</h2>
+          <p class="p-text">Agendamento em três toques: um serviço, uma data, um horário livre. Um selo de "próximo horário" que se atualiza sozinho e perguntas frequentes para o que as pessoas mais ligam para saber.</p>
+          <p class="p-links"><a class="go" href="/lumen-dental/" target="_blank" rel="noopener">Abrir site <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/lumen-dental" target="_blank" rel="noopener">Código</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= THE DEVELOPER ================= -->
+    <section id="about" class="dev" aria-labelledby="dev-title">
+      <div class="dev-visual" aria-hidden="true">
+        <div class="orbit" id="orbit">
+          <svg class="ring-svg r1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <svg class="ring-svg r2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <div class="avatar" id="avatar"><img src="../img/natan.webp" alt="" width="420" height="420" loading="lazy" decoding="async"></div>
+          <div class="sats" id="sats">
+            <span class="sat" data-k="fe">React</span>
+            <span class="sat" data-k="fe">JavaScript</span>
+            <span class="sat" data-k="be">PHP</span>
+            <span class="sat" data-k="fe">HTML</span>
+            <span class="sat" data-k="be">Python</span>
+            <span class="sat" data-k="fe">CSS</span>
+            <span class="sat" data-k="be">MySQL</span>
+            <span class="sat" data-k="tool">Git</span>
+            <span class="sat" data-k="tool">Vercel</span>
+          </div>
+          <span class="glyph g1">&lt;/&gt;</span><span class="glyph g2">{ }</span><span class="glyph g3">=&gt;</span><span class="glyph g4">;</span>
+        </div>
+      </div>
+
+      <div class="dev-copy">
+        <p class="eyebrow">O desenvolvedor</p>
+        <h2 id="dev-title" class="dev-title">Oi, eu sou o Natan.<br><span>Eu construo tudo.</span></h2>
+        <p class="dev-lede">Front-end, back-end, banco de dados e deploy. Você fala com uma só pessoa, da primeira mensagem até o dia em que o site vai ao ar.</p>
+
+        <ul class="skills" aria-label="Habilidades">
+          <li><span class="sk-k">Front end</span><span class="sk-v">React · JavaScript · HTML · CSS</span></li>
+          <li><span class="sk-k">Back end</span><span class="sk-v">PHP · Python · MySQL</span></li>
+          <li><span class="sk-k">Entrega</span><span class="sk-v">Git · GitHub · Vercel</span></li>
+        </ul>
+
+        <p class="eyebrow eyebrow-sm">O que posso criar para você</p>
+        <ul class="services">
+          <li><button type="button" data-goto="cooperam"><span class="sv-n">01</span><span class="sv-t">Sistemas web</span><span class="sv-d">Login, painéis, escalas, pagamentos.</span><span class="sv-see">Ver Cooperam <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="munal"><span class="sv-n">02</span><span class="sv-t">Redesign</span><span class="sv-d">Mantenha tudo o que você tem. Faça funcionar no celular.</span><span class="sv-see">Ver Munal Tandoori <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="vanilla"><span class="sv-n">03</span><span class="sv-t">Sites para negócios</span><span class="sv-d">Uma identidade tirada da sua loja, com ferramentas que seus clientes usam.</span><span class="sv-see">Ver Vanilla Patisserie <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="lumen"><span class="sv-n">04</span><span class="sv-t">Landing pages</span><span class="sv-d">Uma página, um objetivo: uma reserva, uma ligação, um pedido.</span><span class="sv-see">Ver Lumen Dental <span aria-hidden="true">↑</span></span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS: four giant numbers that fill up ================= -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <p class="eyebrow">Como funciona</p>
+      <h2 id="process-title" class="pr-title">Orçamento claro. Escopo por escrito. <mark>Sem surpresas.</mark></h2>
+      <ol class="pr-row" id="pr-row">
+        <li class="pr-step is-on"><span class="pr-n" aria-hidden="true">01</span><h3>Descoberta</h3><p>Uma ligação rápida ou algumas mensagens. O que seus clientes precisam encontrar e o que devem fazer em seguida?</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">02</span><h3>Identidade</h3><p>Suas cores, sua logo, sua história, transformadas num visual que ninguém mais tem.</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">03</span><h3>Construção</h3><p>Pensado primeiro para o celular, acessível e rápido, com atualizações curtas pelo caminho.</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">04</span><h3>Lançamento</h3><p>No ar, testado em celulares de verdade, com uma rodada de ajustes incluída.</p></li>
+      </ol>
+    </section>
+
+    <!-- ================= MANIFESTO: a paint-chip fan of the ten identities ================= -->
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <div class="mf-copy">
+        <p class="eyebrow">A regra</p>
+        <h2 id="manifesto-title" class="mf-title">Nada de <span class="strike">templates<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 60 10, 120 34, 180 18 S 270 12, 296 22"/></svg></span>. Cada negócio tem a sua própria <span class="voice-wrap"><span class="voice" id="voice">voz.</span></span></h2>
+        <p class="mf-sub">Dez negócios, dez paletas, dez fontes. Abra o leque como um mostruário de tintas e toque numa cor para ver o site.</p>
+        <ul class="proof" aria-label="Em números">
+          <li><strong data-count="10">10</strong><span>projetos entregues</span></li>
+          <li><strong data-count="10">10</strong><span>identidades, nenhuma igual</span></li>
+          <li><strong data-count="99">99</strong><span>de acessibilidade em média, de 100</span></li>
+          <li><strong data-count="24" data-suffix="h">24h</strong><span>para responder</span></li>
+        </ul>
+        <p class="proof-note">Notas: Google Lighthouse, teste no celular, dezembro de 2026.</p>
+      </div>
+
+      <div class="fan-wrap">
+        <ul class="fan" id="fan" aria-label="As dez identidades">
+          <li><button class="chip" data-theme="cooperam" data-goto="cooperam" style="--i:0"><span class="c-aa">Aa</span><span class="c-name">Cooperam</span><span class="c-hex">#08154C</span></button></li>
+          <li><button class="chip" data-theme="paladsys" data-goto="paladsys" style="--i:1"><span class="c-aa">Aa</span><span class="c-name">Paladsys</span><span class="c-hex">#030D15</span></button></li>
+          <li><button class="chip" data-theme="alma" data-goto="alma" style="--i:2"><span class="c-aa">Aa</span><span class="c-name">Alma Pantaneira</span><span class="c-hex">#1E7A3E</span></button></li>
+          <li><button class="chip" data-theme="munal" data-goto="munal" style="--i:3"><span class="c-aa">Aa</span><span class="c-name">Munal Tandoori</span><span class="c-hex">#FFF3E3</span></button></li>
+          <li><button class="chip" data-theme="vanilla" data-goto="vanilla" style="--i:4"><span class="c-aa">Aa</span><span class="c-name">Vanilla Patisserie</span><span class="c-hex">#F3EBE2</span></button></li>
+          <li><button class="chip" data-theme="ostuni" data-goto="ostuni" style="--i:5"><span class="c-aa">Aa</span><span class="c-name">Ostuni</span><span class="c-hex">#1C283A</span></button></li>
+          <li><button class="chip" data-theme="lila" data-goto="lila" style="--i:6"><span class="c-aa">Aa</span><span class="c-name">Lila Thai</span><span class="c-hex">#173A2F</span></button></li>
+          <li><button class="chip" data-theme="cafejoy" data-goto="cafejoy" style="--i:7"><span class="c-aa">Aa</span><span class="c-name">Cafe Joy</span><span class="c-hex">#FFC93C</span></button></li>
+          <li><button class="chip" data-theme="fogo" data-goto="fogo" style="--i:8"><span class="c-aa">Aa</span><span class="c-name">Fogo Lento</span><span class="c-hex">#14110F</span></button></li>
+          <li><button class="chip" data-theme="lumen" data-goto="lumen" style="--i:9"><span class="c-aa">Aa</span><span class="c-name">Lumen Dental</span><span class="c-hex">#E3F6EE</span></button></li>
+        </ul>
+        <span class="fan-pin" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT: a postcard from Campo Grande ================= -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <article class="postcard">
+        <div class="pc-msg">
+          <p class="eyebrow">Contato</p>
+          <h2 id="contact-title" class="pc-title">Queria seu negócio na internet?</h2>
+          <p class="pc-text">Me conte o que você faz e quem são seus clientes. Respondo em até 24 horas, direto de Campo Grande, MS.</p>
+          <p class="pc-sig">Natan</p>
+        </div>
+        <div class="pc-addr">
+          <div class="pc-stamp"><img src="../img/natan-240.webp" alt="" width="240" height="240" loading="lazy"></div>
+          <div class="pc-postmark" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="pm-c" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#pm-c">CAMPO GRANDE · MS · BRASIL ·</textPath></text></svg>
+            <span id="pm-date">2026</span>
+          </div>
+          <div class="pc-lines">
+            <a class="pc-wa" href="https://wa.me/5567996277029?text=Ol%C3%A1%20Natan%2C%20vi%20seu%20portf%C3%B3lio" target="_blank" rel="noopener"><small>WhatsApp</small>+55 67 99627-7029 <span aria-hidden="true">→</span></a>
+            <a href="mailto:work.natansouza@gmail.com?subject=Novo%20projeto"><small>E-mail</small>work.natansouza@gmail.com</a>
+            <a href="https://github.com/natansouza-dev" target="_blank" rel="noopener"><small>GitHub</small>natansouza-dev</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ================= LIVE VIEW ================= -->
+  <div class="live" id="live" hidden role="dialog" aria-modal="true" aria-labelledby="live-name">
+    <div class="live-device" id="live-device">
+      <div class="live-screen" id="live-screen"></div>
+    </div>
+    <div class="live-side">
+      <p class="live-tag"><span class="dot" aria-hidden="true"></span> Site ao vivo</p>
+      <p class="live-name" id="live-name"></p>
+      <p class="live-help">Este é o site de verdade, não um vídeo. Role, abra o menu, toque nos botões.</p>
+      <div class="live-actions">
+        <a class="btn btn-solid" id="live-open" href="#" target="_blank" rel="noopener">Abrir em nova aba <span aria-hidden="true">↗</span></a>
+        <button class="btn btn-ghost" type="button" id="live-close">Voltar para a roda</button>
+      </div>
+    </div>
+    <div class="live-mob-bar"><a id="live-open-m" href="#" target="_blank" rel="noopener">Abrir em nova aba <span aria-hidden="true">↗</span></a></div>
+    <button class="live-x" type="button" id="live-x" aria-label="Fechar visualização ao vivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

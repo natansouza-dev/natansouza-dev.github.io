@@ -4,6 +4,10 @@
 
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (id) => document.getElementById(id);
+  const PT = document.documentElement.lang.startsWith("pt");
+  const T = PT
+    ? { scores: ["Velocidade", "Acessibi\u00adlidade", "Boas práticas"], scoresLabel: "Notas do Google Lighthouse no celular", try: "Ver ao vivo", live: "site ao vivo", locale: "pt-BR" }
+    : { scores: ["Speed", "Accessi\u00adbility", "Best practices"], scoresLabel: "Google Lighthouse mobile scores", try: "Try it live", live: "live website", locale: "en-GB" };
 
   /* ================= Data from the project list ================= */
   const list = [...document.querySelectorAll("#projects > li")];
@@ -67,9 +71,9 @@
 
   const renderInfo = (p) => {
     const li = p.li;
-    const labels = ["Speed", "Accessi\u00adbility", "Best practices"];
+    const labels = T.scores;
     const scores = p.scores
-      ? `<dl class="i-scores" aria-label="Google Lighthouse mobile scores">${labels
+      ? `<dl class="i-scores" aria-label="${T.scoresLabel}">${labels
           .map((l, k) => `<div style="--v:${p.scores[k]}"><dt>${l}</dt><dd>${p.scores[k]}</dd></div>`).join("")}</dl>`
       : "";
     info.innerHTML =
@@ -78,7 +82,7 @@
       `<h2 class="p-name">${p.name}</h2>` +
       li.querySelector(".p-text").outerHTML +
       scores +
-      `<p class="p-links">${p.src ? `<button type="button" class="try">Try it live</button>` : ""}${li.querySelector(".p-links").innerHTML}</p>`;
+      `<p class="p-links">${p.src ? `<button type="button" class="try">${T.try}</button>` : ""}${li.querySelector(".p-links").innerHTML}</p>`;
     info.querySelector(".try")?.addEventListener("click", () => openLive(p));
   };
 
@@ -217,7 +221,7 @@
     liveScreen.innerHTML = "";
     const f = document.createElement("iframe");
     f.src = p.src;
-    f.title = `${p.name}, live website`;
+    f.title = `${p.name}, ${T.live}`;
     liveScreen.appendChild(f);
     $("live-name").textContent = p.name;
     $("live-open").href = p.src;
@@ -397,6 +401,6 @@
   const pm = $("pm-date");
   if (pm) {
     const d = new Date();
-    pm.innerHTML = `${String(d.getDate()).padStart(2, "0")} ${d.toLocaleString("en-GB", { month: "short" }).toUpperCase()}<br>${d.getFullYear()}`;
+    pm.innerHTML = `${String(d.getDate()).padStart(2, "0")} ${d.toLocaleString(T.locale, { month: "short" }).replace(".", "").toUpperCase()}<br>${d.getFullYear()}`;
   }
 })();

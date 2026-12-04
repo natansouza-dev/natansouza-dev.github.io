@@ -62,6 +62,16 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 .top-cta { margin-left: auto; display: inline-flex; align-items: center; gap: .5rem; font-family: var(--mono); font-size: .8rem; font-weight: 500; text-decoration: none; padding: .5rem .9rem; border-radius: 999px; border: 1.5px solid currentColor; }
 .top-cta:hover { background: var(--ipe); color: var(--ink); border-color: var(--ipe); }
 
+/* Language switch */
+.lang { margin-left: auto; display: inline-flex; gap: .3rem; align-items: center; padding: .45rem .7rem; border-radius: 999px; font: 500 .78rem var(--mono); text-decoration: none; color: inherit; opacity: .9; }
+.lang b { font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+.lang span { opacity: .5; }
+.lang:hover { opacity: 1; background: rgba(255,255,255,.08); }
+.lang + .top-cta { margin-left: .4rem; }
+.mark-name { white-space: nowrap; }
+@media (max-width: 379px) { .mark-name { display: none; } }
+@media (max-width: 699px) { .top { gap: .5rem; } .lang { padding: .45rem .4rem; } .lang + .top-cta { margin-left: 0; } }
+
 /* ---------------- The wheel ---------------- */
 .wheel {
   position: relative; min-height: 100svh; overflow: hidden;
@@ -461,6 +471,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
 @media (min-width: 1000px) {
   .top-nav { display: flex; }
   .top-cta { margin-left: 0; }
+  .lang { margin-left: 0; }
   .hint-desk { display: inline; } .hint-mob { display: none; }
   .wheel { grid-template-rows: auto 1fr; grid-template-columns: minmax(0, 1fr) minmax(24rem, 33rem); padding-bottom: 0; }
   .wheel-head { grid-column: 1 / -1; }
