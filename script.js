@@ -235,7 +235,8 @@
     const f = document.createElement("iframe");
     f.src = p.src;
     f.title = `${p.name}, ${T.live}`;
-    if (window.translateLive) {
+    // only same-origin projects can be translated inside the phone; a client's own site is shown as it is
+    if (window.translateLive && new URL(p.src, location.href).origin === location.origin) {
       // translated page: show the project translated inside the phone (it stays English in its own tab)
       f.style.opacity = "0";
       f.addEventListener("load", async () => {
