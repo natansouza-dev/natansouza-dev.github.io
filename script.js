@@ -88,7 +88,7 @@
 
   const renderMarquee = (p) => {
     const one = `<span>${p.name}</span>`;
-    const apply = () => { marquee.innerHTML = one.repeat(8); marquee.classList.remove("is-swapping"); };
+    const apply = () => { marquee.innerHTML = one.repeat(4); marquee.classList.remove("is-swapping"); };
     if (reduce || !marquee.innerHTML) return apply();
     marquee.classList.add("is-swapping");
     setTimeout(apply, 300);
@@ -125,7 +125,7 @@
   /* ================= Drag / swipe with momentum ================= */
   // The ring follows the finger. On release, the speed of the flick decides how far it keeps spinning:
   // a gentle drag moves one phone, a strong flick can pass several, like a real carousel.
-  let startX = null, startPos = 0, moved = false, samples = [];
+  let startX = null, startPos = 0, moved = false, samples = [], dragDeg = 0, dragRaf = 0;
   const pxPerStep = () => Math.max(140, Math.min(260, scene.clientWidth / 3.2));
   scene.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
@@ -140,13 +140,19 @@
     const now = performance.now();
     samples.push({ x: e.clientX, t: now });
     while (samples.length > 2 && now - samples[0].t > 120) samples.shift();
-    ring.style.setProperty("--rot", `${-(startPos - dx / pxPerStep()) * STEP}deg`);
+    // write the transform directly (once per frame) so only the ring is touched, not every card's style
+    dragDeg = -(startPos - dx / pxPerStep()) * STEP;
+    if (!dragRaf) dragRaf = requestAnimationFrame(() => {
+      dragRaf = 0;
+      if (startX !== null) ring.style.transform = `translateZ(calc(var(--r) * -1)) rotateY(${dragDeg}deg)`;
+    });
   });
   const endDrag = (e) => {
     if (startX === null) return;
     const x = e.clientX ?? samples[samples.length - 1].x;
     const dx = x - startX;
     startX = null;
+    ring.style.transform = "";
     ring.classList.remove("is-dragging");
     if (moved) {
       const first = samples[0], last = samples[samples.length - 1];
