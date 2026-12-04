@@ -7,7 +7,7 @@ pg005	<a href="#work">Work</a>
 pg006	<a href="#about">About</a>
 pg007	<a href="#contact">Contact</a>
 pg008	aria-label="Main"
-pg009	builds websites with personality.
+pg009	builds websites and systems that bring in customers.
 pg010	Drag, use the arrows, or click a phone.
 pg011	Swipe the phones.
 pg012	aria-label="Project wheel. Use the left and right arrow keys to turn it."
@@ -83,6 +83,7 @@ pg081	<span>50 hours</span>
 pg082	aria-label="Preview size"
 pg083	<span>Mobile</span>
 pg084	<span>Desktop</span>
+pg085	Use the arrows or swipe beside the Mac.
 pa0	text=Hi%20Natan%2C%20I%20saw%20your%20portfolio
 pa1	Open in a new tab
 pa2	Open site <span

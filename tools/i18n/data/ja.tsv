@@ -7,7 +7,7 @@ pg005	<a href="#work">実績</a>
 pg006	<a href="#about">プロフィール</a>
 pg007	<a href="#contact">お問い合わせ</a>
 pg008	aria-label="メイン"
-pg009	が作る、個性のあるWebサイト。
+pg009	が作る、お客様を呼ぶWebサイトとシステム。
 pg010	ドラッグ、矢印キー、またはスマホをクリック。
 pg011	スマホをスワイプしてください。
 pg012	aria-label="プロジェクトホイール。左右の矢印キーで回せます。"
@@ -83,6 +83,7 @@ pg081	<span>50時間</span>
 pg082	aria-label="プレビューのサイズ"
 pg083	<span>スマホ</span>
 pg084	<span>PC</span>
+pg085	矢印キーを使うか、Macの横をスワイプ。
 pa0	text=こんにちは、Natanさん。ポートフォリオを見ました
 pa1	新しいタブで開く
 pa2	サイトを開く <span

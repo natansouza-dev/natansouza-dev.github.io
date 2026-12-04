@@ -7,7 +7,7 @@ pg005	<a href="#work">Projecten</a>
 pg006	<a href="#about">Over mij</a>
 pg007	<a href="#contact">Contact</a>
 pg008	aria-label="Hoofdmenu"
-pg009	bouwt websites met karakter.
+pg009	bouwt websites en systemen die klanten opleveren.
 pg010	Sleep, gebruik de pijlen of klik op een telefoon.
 pg011	Veeg over de telefoons.
 pg012	aria-label="Projectwiel. Gebruik de pijltjestoetsen links en rechts om te draaien."
@@ -83,6 +83,7 @@ pg081	<span>50 uur</span>
 pg082	aria-label="Voorbeeldformaat"
 pg083	<span>Mobiel</span>
 pg084	<span>Desktop</span>
+pg085	Gebruik de pijlen of veeg naast de Mac.
 pa0	text=Hoi Natan, ik zag je portfolio
 pa1	Openen in nieuw tabblad
 pa2	Website openen <span

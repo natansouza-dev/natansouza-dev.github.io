@@ -148,6 +148,7 @@
   const setView = async (toDesktop) => {
     if (toDesktop === desktop) return;
     desktop = toDesktop;
+    document.documentElement.dataset.view = toDesktop ? "desktop" : "mobile";
     document.querySelectorAll("#view-switch button").forEach((b) =>
       b.setAttribute("aria-pressed", String((b.dataset.view === "desktop") === toDesktop)));
     stopAuto();
@@ -323,14 +324,26 @@
 
   // Trackpads and mouse wheels: a horizontal swipe turns the ring too
   let wheelLock = 0;
-  scene.addEventListener("wheel", (e) => {
+  const onWheel = (e) => {
     if (Math.abs(e.deltaX) < Math.abs(e.deltaY) || Math.abs(e.deltaX) < 12) return;
     e.preventDefault();
     const now = performance.now();
     if (now < wheelLock) return;
     wheelLock = now + 450;
     goTo(pos + (e.deltaX > 0 ? 1 : -1));
-  }, { passive: false });
+  };
+  scene.addEventListener("wheel", onWheel, { passive: false });
+  // In desktop view the same swipe works around the Mac (inside a live site, the site keeps its own scrolling)
+  desk.addEventListener("wheel", onWheel, { passive: false });
+  let deskX = null;
+  desk.addEventListener("pointerdown", (e) => { if (e.button === 0) deskX = e.clientX; });
+  desk.addEventListener("pointerup", (e) => {
+    if (deskX === null) return;
+    const dx = e.clientX - deskX;
+    deskX = null;
+    if (Math.abs(dx) > 50) goTo(pos + (dx < 0 ? 1 : -1));
+  });
+  desk.addEventListener("pointercancel", () => (deskX = null));
 
   /* ================= Auto-turn until the visitor takes over ================= */
   let auto = null;

@@ -7,7 +7,7 @@ pg005	<a href="#work">Projetos</a>
 pg006	<a href="#about">Sobre</a>
 pg007	<a href="#contact">Contato</a>
 pg008	aria-label="Principal"
-pg009	cria sites com personalidade.
+pg009	cria sites e sistemas que trazem clientes.
 pg010	Arraste, use as setas ou clique num celular.
 pg011	Deslize os celulares.
 pg012	aria-label="Roda de projetos. Use as setas esquerda e direita para girar."
@@ -83,6 +83,7 @@ pg081	<span>50 horas</span>
 pg082	aria-label="Tamanho da prévia"
 pg083	<span>Celular</span>
 pg084	<span>Desktop</span>
+pg085	Use as setas ou deslize ao lado do Mac.
 pa0	text=Ol%C3%A1%20Natan%2C%20vi%20seu%20portf%C3%B3lio
 pa1	Abrir em nova aba
 pa2	Abrir site <span

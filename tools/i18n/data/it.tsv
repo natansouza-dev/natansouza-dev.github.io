@@ -7,7 +7,7 @@ pg005	<a href="#work">Progetti</a>
 pg006	<a href="#about">Chi sono</a>
 pg007	<a href="#contact">Contatti</a>
 pg008	aria-label="Principale"
-pg009	crea siti con personalità.
+pg009	crea siti e sistemi che portano clienti.
 pg010	Trascina, usa le frecce o clicca su un telefono.
 pg011	Scorri i telefoni.
 pg012	aria-label="Ruota dei progetti. Usa le frecce sinistra e destra per girarla."
@@ -83,6 +83,7 @@ pg081	<span>50 ore</span>
 pg082	aria-label="Dimensione anteprima"
 pg083	<span>Mobile</span>
 pg084	<span>Desktop</span>
+pg085	Usa le frecce o scorri accanto al Mac.
 pa0	text=Ciao Natan, ho visto il tuo portfolio
 pa1	Apri in una nuova scheda
 pa2	Apri il sito <span
