@@ -413,11 +413,10 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
   background: #fbf6ea; border-radius: 8px; padding: 1.6rem 1.3rem 1.4rem;
   box-shadow: 0 40px 80px -30px #000;
   display: grid; gap: 1.8rem;
-  transform: translateY(40px) rotate(-6deg); opacity: 0;
+  transform: translateY(40px); opacity: 0;
   transition: transform 1s var(--ease), opacity .6s;
 }
-.contact.is-in .postcard { transform: rotate(-1.5deg); opacity: 1; }
-.contact.is-in .postcard:hover { transform: rotate(0deg); }
+.contact.is-in .postcard { transform: none; opacity: 1; }
 .postcard .eyebrow { color: #5c574c; opacity: 1; margin-bottom: .8rem; }
 .pc-title { font: 700 clamp(2.9rem, 11vw, 5rem)/.95 "Caveat", cursive; color: #1d2b4a; max-width: 12ch; }
 .pc-text { margin-top: 1rem; font: 600 clamp(1.4rem, 5vw, 1.85rem)/1.3 "Caveat", cursive; max-width: 26rem; }
