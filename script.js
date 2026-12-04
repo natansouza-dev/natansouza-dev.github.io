@@ -88,15 +88,16 @@
   const fitMac = () => macScreen.style.setProperty("--ds", (macScreen.clientWidth / 1440).toFixed(4));
   new ResizeObserver(fitMac).observe(macScreen);
 
-  // Phones and tablets: the wheel stacks title, phones, arrows and info card, so "half the section" lands on the
-  // arrows. Centre the name behind the phones instead (in desktop view it is hidden there, see styles.css).
+  // Keep the name centred behind whatever is on show: the phones, or the Mac in desktop view.
+  // (On phones the Mac fills the width, so there the name is hidden in desktop view, see styles.css.)
   const placeMarquee = () => {
     const wheel = $("work");
-    if (innerWidth >= 1000) return wheel.style.removeProperty("--mq-top");
-    const w = wheel.getBoundingClientRect(), sc = scene.getBoundingClientRect();
-    if (sc.height) wheel.style.setProperty("--mq-top", `${Math.round(sc.top - w.top + sc.height / 2)}px`);
+    const target = desktop ? $("mac") : scene;
+    const w = wheel.getBoundingClientRect(), t = target.getBoundingClientRect();
+    if (t.height) wheel.style.setProperty("--mq-top", `${Math.round(t.top - w.top + t.height / 2)}px`);
   };
   new ResizeObserver(placeMarquee).observe(scene);
+  new ResizeObserver(placeMarquee).observe($("mac"));
   addEventListener("resize", placeMarquee, { passive: true });
 
   // Show a same-origin site as soon as its HTML is parsed (translated first on translated pages),
