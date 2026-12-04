@@ -150,7 +150,7 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 
 /* 3D scene */
 .scene {
-  --pw: 150px; --ph: calc(var(--pw) * 844 / 390); --r: calc(var(--pw) * 1.38);
+  --pw: 166px; --ph: calc(var(--pw) * 844 / 390); --r: calc(var(--pw) * 1.38);
   position: relative; z-index: 2; perspective: 1100px; perspective-origin: 50% 40%;
   min-height: calc(var(--ph) + 40px); outline: none; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none;
 }
@@ -231,7 +231,7 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 
 .controls { display: flex; align-items: center; }
 /* Arrows sit under the phones */
-.wheel-nav { position: relative; z-index: 3; display: flex; justify-content: center; gap: 1rem; padding: 0 0 1.5rem; }
+.wheel-nav { position: relative; z-index: 3; display: flex; justify-content: center; gap: 2.5rem; padding: 0 0 1.5rem; }
 .ctrl { flex: none; width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid var(--fg); background: transparent; color: var(--fg); display: grid; place-items: center; cursor: pointer; transition: background-color .2s, color .2s; }
 .ctrl:hover { background: var(--fg); color: var(--bg); }
 .ctrl svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -520,7 +520,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
 
 /* ---------------- Larger screens ---------------- */
 @media (min-width: 700px) {
-  .scene { --pw: 200px; }
+  .scene { --pw: 220px; }
   .services { grid-template-columns: 1fr 1fr; }
 }
 
@@ -532,9 +532,9 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
   .wheel { grid-template-rows: auto 1fr auto; grid-template-columns: minmax(0, 1fr) minmax(24rem, 33rem); padding-bottom: 0; }
   .wheel-head { grid-column: 1 / -1; }
   .wheel-title { font-size: clamp(1.4rem, 2.4vw, 2.2rem); }
-  .scene { --pw: min(232px, 26vh); grid-row: 2; grid-column: 1; }
+  .scene { --pw: min(264px, 27vh); grid-row: 2; grid-column: 1; }
   .card-label { display: block; }
-  .wheel-nav { grid-row: 3; grid-column: 1; margin-top: -1.25rem; padding: 0 0 2.25rem; }
+  .wheel-nav { grid-row: 3; grid-column: 1; padding: 1.25rem 0 2rem; }
   .wheel-foot { grid-row: 2 / 4; grid-column: 2; align-self: center; padding-left: 0; padding-bottom: 1.5rem; }
   .info { padding: 1.7rem 1.7rem 1.6rem; border-radius: 30px; }
   .i-no { font-size: 5.6rem; }
