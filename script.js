@@ -114,7 +114,7 @@
     if (p.src) el.appendChild(buildFrame(p, T.live));
     else el.innerHTML = p.desk
       // private systems: a desktop screenshot when there is one, otherwise the phone screen centred on the laptop
-      ? `<img class="mac-shot" src="${p.desk}" alt="" width="1600" height="826" decoding="async">`
+      ? `<img class="mac-shot" src="${p.desk}" alt="" width="1440" height="856" decoding="async">`
       : `<div class="mac-private"><img src="${p.poster}" alt="" width="464" height="1004"></div>`;
     const url = p.src ? new URL(p.src, location.href) : null;
     return { el, url: url ? url.host + url.pathname : p.site ? new URL(p.site).host : p.name };
