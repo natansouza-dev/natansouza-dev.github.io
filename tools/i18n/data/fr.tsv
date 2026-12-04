@@ -372,89 +372,149 @@ cafejoy.103	Une baguette poulet, avocat et mayo coupée en deux, avec un café �
 cafejoy.104	Une part de lasagnes au bœuf avec une salade
 cafejoy.105	Une tasse de chocolat chaud à la chantilly à côté d'une part de gâteau au chocolat
 cafejoy.106	Carte : 49 Danebury Ave, Londres SW15 4DQ
-lumen.000	Soins
-lumen.001	Première visite
-lumen.002	Équipe
-lumen.003	FAQ
-lumen.004	Réserver en ligne
-lumen.005	Nouveaux patients acceptés à Denver
-lumen.006	Des soins dentaires qui ne sont pas une
-lumen.007	corvée
-lumen.008	Des détartrages en douceur, des conseils honnêtes et des prix clairs. Nous expliquons tout avant de commencer et ne vous pressons jamais.
-lumen.009	Prendre rendez-vous
-lumen.010	Ouvert en soirée
-lumen.011	La plupart des assurances PPO
-lumen.012	Urgences le jour même
+lumen.000	Lumen Dental Studio, accueil
+lumen.001	Soins
+lumen.002	Appli patient
+lumen.003	Équipe
+lumen.004	Avis
+lumen.005	Prendre rendez-vous
+lumen.006	Nouveaux patients bienvenus · Centre de Denver
+lumen.007	Une dentisterie calme et moderne.
+lumen.008	Enfin.
+lumen.009	Des soins doux, des conseils honnêtes et des prix connus avant de commencer. Réservez en moins d'une minute, recevez des rappels par SMS et n'attendez jamais plus de dix minutes.
+lumen.010	sur 312 avis Google
+lumen.011	Contrôle et détartrage · 50 min
+lumen.012	Confirmer 10:00
 lumen.013	Prochain créneau
-lumen.014	Détartrage terminé
-lumen.015	À dans 6 mois
-lumen.016	Tout ce dont votre sourire a besoin, au même endroit.
-lumen.017	Contrôles et détartrages
-lumen.018	Un examen complet, des radios si besoin et un détartrage en douceur. La plupart des visites durent moins d'une heure.
-lumen.019	Blanchiment des dents
-lumen.020	Blanchiment au cabinet en une séance, ou gouttières sur mesure à utiliser chez vous à votre rythme.
-lumen.021	Aligneurs transparents
-lumen.022	Des dents plus droites sans bagues métalliques. Nous vous dirons honnêtement si c'est adapté pour vous.
-lumen.023	Plombages et couronnes
-lumen.024	Des plombages couleur dent et des couronnes en une semaine, d'aspect et de sensation naturels.
-lumen.025	Urgences
-lumen.026	Dent cassée ou douleur soudaine ? Appelez avant midi et nous ferons de notre mieux pour vous recevoir aujourd'hui.
-lumen.027	Dentisterie pour enfants
-lumen.028	Des premières visites bienveillantes pour les enfants dès 3 ans, avec beaucoup de patience et zéro sermon.
-lumen.029	Votre première visite
-lumen.030	Aucune surprise. Voici exactement comment ça se passe.
-lumen.031	Choisissez l'heure qui vous convient. Ça prend environ une minute.
-lumen.032	Contrôle rapide
-lumen.033	Nous regardons, nous écoutons, et nous faisons des radios seulement si nécessaire.
-lumen.034	Plan clair
-lumen.035	Vous recevez un plan écrit avec les prix avant tout traitement.
-lumen.036	Suivi facile
-lumen.037	Nous envoyons des rappels par SMS, pour que vous n'ayez jamais à y penser.
-lumen.038	L'équipe
-lumen.039	Une petite équipe. Les mêmes visages à chaque visite.
-lumen.040	Dentiste généraliste
-lumen.041	Aligneurs et esthétique
-lumen.042	Hygiéniste dentaire
-lumen.043	Choisissez un créneau. On s'occupe du reste.
-lumen.044	Choisissez un soin et un jour. Nous enverrons une confirmation par e-mail et un rappel par SMS la veille.
-lumen.045	Lun. à jeu.
-lumen.046	8 h à 19 h
-lumen.047	8 h à 15 h
-lumen.048	Week-ends
-lumen.049	Soin
-lumen.050	Choisir un soin
-lumen.051	Contrôle et détartrage
-lumen.052	Consultation aligneurs
-lumen.053	Plombage ou couronne
-lumen.054	Visite d'urgence
-lumen.055	Contrôle enfant
-lumen.056	Choisissez une date pour voir les créneaux libres.
-lumen.057	Nom complet
-lumen.058	Confirmer le rendez-vous
-lumen.059	Les questions qu'on nous pose souvent
-lumen.060	Acceptez-vous mon assurance ?
-lumen.061	Nous travaillons avec la plupart des assurances dentaires PPO et faisons la demande de remboursement pour vous. Envoyez-nous le nom de votre contrat et nous vérifierons votre couverture avant la visite.
-lumen.062	Et si je n'ai pas d'assurance ?
-lumen.063	Nous proposons des tarifs clairs sans assurance et un abonnement annuel qui couvre deux détartrages, les examens et les radios.
-lumen.064	Le dentiste me rend nerveux. Pouvez-vous m'aider ?
-lumen.065	Bien sûr. Dites-le-nous à la réservation. Nous irons plus doucement, expliquerons chaque étape, et vous pourrez nous demander d'arrêter à tout moment.
-lumen.066	Comment annuler ou déplacer mon rendez-vous ?
-lumen.067	Répondez au SMS de rappel ou appelez-nous. Prévenez-nous au moins 24 heures à l'avance.
-lumen.068	Venez dire bonjour.
-lumen.069	Centre-ville de Denver, CO
-lumen.070	Parking gratuit derrière le bâtiment.
-lumen.071	. Lumen Dental Studio, son équipe et ses coordonnées sont fictifs.
-lumen.072	Choisissez une date à partir de demain.
-lumen.073	Choisissez une date.
-lumen.074	Choisissez un soin.
-lumen.075	Saisissez un numéro avec l'indicatif.
-lumen.076	Saisissez votre nom complet.
-lumen.077	Choisissez une heure.
-lumen.078	Nous sommes fermés ce jour-là.
-lumen.079	Nous sommes fermés le week-end. Choisissez un jour de semaine.
-lumen.080	(réservé)
-lumen.081	Lumen Dental Studio, accueil
-lumen.082	Carte du centre de Denver, Colorado
+lumen.014	Rappel envoyé par SMS
+lumen.015	« À demain, Ana ! »
+lumen.016	Détartrage, sans mutuelle
+lumen.017	12 ans
+lumen.018	au centre de Denver
+lumen.019	8 min
+lumen.020	d'attente en moyenne
+lumen.021	Le jour même
+lumen.022	urgences
+lumen.023	La plupart des mutuelles
+lumen.024	et on s'occupe du dossier
+lumen.025	Tout ce dont votre sourire a besoin,
+lumen.026	avec le prix affiché.
+lumen.027	Le plus réservé
+lumen.028	Contrôle et détartrage
+lumen.029	Un examen complet, des radios numériques seulement si nécessaire et un détartrage en douceur. La plupart des visites durent moins d'une heure.
+lumen.030	dès
+lumen.031	ou 0 $ avec la plupart des mutuelles
+lumen.032	Blanchiment des dents
+lumen.033	Au cabinet en une séance, ou avec des gouttières sur mesure à la maison.
+lumen.034	Aligneurs transparents
+lumen.035	Des dents alignées, sans métal. On vous dit franchement si c'est pour vous.
+lumen.036	consultation
+lumen.037	offerte
+lumen.038	Plombages et couronnes
+lumen.039	Plombages couleur dent et couronnes en une semaine, d'aspect naturel.
+lumen.040	Urgences
+lumen.041	Dent cassée ou douleur soudaine ? Appelez avant midi, on vous reçoit aujourd'hui.
+lumen.042	Appeler
+lumen.043	Dentisterie pour enfants
+lumen.044	Premières visites tout en douceur dès 3 ans. Beaucoup de patience, zéro leçon de morale.
+lumen.045	Pas de mutuelle ? Rejoignez l'abonnement Lumen.
+lumen.046	Deux détartrages, deux examens et toutes les radios de routine par an, plus 15 % sur tous les soins.
+lumen.047	/ mois
+lumen.048	L'appli patient Lumen
+lumen.049	Tout votre traitement,
+lumen.050	dans votre poche.
+lumen.051	Pas de formulaires papier, pas d'appels manqués. Tout votre suivi au même endroit, et votre téléphone vous rappelle chaque rendez-vous.
+lumen.052	Réservez, déplacez ou annulez
+lumen.053	en deux clics, à toute heure.
+lumen.054	Rappels par SMS et e-mail
+lumen.055	la veille, pour ne jamais manquer un rendez-vous.
+lumen.056	Votre plan de traitement
+lumen.057	avec chaque étape et son prix, avant de commencer.
+lumen.058	Formulaires et factures
+lumen.059	signés et payés en ligne. On gère la mutuelle pour vous.
+lumen.060	Bonjour Ana
+lumen.061	Prochain rendez-vous
+lumen.062	Contrôle et détartrage avec la Dre Reyes
+lumen.063	Déplacer
+lumen.064	Ajouter à l'agenda
+lumen.065	Plan de traitement
+lumen.066	2 sur 3 faits
+lumen.067	Examen et radios
+lumen.068	Plombage, en bas à gauche
+lumen.069	Blanchiment
+lumen.070	Rappel : à demain 10:00. Répondez C pour confirmer.
+lumen.071	Votre première visite
+lumen.072	Pas de surprises.
+lumen.073	Voici exactement comment ça se passe.
+lumen.074	Réserver en ligne
+lumen.075	Choisissez l'heure qui vous convient. Ça prend environ une minute.
+lumen.076	Contrôle rapide
+lumen.077	On regarde, on écoute, et on ne fait des radios que si besoin.
+lumen.078	Plan clair
+lumen.079	Un plan écrit avec les prix, dans votre appli, avant tout soin.
+lumen.080	Suivi facile
+lumen.081	Des rappels par SMS, pour ne rien avoir à retenir.
+lumen.082	L'équipe
+lumen.083	Petite équipe.
+lumen.084	Les mêmes visages à chaque visite.
+lumen.085	Dentiste généraliste · DDS
+lumen.086	A fondé Lumen en 2014. Connue pour tout expliquer deux fois et ne jamais presser.
+lumen.087	Aligneurs et esthétique · DMD
+lumen.088	A planifié plus de 600 cas d'aligneurs. Vous dira quand vous n'en avez pas besoin.
+lumen.089	Hygiéniste dentaire · RDH
+lumen.090	Les détartrages les plus doux de Denver, d'après nos avis. Et d'après sa mère.
+lumen.091	Ce que disent les patients
+lumen.092	après le fauteuil.
+lumen.093	312 avis Google
+lumen.094	« Je n'étais pas allée chez le dentiste depuis six ans à cause de l'anxiété. Ils ont pris leur temps, tout expliqué, et j'ai réservé mon prochain détartrage avant de partir. »
+lumen.095	Patiente depuis 2023
+lumen.096	« Réservé en ligne à 23 h, rappel par SMS le lendemain, et terminé en 45 minutes. Le prix était exactement celui de l'appli. »
+lumen.097	Patient depuis 2021
+lumen.098	« Dent fêlée un lundi matin, appel à 9 h, couronne provisoire avant midi. Je les recommande les yeux fermés. »
+lumen.099	Patiente depuis 2019
+lumen.100	Choisissez un créneau.
+lumen.101	On s'occupe du reste.
+lumen.102	Choisissez un soin et un créneau. Vous recevrez une confirmation par e-mail et un rappel par SMS la veille.
+lumen.103	Lun. à jeu.
+lumen.104	8 h – 19 h
+lumen.105	8 h – 15 h
+lumen.106	Week-ends
+lumen.107	Vous préférez parler ? Appelez le
+lumen.108	Soin
+lumen.109	Choisissez un soin
+lumen.110	Contrôle et détartrage
+lumen.111	Consultation aligneurs
+lumen.112	Plombage ou couronne
+lumen.113	Visite d'urgence
+lumen.114	Contrôle enfant
+lumen.115	Jour
+lumen.116	Choisissez un jour pour voir les créneaux libres.
+lumen.117	Nom complet
+lumen.118	Mobile
+lumen.119	Confirmer le rendez-vous
+lumen.120	Les questions qu'on
+lumen.121	entend souvent.
+lumen.122	Acceptez-vous mon assurance ?
+lumen.123	Nous travaillons avec la plupart des assurances dentaires PPO et faisons la demande de remboursement pour vous. Envoyez-nous le nom de votre contrat et nous vérifierons votre couverture avant la visite.
+lumen.124	Et si je n'ai pas d'assurance ?
+lumen.125	Chaque soin a un prix clair sans mutuelle, sur cette page et dans votre appli. Nous proposons aussi un abonnement annuel qui couvre deux détartrages, examens et radios.
+lumen.126	Le dentiste me rend nerveux. Pouvez-vous m'aider ?
+lumen.127	Bien sûr. Dites-le-nous à la réservation. Nous irons plus doucement, expliquerons chaque étape, et vous pourrez nous demander d'arrêter à tout moment.
+lumen.128	Comment annuler ou déplacer mon rendez-vous ?
+lumen.129	Dans l'appli patient, en répondant au SMS de rappel ou par un petit appel. Prévenez-nous au moins 24 heures avant.
+lumen.130	Venez nous voir
+lumen.131	Passez
+lumen.132	dire bonjour.
+lumen.133	Centre-ville de Denver, CO
+lumen.134	Parking gratuit derrière le bâtiment. Entrée de plain-pied.
+lumen.135	Carte du centre de Denver, Colorado
+lumen.136	. Lumen Dental Studio, son équipe, ses avis et ses coordonnées sont fictifs.
+lumen.137	Veuillez choisir un soin.
+lumen.138	Veuillez choisir un jour.
+lumen.139	Choisissez une heure.
+lumen.140	Saisissez votre nom complet.
+lumen.141	Saisissez un numéro avec l'indicatif.
+lumen.142	(réservé)
 vanilla.000	Nos douceurs
 vanilla.001	Gâteaux
 vanilla.002	Créer un gâteau

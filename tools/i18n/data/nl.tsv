@@ -372,89 +372,149 @@ cafejoy.103	Een doormidden gesneden baguette met kip, avocado en mayo, met koffi
 cafejoy.104	Een portie lasagne met rundvlees en een salade
 cafejoy.105	Een mok warme chocolademelk met slagroom naast een stuk chocoladetaart
 cafejoy.106	Kaart: 49 Danebury Ave, Londen SW15 4DQ
-lumen.000	Behandelingen
-lumen.001	Eerste bezoek
-lumen.002	Team
-lumen.003	FAQ
-lumen.004	Online boeken
-lumen.005	Nieuwe patiënten welkom in Denver
-lumen.006	Tandzorg die niet voelt als een
-lumen.007	klus
-lumen.008	Zachte reinigingen, eerlijk advies en duidelijke prijzen. We leggen alles uit voordat we beginnen en jagen je nooit de stoel uit.
-lumen.009	Afspraak maken
-lumen.010	Avondopening
-lumen.011	De meeste PPO-verzekeringen
-lumen.012	Spoedgevallen dezelfde dag
+lumen.000	Lumen Dental Studio, home
+lumen.001	Behandelingen
+lumen.002	Patiënten-app
+lumen.003	Team
+lumen.004	Reviews
+lumen.005	Afspraak maken
+lumen.006	Nieuwe patiënten welkom · Centrum van Denver
+lumen.007	Rustige, moderne tandzorg.
+lumen.008	Eindelijk.
+lumen.009	Zachte zorg, eerlijk advies en prijzen die je vooraf ziet. Boek in minder dan een minuut, krijg herinneringen per sms en wacht nooit langer dan tien minuten.
+lumen.010	uit 312 Google-reviews
+lumen.011	Controle & reiniging · 50 min
+lumen.012	Bevestig 10:00
 lumen.013	Eerstvolgende plek
-lumen.014	Reiniging klaar
-lumen.015	Tot over 6 maanden
-lumen.016	Alles wat je glimlach nodig heeft, op één plek.
-lumen.017	Controles en reinigingen
-lumen.018	Een volledig onderzoek, röntgenfoto's als dat nodig is en een zachte reiniging. De meeste bezoeken duren minder dan een uur.
-lumen.019	Tanden bleken
-lumen.020	Bleken in de praktijk in één bezoek, of bleekhoesjes op maat om thuis te gebruiken wanneer het jou uitkomt.
-lumen.021	Onzichtbare aligners
-lumen.022	Rechtere tanden zonder metalen beugel. We zeggen je eerlijk of het bij je past.
-lumen.023	Vullingen en kronen
-lumen.024	Tandkleurige vullingen en kronen binnen een week die er natuurlijk uitzien en aanvoelen.
-lumen.025	Spoedbezoeken
-lumen.026	Tand afgebroken of plotseling pijn? Bel voor 12.00 uur en we doen ons best om je vandaag te helpen.
-lumen.027	Kindertandheelkunde
-lumen.028	Vriendelijke eerste bezoeken voor kinderen vanaf 3 jaar, met veel geduld en nul preken.
-lumen.029	Je eerste bezoek
-lumen.030	Geen verrassingen. Zo gaat het precies.
-lumen.031	Kies een tijd die jou uitkomt. Het duurt ongeveer een minuut.
-lumen.032	Snelle controle
-lumen.033	We kijken, we luisteren en maken alleen röntgenfoto's als het nodig is.
-lumen.034	Duidelijk plan
-lumen.035	Je krijgt een schriftelijk plan met prijzen voordat er een behandeling begint.
-lumen.036	Makkelijke nazorg
-lumen.037	We sturen herinneringen per sms, zodat je er nooit aan hoeft te denken.
-lumen.038	Het team
-lumen.039	Klein team. Elke keer dezelfde gezichten.
-lumen.040	Algemene tandheelkunde
-lumen.041	Aligners en cosmetisch
-lumen.042	Mondhygiëne
-lumen.043	Kies een tijd. Wij regelen de rest.
-lumen.044	Kies een behandeling en een dag. We sturen een bevestiging per e-mail en de dag ervoor een herinnering per sms.
-lumen.045	Ma t/m do
-lumen.046	8.00 tot 19.00 uur
-lumen.047	8.00 tot 15.00 uur
-lumen.048	Weekend
-lumen.049	Behandeling
-lumen.050	Kies een behandeling
-lumen.051	Controle en reiniging
-lumen.052	Consult aligners
-lumen.053	Vulling of kroon
-lumen.054	Spoedbezoek
-lumen.055	Controle voor kinderen
-lumen.056	Kies een datum om vrije tijden te zien.
-lumen.057	Volledige naam
-lumen.058	Afspraak bevestigen
-lumen.059	Vragen die we vaak horen
-lumen.060	Nemen jullie mijn verzekering aan?
-lumen.061	We werken met de meeste PPO-tandverzekeringen en dienen de claim voor je in. Stuur ons de naam van je polis en we controleren je dekking vóór je bezoek.
-lumen.062	En als ik geen verzekering heb?
-lumen.063	We hebben duidelijke prijzen voor zelfbetalers en een jaarabonnement met twee reinigingen, onderzoeken en röntgenfoto's.
-lumen.064	Ik ben zenuwachtig voor de tandarts. Kunnen jullie helpen?
-lumen.065	Zeker. Zeg het ons bij het boeken. We gaan rustiger, leggen elke stap uit en je kunt ons op elk moment vragen te stoppen.
-lumen.066	Hoe annuleer of verzet ik mijn afspraak?
-lumen.067	Antwoord op de herinnerings-sms of bel ons. Laat het ons minstens 24 uur van tevoren weten.
-lumen.068	Kom gedag zeggen.
-lumen.069	Centrum van Denver, CO
-lumen.070	Gratis parkeren achter het gebouw.
-lumen.071	. Lumen Dental Studio, het team en de contactgegevens zijn fictief.
-lumen.072	Kies een datum vanaf morgen.
-lumen.073	Kies een datum.
-lumen.074	Kies een behandeling.
-lumen.075	Vul een telefoonnummer met netnummer in.
-lumen.076	Vul je volledige naam in.
-lumen.077	Kies een tijd.
-lumen.078	Die dag zijn we gesloten.
-lumen.079	In het weekend zijn we gesloten. Kies een doordeweekse dag.
-lumen.080	(geboekt)
-lumen.081	Lumen Dental Studio, home
-lumen.082	Kaart van het centrum van Denver, Colorado
+lumen.014	Sms-herinnering verstuurd
+lumen.015	“Tot morgen, Ana!”
+lumen.016	Reiniging, zelf betalen
+lumen.017	12 jaar
+lumen.018	in het centrum van Denver
+lumen.019	8 min
+lumen.020	gemiddelde wachttijd
+lumen.021	Dezelfde dag
+lumen.022	spoedafspraken
+lumen.023	De meeste verzekeringen
+lumen.024	wij dienen het voor je in
+lumen.025	Alles wat je glimlach nodig heeft,
+lumen.026	met de prijs vooraf.
+lumen.027	Meest geboekt
+lumen.028	Controle & reiniging
+lumen.029	Een volledig onderzoek, digitale röntgenfoto's alleen als het nodig is en een zachte reiniging. De meeste afspraken duren minder dan een uur.
+lumen.030	vanaf
+lumen.031	of $ 0 met de meeste verzekeringen
+lumen.032	Tanden bleken
+lumen.033	In de praktijk in één bezoek, of met trays op maat voor thuis.
+lumen.034	Onzichtbare aligners
+lumen.035	Rechte tanden, geen metaal. We zeggen eerlijk of het bij je past.
+lumen.036	consult
+lumen.037	gratis
+lumen.038	Vullingen & kronen
+lumen.039	Tandkleurige vullingen en kronen binnen een week die er natuurlijk uitzien.
+lumen.040	Spoedbezoeken
+lumen.041	Gebroken tand of plotseling pijn? Bel voor 12 uur en we helpen je vandaag.
+lumen.042	Nu bellen
+lumen.043	Kindertandheelkunde
+lumen.044	Vriendelijke eerste bezoekjes vanaf 3 jaar. Veel geduld, geen preken.
+lumen.045	Geen verzekering? Word lid van Lumen.
+lumen.046	Twee reinigingen, twee controles en alle standaard röntgenfoto's per jaar, plus 15% korting op elke behandeling.
+lumen.047	/ maand
+lumen.048	De Lumen-patiëntenapp
+lumen.049	Je hele behandeling,
+lumen.050	in je broekzak.
+lumen.051	Geen papieren formulieren, geen telefoontjes heen en weer. Alles over je zorg op één plek, en je telefoon herinnert je aan elke afspraak.
+lumen.052	Boek, verzet of annuleer
+lumen.053	in twee tikken, op elk moment.
+lumen.054	Herinneringen per sms en e-mail
+lumen.055	de dag ervoor, zodat je nooit een afspraak mist.
+lumen.056	Je behandelplan
+lumen.057	met elke stap en de prijs, voordat er iets begint.
+lumen.058	Formulieren en facturen
+lumen.059	online ondertekend en betaald. Wij regelen de verzekering.
+lumen.060	Hoi Ana
+lumen.061	Volgende afspraak
+lumen.062	Controle & reiniging bij dr. Reyes
+lumen.063	Verzetten
+lumen.064	Zet in agenda
+lumen.065	Behandelplan
+lumen.066	2 van 3 klaar
+lumen.067	Onderzoek & röntgen
+lumen.068	Vulling, linksonder
+lumen.069	Bleken
+lumen.070	Herinnering: tot morgen om 10:00. Antwoord C om te bevestigen.
+lumen.071	Je eerste bezoek
+lumen.072	Geen verrassingen.
+lumen.073	Dit is precies wat er gebeurt.
+lumen.074	Online boeken
+lumen.075	Kies een tijd die jou uitkomt. Het duurt ongeveer een minuut.
+lumen.076	Snelle controle
+lumen.077	We kijken, luisteren en maken alleen röntgenfoto's als het nodig is.
+lumen.078	Duidelijk plan
+lumen.079	Een schriftelijk plan met prijzen in je app, vóór elke behandeling.
+lumen.080	Makkelijke nazorg
+lumen.081	Herinneringen per sms, zodat je niets hoeft te onthouden.
+lumen.082	Het team
+lumen.083	Klein team.
+lumen.084	Elke keer dezelfde gezichten.
+lumen.085	Algemeen tandarts · DDS
+lumen.086	Richtte Lumen op in 2014. Legt alles twee keer uit en heeft nooit haast.
+lumen.087	Aligners & cosmetisch · DMD
+lumen.088	Heeft meer dan 600 aligner-behandelingen gepland. Zegt het ook als je ze niet nodig hebt.
+lumen.089	Mondhygiënist · RDH
+lumen.090	De zachtste reinigingen van Denver, volgens onze reviews. En volgens haar moeder.
+lumen.091	Wat patiënten zeggen
+lumen.092	na de stoel.
+lumen.093	312 Google-reviews
+lumen.094	“Ik was door angst zes jaar niet naar de tandarts geweest. Ze deden rustig aan, legden alles uit en ik heb mijn volgende reiniging al geboekt.”
+lumen.095	Patiënt sinds 2023
+lumen.096	“Om 23.00 uur online geboekt, de volgende dag een sms gekregen en binnen 45 minuten klaar. De prijs was precies wat de app zei.”
+lumen.097	Patiënt sinds 2021
+lumen.098	“Op maandagochtend een tand gebroken, om 9 uur gebeld en voor de lunch een tijdelijke kroon. Echt een aanrader.”
+lumen.099	Patiënt sinds 2019
+lumen.100	Kies een tijd.
+lumen.101	Wij regelen de rest.
+lumen.102	Kies een behandeling en een tijd. Je krijgt een bevestiging per e-mail en de dag ervoor een sms-herinnering.
+lumen.103	Ma t/m do
+lumen.104	8:00 – 19:00
+lumen.105	8:00 – 15:00
+lumen.106	Weekend
+lumen.107	Liever bellen? Bel
+lumen.108	Behandeling
+lumen.109	Kies een behandeling
+lumen.110	Controle en reiniging
+lumen.111	Consult aligners
+lumen.112	Vulling of kroon
+lumen.113	Spoedbezoek
+lumen.114	Controle voor kinderen
+lumen.115	Dag
+lumen.116	Kies een dag om de vrije tijden te zien.
+lumen.117	Volledige naam
+lumen.118	Mobiel nummer
+lumen.119	Afspraak bevestigen
+lumen.120	Vragen die we
+lumen.121	vaak horen.
+lumen.122	Nemen jullie mijn verzekering aan?
+lumen.123	We werken met de meeste PPO-tandverzekeringen en dienen de claim voor je in. Stuur ons de naam van je polis en we controleren je dekking vóór je bezoek.
+lumen.124	En als ik geen verzekering heb?
+lumen.125	Elke behandeling heeft een duidelijke prijs voor zelfbetalers, op deze pagina en in je app. We hebben ook een jaarlidmaatschap met twee reinigingen, controles en röntgenfoto's.
+lumen.126	Ik ben zenuwachtig voor de tandarts. Kunnen jullie helpen?
+lumen.127	Zeker. Zeg het ons bij het boeken. We gaan rustiger, leggen elke stap uit en je kunt ons op elk moment vragen te stoppen.
+lumen.128	Hoe annuleer of verzet ik mijn afspraak?
+lumen.129	In de patiëntenapp, door op je herinneringssms te reageren of even te bellen. Laat het ons minstens 24 uur van tevoren weten.
+lumen.130	Kom langs
+lumen.131	Kom gerust
+lumen.132	even hallo zeggen.
+lumen.133	Centrum van Denver, CO
+lumen.134	Gratis parkeren achter het gebouw. Drempelvrije ingang.
+lumen.135	Kaart van het centrum van Denver, Colorado
+lumen.136	. Lumen Dental Studio, het team, de reviews en contactgegevens zijn fictief.
+lumen.137	Kies een behandeling.
+lumen.138	Kies een dag.
+lumen.139	Kies een tijd.
+lumen.140	Vul je volledige naam in.
+lumen.141	Vul een telefoonnummer met netnummer in.
+lumen.142	(geboekt)
 vanilla.000	Onze zoetigheden
 vanilla.001	Taarten
 vanilla.002	Ontwerp een taart
