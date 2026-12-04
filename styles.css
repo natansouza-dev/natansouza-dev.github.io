@@ -147,7 +147,12 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
   border-radius: 50%; background: radial-gradient(closest-side, var(--accent), transparent); opacity: .16; pointer-events: none;
 }
 
-.marquee { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -62%; pointer-events: none; overflow: hidden; }
+.marquee { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -62%; pointer-events: none; overflow: hidden; transition: opacity .4s; }
+@media (max-width: 999px) {
+  .marquee { top: var(--mq-top, 50%); translate: 0 -50%; }
+  /* the Mac fills the screen width on phones: no room for the name without crossing the arrows */
+  [data-view="desktop"] .marquee { opacity: 0; }
+}
 .marquee-track {
   display: flex; width: max-content; white-space: nowrap;
   font-family: var(--name-font); font-style: var(--name-style); font-weight: var(--name-weight);
