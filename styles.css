@@ -620,7 +620,9 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
 }
 /* subgrid: every shelf piece sits on one line and every plaque starts on one line, whatever the text length */
 .fame-item { position: relative; display: grid; grid-row: span 2; grid-template-rows: subgrid; justify-items: center; row-gap: 1rem; padding: 0 .4rem; }
-.fame-item > .fame-frame { align-self: end; } .fame-item > .fame-plaque { align-self: start; }
+.fame-item > .fame-frame { align-self: end; }
+/* every plaque takes the height of the tallest one, text centred */
+.fame-item > .fame-plaque { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
 /* each cup gets its own spotlight and its own piece of the shelf, so the shelf runs unbroken */
 .fame-item::before {
   content: ""; position: absolute; left: 50%; top: -3rem; width: 120%; height: 100%; translate: -50% 0; pointer-events: none;
