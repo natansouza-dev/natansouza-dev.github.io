@@ -220,8 +220,11 @@
     info.querySelector(".try")?.addEventListener("click", () => openLive(p));
   };
 
+  const MARQUEE_SPLIT = { paladsys: ["palad", "sys"], lila: ["Lila ", "Thai"], lumen: ["Lumen ", "Dental"] };
   const renderMarquee = (p) => {
-    const one = `<span>${p.name}</span>`;
+    // the name behind the phones, filled with the brand's own colours (two-colour logos keep both)
+    const split = MARQUEE_SPLIT[p.key];
+    const one = split ? `<span>${split[0]}<b>${split[1]}</b></span>` : `<span>${p.name}</span>`;
     const apply = () => { marquee.innerHTML = one.repeat(4); marquee.classList.remove("is-swapping"); };
     if (reduce || !marquee.innerHTML) return apply();
     marquee.classList.add("is-swapping");
