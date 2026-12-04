@@ -71,6 +71,8 @@
     if (!dict || !doc?.body) return;
     doc.documentElement.lang = dict.lang;
     if (dict.dir) doc.documentElement.dir = dict.dir;
+    // Korean breaks lines between words, not inside them
+    if (/^ko/.test(dict.lang)) doc.documentElement.style.wordBreak = 'keep-all';
     const walk = make(dict);
     walk(doc.body);
     let busy = false;

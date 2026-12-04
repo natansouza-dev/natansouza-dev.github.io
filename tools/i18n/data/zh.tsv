@@ -1,0 +1,897 @@
+pg000	<title>Natan Souza · 网页开发者</title>
+pg001	content="Natan Souza 设计并开发网站和网页系统，每一个都有自己的个性。转动轮盘，亲自试用每个项目。"
+pg002	<meta property="og:title" content="Natan Souza · 网页开发者">
+pg003	content="十个项目，十种个性。转动轮盘，亲自试用每个网站。"
+pg004	跳到项目列表
+pg005	<a href="#work">作品</a>
+pg006	<a href="#about">关于</a>
+pg007	<a href="#contact">联系</a>
+pg008	aria-label="主导航"
+pg009	打造有个性的网站。
+pg010	拖动、使用方向键，或点击一部手机。
+pg011	滑动手机。
+pg012	aria-label="项目轮盘。用左右方向键转动。"
+pg013	aria-label="上一个项目"
+pg014	aria-label="下一个项目"
+pg015	aria-label="项目"
+pg016	<span class="tag">运行中</span> 网页系统 · 巴西
+pg017	为一家劳动合作社管理日班、排班和社员付款，采用两步登录，支持浅色和深色模式。已上线并在使用中。
+pg018	查看系统
+pg019	<span class="tag">已上线</span> 企业网站 · 巴西
+pg020	一家开发和运营云计算与数据韧性技术的巴西公司的网站。深色、精准、沉稳，旨在赢得大型机构的信任。
+pg021	查看网站
+pg022	<span class="tag">即将上线</span> 网页系统 · 巴西
+pg023	为 Médicos do Pantanal 打造的财务管理系统。用邮箱或 CPF 登录，采用球队队徽的绿色和金色。即将上线。
+pg024	尚未公开
+pg025	尼泊尔餐厅 · 伦敦帕特尼
+pg026	从一份 PDF 中拯救出来的 123 道菜。每个价格、辣度和坚果提示都放在一个数据文件里，菜单一次只显示一个分类，还能搜索。
+pg027	甜品店 · 伦敦罗汉普顿
+pg028	一个可以玩的蛋糕设计器：尺寸、蛋糕胚、夹馅、装饰。切开的蛋糕实时变化，设计直接发送到店里。
+pg029	意大利餐厅 · 伦敦帕特尼
+pg030	海军蓝和金色，正是餐厅本来的样子。会动的手绘新鲜意面，以及一道一道上菜的菜单。
+pg031	泰国餐厅 · 伦敦帕特尼
+pg032	"Lila" 是丁香紫的意思，餐厅里就像一片丛林。深绿、兰花紫、一进门就绽放的兰花，还有实时的"营业中"标识。
+pg033	社区咖啡馆 · 伦敦罗汉普顿
+pg034	价格原本写在柜台后的黑板上。现在装进了口袋，还有一个显示每种杯型价格的饮品选择器。
+pg035	巴西烤肉
+pg036	木炭、余烬和慢火。飘浮的火星、分页菜单，以及带表单校验的订座功能。
+pg037	牙科诊所
+pg038	三步完成预约：一项服务、一个日期、一个空闲时段。会自动更新的"最近可约"标签，以及解答常见来电问题的 FAQ。
+pg039	<p class="eyebrow">开发者</p>
+pg040	你好，我是 Natan。<br><span>整个项目我一人搞定。</span>
+pg041	前端、后端、数据库和部署。从第一条消息到上线那天，你只需要和一个人沟通。
+pg042	aria-label="技能"
+pg043	<span class="sk-k">上线</span>
+pg044	我能为你打造什么
+pg045	<span class="sv-t">网页系统</span><span class="sv-d">登录、仪表盘、排班、付款。</span><span class="sv-see">查看 Cooperam
+pg046	<span class="sv-t">改版</span><span class="sv-d">保留你已有的一切，让它在手机上好用。</span><span class="sv-see">查看 Munal Tandoori
+pg047	<span class="sv-t">商家网站</span><span class="sv-d">从你的店里提炼出的风格，加上顾客会用的工具。</span><span class="sv-see">查看 Vanilla Patisserie
+pg048	<span class="sv-t">落地页</span><span class="sv-d">一个页面，一个目标：一次预约、一通电话、一笔订单。</span><span class="sv-see">查看 Lumen Dental
+pg049	<p class="eyebrow">合作流程</p>
+pg050	清楚的报价。书面的范围。<mark>没有意外。</mark>
+pg051	<h3>了解需求</h3><p>一通简短的电话或几条消息。你的顾客需要找到什么，接下来该做什么？</p>
+pg052	<h3>视觉风格</h3><p>你的颜色、你的标志、你的故事，变成别人没有的样子。</p>
+pg053	<h3>开发</h3><p>移动优先，无障碍且快速，过程中会简短地同步进展。</p>
+pg054	<h3>上线</h3><p>在真实手机上测试后上线，包含一轮修改。</p>
+pg055	<p class="eyebrow">原则</p>
+pg056	class="mf-title">不用<span class="strike">模板
+pg057	</span>。每家店都有自己的<span class="voice-wrap"><span class="voice" id="voice">声音。</span>
+pg058	十家店，十套配色，十种字体。滑动它们，像翻色卡一样，或点一个颜色把它拿到最前面。
+pg059	aria-label="数字一览"
+pg060	<span>个已完成项目</span>
+pg061	<span>种个性，各不相同</span>
+pg062	<span>平均无障碍得分（满分 100）</span>
+pg063	<span>内回复</span>
+pg064	id="fan-go">查看 <b
+pg065	aria-label="十种个性"
+pg066	<p class="eyebrow">联系</p>
+pg067	想让你的店上线吗？
+pg068	告诉我你做什么、你的顾客是谁。我在巴西大坎普，24 小时内回复。
+pg069	CAMPO GRANDE · MS · BRAZIL ·
+pg070	<small>邮箱</small>
+pg071	subject=新项目
+pg072	在线网站</p>
+pg073	这是真实的网站，不是视频。滚动、打开菜单、点点按钮试试。
+pg074	返回轮盘
+pg075	aria-label="关闭在线预览"
+pa0	text=你好 Natan，我看了你的作品集
+pa1	在新标签页打开
+pa2	打开网站 <span
+pa3	>代码</a>
+common.000	跳到内容
+common.001	打开菜单
+common.002	关闭菜单
+common.003	菜单
+common.004	到店
+common.005	路线
+common.006	在地图中打开
+common.007	营业时间
+common.008	休息
+common.009	日期
+common.010	时间
+common.011	人数
+common.012	电话
+common.013	邮箱
+common.014	致电
+common.015	电话
+common.016	外带
+common.017	堂食
+common.018	外送
+common.019	订座
+common.020	我们的故事
+common.021	预订
+common.022	午餐
+common.023	晚餐
+common.024	概念项目，设计与开发：
+common.025	星期一
+common.026	星期二
+common.027	星期三
+common.028	星期四
+common.029	星期五
+common.030	星期六
+common.031	星期日
+common.032	今天
+common.033	明天
+common.034	主导航
+common.035	打开菜单
+common.036	关闭
+common.037	关闭照片
+common.038	照片
+ostuni.000	意大利餐厅
+ostuni.001	菜单
+ostuni.002	帕特尼 · 18:00 起
+ostuni.003	新鲜意面。
+ostuni.004	家传食谱。
+ostuni.005	悠长的意大利之夜。
+ostuni.006	代代相传的食谱，来自意大利和本地匠人的食材，以及为每道菜精选的酒单。
+ostuni.007	查看菜单
+ostuni.008	Google 4.8 分 · 91 条评价
+ostuni.009	宽面，现擀
+ostuni.010	一张家庭餐桌，
+ostuni.011	新的篇章。
+ostuni.012	Ostuni 是一家家庭餐厅。食谱来自家里，代代相传，按照我们学到的方式烹调。
+ostuni.013	我们从意大利引进食材，并与本地匠人合作，让每道菜都有应有的味道。在 Upper Richmond Road，我们的新篇章由此开始。
+ostuni.014	新鲜
+ostuni.015	意面
+ostuni.016	意大利
+ostuni.017	食材
+ostuni.018	精选
+ostuni.019	葡萄酒
+ostuni.020	一个夜晚，
+ostuni.021	一道接一道。
+ostuni.022	点一道菜，尝尝它的味道。
+ostuni.023	开胃
+ostuni.024	柔软、绵密、简单，本该如此
+ostuni.025	适合一起分享的人气菜
+ostuni.026	现做
+ostuni.027	现擀，菜单的核心
+ostuni.028	每日新鲜意面
+ostuni.029	问问厨房今晚做什么
+ostuni.030	主菜
+ostuni.031	厨房出品
+ostuni.032	使用意大利和本地匠人食材的主菜
+ostuni.033	收尾
+ostuni.034	意大利经典
+ostuni.035	西西里血橙雪葩
+ostuni.036	清爽解腻
+ostuni.037	饮品
+ostuni.038	夜晚的完美开场
+ostuni.039	微苦、浓烈、意大利风
+ostuni.040	酒单
+ostuni.041	精选搭配菜肴
+ostuni.042	完整菜单和价格请到店查看。
+ostuni.043	预订你的
+ostuni.044	餐桌。
+ostuni.045	选择日期、时间和人数，我们会告诉你最快的确认方式。
+ostuni.046	或致电我们：
+ostuni.047	申请这张桌子
+ostuni.048	277 Upper Richmond Road,
+ostuni.049	London SW15 6SP。每晚 18:00 起。堂食或外带。
+ostuni.050	请选择今天或以后的日期。
+ostuni.051	菜品
+ostuni.052	Ostuni 位于 Upper Richmond Road 的门面，深绿色遮阳篷和温暖的灯光
+ostuni.053	地图：277 Upper Richmond Rd, London SW15 6SP
+lila.000	首页
+lila.001	营业时间
+lila.002	在线点餐
+lila.003	泰国菜，
+lila.004	在兰花之间。
+lila.005	Upper Richmond Road 上一家温馨的泰国餐厅，满是植物和鲜花。来吃午餐或晚餐，也可以外带或外送。
+lila.006	Google 4.4 分 · 271 条评价
+lila.007	拉把椅子坐下。
+lila.008	多待一会儿。
+lila.009	温暖的木头、深蓝色座椅、金色靠垫，四处都是植物。Lila Thai 适合家庭晚餐、朋友小聚，或一个人安静吃饭。
+lila.010	午餐或晚餐，尽享我们精选的泰国和亚洲菜肴。
+lila.011	纯素选择
+lila.012	素食
+lila.013	清真选择
+lila.014	欢迎儿童
+lila.015	在家饿了？
+lila.016	查看完整菜单，几下就能在线点餐。
+lila.017	查看菜单并点餐
+lila.018	午餐和晚餐，
+lila.019	每周六天。
+lila.020	金色标记显示伦敦时间的此刻。
+lila.021	London SW15 6TL。
+lila.022	Lila Thai，首页
+lila.023	每日营业时间
+lila.024	Lila Thai 店内：摆着菜单的木桌、深蓝色长椅、芥末黄靠垫和植物
+lila.025	地图：320 Upper Richmond Rd, London SW15 6TL
+fogo.000	巴西烤肉 · 得克萨斯州奥斯汀
+fogo.001	慢火烹制。
+fogo.002	真正的炭火。
+fogo.003	用橡木火烤制的皮卡尼亚牛肉、香肠和烤菠萝，延续巴西南部的做法。空着肚子来吧。
+fogo.004	查看菜单
+fogo.005	营业
+fogo.006	周二至周日
+fogo.007	17:00 至 23:00
+fogo.008	木柴
+fogo.009	得州柱橡木
+fogo.010	一小块
+fogo.011	，在得克萨斯。
+fogo.012	在巴西南部，周日就意味着烤肉：一家人围着火堆，肉串在长长的铁签上，谁都不着急。Fogo Lento 把这样的餐桌带到了奥斯汀。
+fogo.013	我们的皮卡尼亚只用粗盐调味，交给火来完成，直接从铁签上切给您。其他所有菜品，从黑豆到芝士面包球，每天都在店里现做。
+fogo.014	慢炖黑豆炖肉
+fogo.015	皮卡尼亚的配料：牛肉、盐、火
+fogo.016	全部手工现做
+fogo.017	来自炭火
+fogo.018	烤肉
+fogo.019	前菜
+fogo.020	配菜
+fogo.021	甜点
+fogo.022	牛臀盖肉，粗盐调味，从铁签上现切
+fogo.023	牛腹肉配大蒜和阿根廷青酱
+fogo.024	自制猪肉香肠，橡木火烤制
+fogo.025	培根卷鸡腿肉
+fogo.026	双人烤肉套餐
+fogo.027	皮卡尼亚、牛腹肉、香肠、鸡肉及全部配菜
+fogo.028	温热芝士面包，六个
+fogo.029	酥脆鸡肉可乐饼，配 catupiry 奶酪
+fogo.030	油炸酥饼，内馅为调味牛肉
+fogo.031	烤波罗伏洛奶酪
+fogo.032	配牛至和少许蜂蜜
+fogo.033	黑豆猪肉炖菜，慢炖 14 小时
+fogo.034	培根洋葱炒木薯粉
+fogo.035	番茄、洋葱和甜椒莎莎酱
+fogo.036	烤菠萝
+fogo.037	配肉桂和红糖
+fogo.038	巧克力松露，四个
+fogo.039	巴西焦糖布丁
+fogo.040	番石榴糕配鲜奶酪
+fogo.041	在火边为您留个座位。
+fogo.042	在线预订不到一分钟。超过 10 人的团体请致电，我们会为您安排长桌。
+fogo.043	姓名
+fogo.044	请选择
+fogo.045	提交预订请求
+fogo.046	欢迎光临
+fogo.047	循着烟找过来。
+fogo.048	周二至周四
+fogo.049	17:00 至 22:00
+fogo.050	周五和周六
+fogo.051	12:00 至 21:00
+fogo.052	。Fogo Lento 是一家虚构的餐厅，地址和电话号码均为占位内容。
+fogo.053	1 至 10 位客人。人数更多请致电。
+fogo.054	请选择日期。
+fogo.055	请选择一个未来的日期。
+fogo.056	请选择时间。
+fogo.057	请输入有效的电子邮箱。
+fogo.058	请输入您的姓名。
+fogo.059	Fogo Lento，首页
+fogo.060	菜单分类
+fogo.061	地图：得克萨斯州东奥斯汀
+cafejoy.000	选一杯饮品
+cafejoy.001	照片
+cafejoy.002	营业时间
+cafejoy.003	找到我们
+cafejoy.004	一小杯
+cafejoy.005	快乐
+cafejoy.006	，就在 Danebury Avenue。
+cafejoy.007	咖啡、茶和热巧克力，早餐和早午餐，新鲜三明治和蛋糕。坐一会儿，或者带走。
+cafejoy.008	查看菜单
+cafejoy.009	185 条 Google 评价
+cafejoy.010	人均
+cafejoy.011	每天
+cafejoy.012	营业
+cafejoy.013	每天新鲜蛋糕
+cafejoy.014	也有纯素选择
+cafejoy.015	热巧克力
+cafejoy.016	茶
+cafejoy.017	早餐
+cafejoy.018	三明治
+cafejoy.019	蛋糕
+cafejoy.020	今天想来点什么？
+cafejoy.021	选一杯饮品。
+cafejoy.022	我们来准备杯子。
+cafejoy.023	浓缩咖啡、蒸汽牛奶和厚厚的奶泡。经典之选。
+cafejoy.024	顺滑的浓缩咖啡，大量牛奶，再加一道甜甜的焦糖。
+cafejoy.025	浓郁、温暖、让人安心。最适合灰蒙蒙的伦敦午后。
+cafejoy.026	一杯地道的茶，按您喜欢的方式冲泡。牛奶另配。
+cafejoy.027	标准杯 £3.70 · 大杯 £4.50
+cafejoy.028	标准杯 £3.00 · 大杯 £3.70
+cafejoy.029	拿铁 £3.70 + 焦糖风味 70p
+cafejoy.030	英式早餐茶 £2.20 · 花草茶 £2.40
+cafejoy.031	搭配推荐
+cafejoy.032	柜台上的一块蛋糕
+cafejoy.033	午餐时的一份三明治
+cafejoy.034	来点甜的，或一个悠闲的早晨
+cafejoy.035	一个舒适的角落和一本好书
+cafejoy.036	今日菜单板
+cafejoy.037	简单的食物，
+cafejoy.038	用心来做。
+cafejoy.039	咖啡和茶
+cafejoy.040	标准杯
+cafejoy.041	大杯
+cafejoy.042	英式早餐茶
+cafejoy.043	花草茶
+cafejoy.044	加一份浓缩 £1.00 · 加风味 70p · 豆奶、杏仁奶或燕麦奶 60p
+cafejoy.045	全套英式早餐：培根、香肠、焗豆、鸡蛋、薯饼和吐司
+cafejoy.046	炒蛋吐司
+cafejoy.047	焗豆吐司
+cafejoy.048	吐司配果酱和黄油
+cafejoy.049	烤三明治
+cafejoy.050	芝士热融
+cafejoy.051	火腿芝士
+cafejoy.052	火腿、芝士、番茄和洋葱
+cafejoy.053	可颂，芝士热融
+cafejoy.054	可颂，火腿芝士热融
+cafejoy.055	可颂，火腿、芝士和番茄
+cafejoy.056	火腿、芝士和黄油
+cafejoy.057	培根、鸡肉和蛋黄酱
+cafejoy.058	鸡肉、番茄和沙拉
+cafejoy.059	鸡肉、牛油果和蛋黄酱
+cafejoy.060	布里奶酪、油浸番茄干和焦糖洋葱
+cafejoy.061	马苏里拉奶酪、番茄和青酱
+cafejoy.062	地中海风味炸豆丸子和鹰嘴豆泥
+cafejoy.063	金枪鱼、黄瓜和蛋黄酱
+cafejoy.064	火腿芝士热融
+cafejoy.065	金枪鱼芝士热融
+cafejoy.066	热菜
+cafejoy.067	阿伯丁安格斯牛肉千层面
+cafejoy.068	焗烤蔬菜意面
+cafejoy.069	价格以英镑计，来自店内的菜单板。今日蛋糕请在柜台询问。
+cafejoy.070	纯素和素食选择
+cafejoy.071	室内和室外座位
+cafejoy.072	无障碍通道
+cafejoy.073	LGBTQ+ 友好
+cafejoy.074	欢迎学生
+cafejoy.075	厨房现做
+cafejoy.076	饿着肚子来。
+cafejoy.077	开开心心走。
+cafejoy.078	蛋糕柜台
+cafejoy.079	蛋糕、可颂和饼干，新鲜烘焙
+cafejoy.080	£3.70 起
+cafejoy.081	鸡肉牛油果蛋黄酱法棍
+cafejoy.082	£3.00 起
+cafejoy.083	饿了吗？
+cafejoy.084	欢迎来 49 Danebury Avenue 坐坐。
+cafejoy.085	一早开门。
+cafejoy.086	每天如此。
+cafejoy.087	来打个招呼
+cafejoy.088	London SW15 4DQ。
+cafejoy.089	获取路线
+cafejoy.090	Cafe Joy，首页
+cafejoy.091	选择饮品
+cafejoy.092	查看大图：蛋糕柜台
+cafejoy.093	查看大图：卡布奇诺
+cafejoy.094	查看大图：全套英式早餐
+cafejoy.095	查看大图：可颂，火腿芝士热融
+cafejoy.096	查看大图：鸡肉牛油果蛋黄酱法棍
+cafejoy.097	查看大图：阿伯丁安格斯牛肉千层面
+cafejoy.098	查看大图：热巧克力
+cafejoy.099	玻璃柜台里的蛋糕、可颂、饼干和布朗尼，后面是咖啡机
+cafejoy.100	窗边白色杯子里的一杯拉花卡布奇诺
+cafejoy.101	一份全套英式早餐，有培根、香肠、焗豆、鸡蛋、薯饼和吐司，旁边是一杯茶
+cafejoy.102	一个烤过的可颂，夹着融化的火腿和芝士，旁边是一杯馥芮白
+cafejoy.103	一个切成两半的鸡肉牛油果蛋黄酱法棍，配一杯外带咖啡
+cafejoy.104	一份牛肉千层面配小份沙拉
+cafejoy.105	一杯加了鲜奶油的热巧克力，旁边是一块巧克力蛋糕
+cafejoy.106	地图：49 Danebury Ave, London SW15 4DQ
+lumen.000	服务
+lumen.001	首次就诊
+lumen.002	团队
+lumen.003	常见问题
+lumen.004	在线预约
+lumen.005	丹佛诊所正在接收新患者
+lumen.006	看牙，不必像一件
+lumen.007	苦差事
+lumen.008	温和的洁牙、坦诚的建议和清楚的价格。开始之前我们会把一切讲清楚，也绝不会催您离开诊疗椅。
+lumen.009	预约就诊
+lumen.010	晚间门诊
+lumen.011	支持大多数 PPO 保险
+lumen.012	当天急诊
+lumen.013	最近可约
+lumen.014	洁牙完成
+lumen.015	6 个月后见
+lumen.016	您的笑容所需的一切，都在这里。
+lumen.017	检查和洁牙
+lumen.018	全面检查，必要时拍 X 光片，再做一次温和的洁牙。大多数就诊不到一小时。
+lumen.019	牙齿美白
+lumen.020	诊室内一次完成美白，或定制牙托，按您的时间在家使用。
+lumen.021	隐形矫正
+lumen.022	不用金属牙套也能让牙齿更整齐。适不适合您，我们会如实告诉您。
+lumen.023	补牙和牙冠
+lumen.024	牙色填充物和一周内完成的牙冠，外观和感觉都很自然。
+lumen.025	急诊
+lumen.026	牙齿断裂或突然疼痛？中午前来电，我们会尽量当天为您诊治。
+lumen.027	儿童牙科
+lumen.028	为 3 岁以上儿童提供友好的首次就诊，耐心十足，绝不说教。
+lumen.029	您的首次就诊
+lumen.030	没有意外。流程如下。
+lumen.031	选一个方便的时间。大约只需一分钟。
+lumen.032	快速检查
+lumen.033	我们会查看、倾听，只在需要时拍 X 光片。
+lumen.034	清楚的方案
+lumen.035	任何治疗开始前，您都会拿到一份附有价格的书面方案。
+lumen.036	轻松复诊
+lumen.037	我们会发短信提醒，您完全不用费心记。
+lumen.038	我们的团队
+lumen.039	小团队。每次都是熟悉的面孔。
+lumen.040	全科牙医
+lumen.041	隐形矫正和美容牙科
+lumen.042	牙科卫生士
+lumen.043	选个时间，剩下的交给我们。
+lumen.044	选择服务和日期。我们会发邮件确认，并在前一天发短信提醒。
+lumen.045	周一至周四
+lumen.046	8:00 至 19:00
+lumen.047	8:00 至 15:00
+lumen.048	周末
+lumen.049	服务
+lumen.050	选择服务
+lumen.051	检查和洁牙
+lumen.052	隐形矫正咨询
+lumen.053	补牙或牙冠
+lumen.054	急诊
+lumen.055	儿童检查
+lumen.056	选择日期以查看可约时间。
+lumen.057	全名
+lumen.058	确认预约
+lumen.059	常被问到的问题
+lumen.060	你们接受我的保险吗？
+lumen.061	我们与大多数 PPO 牙科保险合作，并替您提交理赔。把您的保险名称发给我们，就诊前我们会帮您核实保障范围。
+lumen.062	如果我没有保险怎么办？
+lumen.063	我们提供明确的自费价格，以及包含两次洁牙、检查和 X 光片的年度会员计划。
+lumen.064	我害怕看牙医。你们能帮忙吗？
+lumen.065	当然可以。预约时告诉我们就好。我们会放慢节奏，解释每一步，您随时可以让我们停下。
+lumen.066	如何取消或更改预约？
+lumen.067	回复提醒短信或给我们打电话。请至少提前 24 小时告知。
+lumen.068	来打个招呼吧。
+lumen.069	科罗拉多州丹佛市中心
+lumen.070	楼后有免费停车场。
+lumen.071	。Lumen Dental Studio 及其团队和联系方式均为虚构。
+lumen.072	请选择明天或之后的日期。
+lumen.073	请选择日期。
+lumen.074	请选择服务。
+lumen.075	请输入带区号的电话号码。
+lumen.076	请输入您的全名。
+lumen.077	请选择时间。
+lumen.078	那天我们不营业。
+lumen.079	我们周末不营业。请选择工作日。
+lumen.080	（已约满）
+lumen.081	Lumen Dental Studio，首页
+lumen.082	地图：科罗拉多州丹佛市中心
+vanilla.000	我们的甜点
+vanilla.001	蛋糕
+vanilla.002	设计蛋糕
+vanilla.003	图库
+vanilla.004	立即订购
+vanilla.005	伦敦 Roehampton 手工制作
+vanilla.006	可以吃的
+vanilla.007	小小艺术品。
+vanilla.008	庆典蛋糕、鲜奶油切块蛋糕、土耳其和阿拉伯果仁蜜饼及各式酥点，还有坚果和果干。全都在 Vale Parade 的同一家店里。
+vanilla.009	订购蛋糕
+vanilla.010	看看我们的甜点
+vanilla.011	Google · 300+ 条评价
+vanilla.012	用
+vanilla.013	爱
+vanilla.014	制作
+vanilla.015	挑选您的
+vanilla.016	最爱。
+vanilla.017	或者全都尝一尝。
+vanilla.018	庆典蛋糕
+vanilla.019	按需定制
+vanilla.020	土耳其和阿拉伯风味
+vanilla.021	切块蛋糕
+vanilla.022	柜台现售
+vanilla.023	卷类和酥点
+vanilla.024	按公斤出售
+vanilla.025	儿童蛋糕
+vanilla.026	孩子们会爱上的主题
+vanilla.027	坚果和果干
+vanilla.028	也有礼盒
+vanilla.029	柜台里
+vanilla.030	不只有蛋糕。
+vanilla.031	满满一柜台的美味。
+vanilla.032	波斯甜点、果仁蜜饼、坚果和果干，按公斤出售或装成礼盒。今日品种请到店询问。
+vanilla.033	波斯甜点
+vanilla.034	奶油泡芙
+vanilla.035	丹麦蛋糕
+vanilla.036	土耳其果仁蜜饼
+vanilla.037	阿拉伯果仁蜜饼
+vanilla.038	鸟巢果仁蜜饼
+vanilla.039	开心果果仁蜜饼
+vanilla.040	开斋节、诺鲁孜节和派对用的什锦礼盘。
+vanilla.041	坚果和瓜子
+vanilla.042	开心果
+vanilla.043	开心果仁
+vanilla.044	杏仁
+vanilla.045	核桃
+vanilla.046	腰果
+vanilla.047	生榛子和烤榛子
+vanilla.048	什锦坚果
+vanilla.049	南瓜子、葵花子和西瓜子
+vanilla.050	果干
+vanilla.051	杏干
+vanilla.052	伏牛花果（zereshk）
+vanilla.053	黑葡萄干（maviz）
+vanilla.054	金色、绿色和棕色无籽葡萄干
+vanilla.055	人人都在谈论的
+vanilla.056	蛋糕。
+vanilla.057	生日、订婚、开斋节、迎婴派对和公司聚会。告诉我们口味、尺寸和主题，我们会做一个配得上这一刻的蛋糕。
+vanilla.058	告诉我们日期、尺寸和主题
+vanilla.059	我们确认设计和价格
+vanilla.060	到 Vale Parade 取货
+vanilla.061	订购我的蛋糕
+vanilla.062	设计您的蛋糕
+vanilla.063	您来想象。
+vanilla.064	我们来烘焙。
+vanilla.065	选择尺寸、口味和装饰，看着您的蛋糕一步步成形，并切开展示，每一层都看得见。把设计发给店里，他们会确认价格和日期。
+vanilla.066	蛋糕预览
+vanilla.067	本店出品
+vanilla.068	焦糖淋面蛋糕
+vanilla.069	鲜莓果镜面蛋糕
+vanilla.070	巧克力装饰的镜面蛋糕
+vanilla.071	双层生日蛋糕
+vanilla.072	奥利奥莓果淋面蛋糕
+vanilla.073	我们的巧克力蛋糕
+vanilla.074	我们的红丝绒夹层蛋糕
+vanilla.075	尺寸
+vanilla.076	1 层 · 8–12 人
+vanilla.077	2 层 · 20–30 人
+vanilla.078	3 层 · 40–60 人
+vanilla.079	蛋糕胚
+vanilla.080	巧克力
+vanilla.081	红丝绒
+vanilla.082	开心果
+vanilla.083	夹心
+vanilla.084	鲜奶油
+vanilla.085	甘纳许
+vanilla.086	巧克力甘纳许
+vanilla.087	焦糖
+vanilla.088	海盐焦糖
+vanilla.089	莓果
+vanilla.090	装饰
+vanilla.091	白色奶油
+vanilla.092	淡粉色
+vanilla.093	淋面
+vanilla.094	无
+vanilla.095	金色
+vanilla.096	顶部装饰
+vanilla.097	新鲜莓果
+vanilla.098	巧克力
+vanilla.099	马卡龙
+vanilla.100	顶部文字
+vanilla.101	（可选，最多 20 个字符）
+vanilla.102	发送我的设计
+vanilla.103	给我惊喜
+vanilla.104	会打开一封写给店里的邮件，附上您的设计。网上不会收取任何费用。
+vanilla.105	直接来自
+vanilla.106	我们的柜台。
+vanilla.107	点击照片查看大图。喜欢吗？点一下爱心。
+vanilla.108	订购
+vanilla.109	让您的
+vanilla.110	下一个时刻
+vanilla.111	更甜蜜。
+vanilla.112	告诉我们您需要什么、什么时候要。我们通常当天回复，附上创意和报价。
+vanilla.113	您的姓名
+vanilla.114	您想要什么？
+vanilla.115	请选择
+vanilla.116	定制蛋糕设计
+vanilla.117	其他
+vanilla.118	需要的日期
+vanilla.119	主题、颜色或文字
+vanilla.120	发送我的请求
+vanilla.121	到店看看
+vanilla.122	欢迎来
+vanilla.123	打个招呼。
+vanilla.124	店铺
+vanilla.125	手机
+vanilla.126	店里还有土耳其和阿拉伯果仁蜜饼、坚果和果干。
+vanilla.127	订购这款
+vanilla.128	正在营业
+vanilla.129	1 至 500 位客人。
+vanilla.130	请填写电话号码。
+vanilla.131	请选择您想要的。
+vanilla.132	请告诉我们您的姓名。
+vanilla.133	我们需要至少提前 2 天通知。
+vanilla.134	Vanilla Patisseries，首页
+vanilla.135	照片查看器
+vanilla.136	上一张照片
+vanilla.137	下一张照片
+vanilla.138	喜欢这张照片
+vanilla.139	例如：Maya 30 岁生日快乐
+vanilla.140	例如：巧克力，2 层，粉色和金色，"30 岁生日快乐"
+vanilla.141	巧克力淋面蛋糕，配奥利奥和新鲜莓果
+vanilla.142	正在切成方块的开心果果仁蜜饼
+vanilla.143	顶部放着草莓和黑莓的奶油切块蛋糕
+vanilla.144	柜台里的椰子、焦糖和奶油卷
+vanilla.145	彩虹独角兽生日蛋糕
+vanilla.146	木板上的杏仁、腰果、核桃和果干
+vanilla.147	双层彩虹独角兽生日蛋糕
+vanilla.148	紫色镜面蛋糕，配金色漩涡、莓果和巧克力
+vanilla.149	Vale Parade 上的店铺，白色和金色的拱门
+vanilla.150	白色蛋糕架上的焦糖淋面蛋糕
+vanilla.151	摆满奶油蛋糕和切块蛋糕的柜台
+vanilla.152	一块配坚果和红醋栗的巧克力蛋糕
+vanilla.153	带金色漩涡的紫色镜面蛋糕
+vanilla.154	夹着奶油和开心果的手指饼干
+vanilla.155	切开的红丝绒夹层蛋糕
+vanilla.156	店内，有果仁蜜饼和各式酥点
+vanilla.157	配黑莓的提拉米苏方块
+vanilla.158	配马卡龙和莓果的焦糖蛋糕
+vanilla.159	柜台里成盘的果仁蜜饼和酥点
+vanilla.160	奥利奥莓果淋面蛋糕
+vanilla.161	地图：1 Vale Parade, London SW15 3PS
+munal.000	花椰菜
+munal.001	蘑菇
+munal.002	什锦蔬菜
+munal.003	白米饭
+munal.004	蛋炒饭
+munal.005	蘑菇炒饭
+munal.006	关于我们
+munal.007	活动
+munal.008	招聘
+munal.009	联系我们
+munal.010	预订餐桌
+munal.011	在线点餐
+munal.012	欢迎来到
+munal.013	最好的尼泊尔美食 · 创立于 1990 年
+munal.014	欢迎光临我们的家庭经营坦都里餐厅。我们专做印度菜和尼泊尔菜。
+munal.015	520 条 Google 评价
+munal.016	年，扎根 Putney
+munal.017	人均
+munal.018	· 家庭经营 · 始于 1990 · PUTNEY · LONDON
+munal.019	在线点餐
+munal.020	路边取餐
+munal.021	无接触配送
+munal.022	私人活动
+munal.023	关于我们
+munal.024	欢迎光临我们的家庭经营坦都里餐厅
+munal.025	Munal Tandoori 自 1990 年起就是 Putney 的一部分。多年来我们稳步成长，凭借食物和服务在当地社区赢得了令人羡慕的口碑。
+munal.026	我们专做印度菜和尼泊尔菜，菜品丰富，可堂食也可外带。我们的菜单曾多次获得最佳正宗美食奖。
+munal.027	店主兼总经理
+munal.028	为什么叫 Munal？
+munal.029	munal，又称 danphe，就是棕尾虹雉：尼泊尔的国鸟，也是从开业第一天起就印在我们招牌上的鸟。
+munal.030	每日特色
+munal.031	犒劳一下您的味蕾
+munal.032	尝尝让老顾客一再回来的尼泊尔美味。
+munal.033	尼泊尔蒸饺，配番茄酸辣酱
+munal.034	土豆花椰菜
+munal.035	鱿鱼
+munal.036	Munal 特色炸鱿鱼，尼泊尔风味
+munal.037	洋葱片裹微辣面糊
+munal.038	印度香米配鸡蛋和青豆
+munal.039	获奖菜单
+munal.040	完整菜单
+munal.041	菜单上的每道菜及价格。选择分类或搜索菜品。
+munal.042	搜索菜单
+munal.043	前菜
+munal.044	Munal 特色菜
+munal.045	鸡肉
+munal.046	羊肉
+munal.047	海鲜
+munal.048	蔬菜
+munal.049	配菜
+munal.050	米饭
+munal.051	面饼
+munal.052	酱料
+munal.053	辣
+munal.054	特辣
+munal.055	含腰果
+munal.056	原味或辣味
+munal.057	洋葱片裹微辣面糊，油炸
+munal.058	扁豆汤
+munal.059	蔬菜馅三角酥
+munal.060	羊肉末馅三角酥
+munal.061	无骨鸡肉裹香料面糊，配尼泊尔番茄酸辣酱
+munal.062	羊肉末馅蒸饺，配番茄酸辣酱
+munal.063	鸡肉末馅蒸饺，配番茄酸辣酱
+munal.064	切块鸡肉加香草、香料和洋葱在坦都里炉中烤制，铺在沙拉上
+munal.065	切块羊肉加香草、香料和洋葱在坦都里炉中烤制，铺在沙拉上
+munal.066	香草腌制鱿鱼裹面糊，尼泊尔风味
+munal.067	酸奶和中辣香料腌制的鸡胸肉，泥炉烤制
+munal.068	酸奶和中辣香料腌制的羊肉，泥炉烤制
+munal.069	酥脆面包糠大虾
+munal.070	坦都里菜品
+munal.071	泥炉烤制
+munal.072	酸奶和中辣香料腌制的鸡胸肉
+munal.073	酸奶和中辣香料腌制的羊肉
+munal.074	香料肉末
+munal.075	香料鸡肉串，配洋葱、甜椒和番茄
+munal.076	香料羊肉串，配洋葱、甜椒和番茄
+munal.077	酸奶和温和香料腌制的童子鸡
+munal.078	坦都里烤鸡、鸡肉提卡、羊肉提卡、烤肉串和大虾
+munal.079	大虾配混合香料
+munal.080	Munal 特色系列
+munal.081	招牌最爱
+munal.082	鸡胸肉配香料和咖喱叶烹制
+munal.083	鸡肉配大蒜、青椒、洋葱、腰果和香菜
+munal.084	鸡肉配孜然籽、青椒、洋葱、辣椒和香菜
+munal.085	泥炉烤鸡配浓郁黄油酱
+munal.086	羊肉配奶油腰果酱
+munal.087	炸羊肉配青椒和洋葱，糖醋酱
+munal.088	鸡肉配浓稠玛莎拉酱
+munal.089	羊肉配浓稠玛莎拉酱
+munal.090	配青辣椒、青椒、洋葱和香菜
+munal.091	鸡肉配青椒和洋葱
+munal.092	羊肉配大蒜和姜，温和蘑菇豌豆酱
+munal.093	尼泊尔香草和香料，浓稠酱汁
+munal.094	尼泊尔香草和香料
+munal.095	鸡肉菜品
+munal.096	咖喱酱
+munal.097	辣咖喱酱
+munal.098	特辣酱配土豆
+munal.099	温和奶油酱，含腰果粉、奶油和糖
+munal.100	洋葱和青椒，浓稠酱汁
+munal.101	酸甜口味配扁豆
+munal.102	配菠菜
+munal.103	青椒和洋葱，配肉汁
+munal.104	配炒蘑菇
+munal.105	番茄和香料，鲜番茄酱
+munal.106	奶油玛莎拉酱
+munal.107	中辣，配葫芦巴叶
+munal.108	羊肉菜品
+munal.109	特辣咖喱酱
+munal.110	请询问我们
+munal.111	温和奶油酱，含腰果、奶油和糖
+munal.112	配葫芦巴叶
+munal.113	海鲜菜品
+munal.114	温和咖喱酱
+munal.115	重香料，配青椒和洋葱
+munal.116	重香料，糖醋酱
+munal.117	鳕鱼柳配特制中辣酱汁
+munal.118	腌制鳕鱼油炸，配特制玛莎拉酱
+munal.119	特制辣酱汁
+munal.120	重香料，青椒和洋葱配肉汁
+munal.121	糖醋酱
+munal.122	配青椒、洋葱和青辣椒
+munal.123	泥炉烤制，配浓郁黄油酱
+munal.124	铁锅菜品
+munal.125	以新鲜洋葱为底烹制
+munal.126	什锦蔬菜，新鲜洋葱为底
+munal.127	香料鸡胸肉，新鲜洋葱为底
+munal.128	羊肉配青椒和洋葱
+munal.129	虾配青椒和洋葱
+munal.130	切块大虾配香草、香料和香菜
+munal.131	蔬菜咖喱
+munal.132	扁豆
+munal.133	自制农家奶酪配菠菜
+munal.134	自制农家奶酪配豌豆
+munal.135	配甜椒、洋葱和青辣椒
+munal.136	什锦蔬菜配玛莎拉酱
+munal.137	农家奶酪配玛莎拉酱
+munal.138	干炒蔬菜配菜
+munal.139	秋葵
+munal.140	茄子
+munal.141	尼泊尔调味土豆
+munal.142	香料花椰菜
+munal.143	尼泊尔调味鹰嘴豆
+munal.144	调味什锦蔬菜
+munal.145	蘑菇片
+munal.146	菠菜
+munal.147	土豆菠菜
+munal.148	印度香饭
+munal.149	均配咖喱酱
+munal.150	什锦蔬菜配米饭，大份
+munal.151	鸡胸肉配米饭
+munal.152	嫩羊肉配米饭
+munal.153	虾配米饭
+munal.154	切块鸡肉提卡配米饭
+munal.155	切块羊肉提卡配米饭
+munal.156	大虾配米饭
+munal.157	米饭及小食
+munal.158	蒸印度香米
+munal.159	调味印度香米
+munal.160	印度香米配蘑菇
+munal.161	印度香米配鸡肉、羊肉、虾、豌豆和淡香料
+munal.162	酸奶配黄瓜和孜然
+munal.163	现烤面饼
+munal.164	原味无酵饼
+munal.165	原味发酵饼
+munal.166	大蒜发酵饼
+munal.167	羊肉末馅
+munal.168	葡萄干、椰子和腰果馅
+munal.169	黄油无酵饼
+munal.170	酱料和腌菜
+munal.171	薄荷酱
+munal.172	芒果酸辣酱
+munal.173	什锦腌菜
+munal.174	洋葱碎
+munal.175	没有符合搜索的菜品。换个词试试，或致电 020 8876 3083。
+munal.176	过敏原：
+munal.177	部分菜品含有乳制品、鸡蛋、坚果、植物油、芥末油、洋葱、姜、大蒜、花生、芹菜、芝麻、大豆、麸质以及香草和香料。点餐时请向店员询问配料。
+munal.178	下载菜单（PDF）
+munal.179	来自泥炉
+munal.180	坦都里烤鸡、鸡肉提卡、羊肉提卡、烤肉串和大虾。
+munal.181	温暖的评价
+munal.182	顾客怎么说
+munal.183	“一家非常出色的餐厅，服务也非常好。我一定会再来尝尝菜单上的其他菜。”
+munal.184	“咖喱很好吃，所以非常忙，工作日晚上人多时记得预订。忙的时候可能会慢一点，但值得等待，而且啤酒很冰。”
+munal.185	预订活动
+munal.186	在筹划私人或商务活动吗？
+munal.187	在城里最好的餐厅举办您的活动。从两人桌到整场派对，告诉我们您的想法，我们会尽快回复。
+munal.188	公司派对
+munal.189	学校活动
+munal.190	订婚
+munal.191	迎婴派对
+munal.192	生日派对
+munal.193	社交聚会
+munal.194	婚礼
+munal.195	想直接沟通？请致电
+munal.196	或
+munal.197	餐桌和活动预订请求
+munal.198	活动类型
+munal.199	-- 活动类型 --
+munal.200	餐桌预订
+munal.201	其他
+munal.202	您的姓名
+munal.203	还有其他需求吗？
+munal.204	发送请求
+munal.205	这会打开您的邮件应用，详细信息已填好，可直接发送到 info@munaltandoori.co.uk。
+munal.206	节假日营业时间
+munal.207	圣诞节和新年
+munal.208	12月24日
+munal.209	12月25日
+munal.210	12月26日
+munal.211	12月27日
+munal.212	1月1日
+munal.213	加入我们
+munal.214	现有职位
+munal.215	2 个职位
+munal.216	厨房帮工
+munal.217	全职
+munal.218	1 个职位
+munal.219	外卖骑手
+munal.220	全职 · 需自备摩托车
+munal.221	如何申请
+munal.222	欢迎亲自来店，或将简历发送至
+munal.223	，注明由经理收。
+munal.224	手机：
+munal.225	联系我们
+munal.226	地址
+munal.227	Putney, London SW15 5QL
+munal.228	营业时间
+munal.229	每晚 17:00 起
+munal.230	今日营业时间请来电询问
+munal.231	我们的菜品种类丰富，不妨看看
+munal.232	我们的菜单
+munal.233	，亲自挑选。
+munal.234	扫码点餐
+munal.235	用手机相机扫描这里，直接下单，可自取或外送。
+munal.236	在这里找到我们：
+munal.237	关注我们：
+munal.238	请填写高亮显示的字段。
+munal.239	您的邮件应用应该已经打开。如果没有，请致电 020 8876 3083。
+munal.240	快速联系
+munal.241	Munal Tandoori，最好的尼泊尔美食，创立于 1990 年
+munal.242	白色桌布上的黄油鸡、羊肉咖喱、香料饭、大蒜馕和薄脆饼
+munal.243	服务
+munal.244	棕尾虹雉
+munal.245	搜索：korma、naan、momo…
+munal.246	菜单分类
+munal.247	含腰果
+munal.248	含腰果
+munal.249	辣
+munal.250	辣
+munal.251	特辣
+munal.252	特辣
+munal.253	滋滋作响的坦都里综合烤肉，有鸡肉、羊肉提卡、烤肉串和大虾
+munal.254	时间、饮食需求、场合…
+munal.255	指向 munal-tandoori.co.uk 的二维码
+munal.256	地图：Munal Tandoori, 393 Upper Richmond Road
+munal.257	致电 Munal Tandoori：020 8876 3083
+ps.alma.0	财务管理
+ps.alma.1	欢迎回来
+ps.alma.2	使用您的电子邮箱或 CPF 和密码登录系统。
+ps.alma.3	电子邮箱/CPF
+ps.alma.4	输入您的电子邮箱或 CPF
+ps.alma.5	密码
+ps.alma.6	输入您的密码
+ps.alma.7	忘记密码？
+ps.alma.8	登录
+ps.alma.9	登录遇到问题？请联系系统管理员。
+ps.paladsys.0	技术
+ps.paladsys.1	本该如此
+ps.paladsys.2	我们为追求性能、可用性和掌控力的机构开发和运营云计算与数据韧性技术。
+ps.paladsys.3	技术自主
+ps.paladsys.4	本土研发，<br>由巴西人主导。
+ps.paladsys.5	技术架构
+ps.paladsys.6	本土掌控。<br>国际标准。
+ps.paladsys.7	业务连续性
+ps.paladsys.8	数据完好保存。<br>业务持续运转。
+ps.cooperam.0	每日班次管理
+ps.cooperam.1	欢迎回来
+ps.cooperam.2	输入您注册的电子邮箱以访问系统。
+ps.cooperam.3	电子邮箱
+ps.cooperam.4	密码
+ps.cooperam.5	继续
+ps.cooperam.6	登录遇到问题？请联系办公室。

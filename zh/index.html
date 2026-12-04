@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Natan Souza · 网页开发者</title>
+  <meta name="description" content="Natan Souza 设计并开发网站和网页系统，每一个都有自己的个性。转动轮盘，亲自试用每个项目。">
+  <meta name="theme-color" content="#08154c">
+  <!-- alt -->
+  <link rel="alternate" hreflang="en" href="https://natansouza-dev.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://natansouza-dev.github.io/pt/">
+  <link rel="alternate" hreflang="es" href="https://natansouza-dev.github.io/es/">
+  <link rel="alternate" hreflang="fr" href="https://natansouza-dev.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://natansouza-dev.github.io/de/">
+  <link rel="alternate" hreflang="it" href="https://natansouza-dev.github.io/it/">
+  <link rel="alternate" hreflang="nl" href="https://natansouza-dev.github.io/nl/">
+  <link rel="alternate" hreflang="ja" href="https://natansouza-dev.github.io/ja/">
+  <link rel="alternate" hreflang="ko" href="https://natansouza-dev.github.io/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://natansouza-dev.github.io/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://natansouza-dev.github.io/">
+  <!-- /alt -->
+  <link rel="canonical" href="https://natansouza-dev.github.io/zh/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Natan Souza · 网页开发者">
+  <meta property="og:description" content="十个项目，十种个性。转动轮盘，亲自试用每个网站。">
+  <meta property="og:url" content="https://natansouza-dev.github.io/zh/">
+  <meta property="og:image" content="https://natansouza-dev.github.io/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+  <!-- The projects' own typefaces: loaded without blocking the page -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-theme="cooperam">
+  <a class="skip" href="#projects">跳到项目列表</a>
+
+  <header class="top">
+    <a class="mark" href="#top"><span class="mark-ns" aria-hidden="true">ns</span><span class="mark-name">Natan Souza</span></a>
+    <nav class="top-nav" aria-label="主导航">
+      <a href="#work">作品</a>
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <div class="lang" id="lang">
+      <button class="lang-btn" id="lang-btn" type="button" aria-expanded="false" aria-controls="lang-pop" title="语言">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>
+        <span class="lang-code" aria-hidden="true">ZH</span><span class="sr">语言: 中文</span>
+      </button>
+      <div class="lang-pop" id="lang-pop" hidden>
+        <label class="sr" for="lang-q">查找语言</label>
+        <input class="lang-q" id="lang-q" type="text" placeholder="输入首字母…" data-none="没有以这个字母开头的语言。" autocomplete="off" spellcheck="false" aria-describedby="lang-n">
+        <!-- langs -->
+        <ul class="lang-list" id="lang-list">
+          <li><a href="/" hreflang="en" lang="en" data-names="English|英语"><b>English</b><small lang="zh-CN">英语</small></a></li>
+          <li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-names="Português|Portuguese|葡萄牙语"><b>Português</b><small lang="zh-CN">葡萄牙语</small></a></li>
+          <li><a href="/es/" hreflang="es" lang="es" data-names="Español|Spanish|西班牙语"><b>Español</b><small lang="zh-CN">西班牙语</small></a></li>
+          <li><a href="/fr/" hreflang="fr" lang="fr" data-names="Français|French|法语"><b>Français</b><small lang="zh-CN">法语</small></a></li>
+          <li><a href="/de/" hreflang="de" lang="de" data-names="Deutsch|German|德语"><b>Deutsch</b><small lang="zh-CN">德语</small></a></li>
+          <li><a href="/it/" hreflang="it" lang="it" data-names="Italiano|Italian|意大利语"><b>Italiano</b><small lang="zh-CN">意大利语</small></a></li>
+          <li><a href="/nl/" hreflang="nl" lang="nl" data-names="Nederlands|Dutch|荷兰语"><b>Nederlands</b><small lang="zh-CN">荷兰语</small></a></li>
+          <li><a href="/ja/" hreflang="ja" lang="ja" data-names="日本語|Japanese|日语"><b>日本語</b><small lang="zh-CN">日语</small></a></li>
+          <li><a href="/ko/" hreflang="ko" lang="ko" data-names="한국어|Korean|韩语"><b>한국어</b><small lang="zh-CN">韩语</small></a></li>
+          <li><a href="/zh/" hreflang="zh-CN" lang="zh-CN" aria-current="page" data-names="中文|Chinese"><b>中文</b></a></li>
+        </ul>
+        <!-- /langs -->
+        <p class="lang-none" id="lang-n" role="status"></p>
+      </div>
+    </div>
+    <a class="top-cta" href="https://wa.me/5567996277029?text=%E4%BD%A0%E5%A5%BD%20Natan%EF%BC%8C%E6%88%91%E7%9C%8B%E4%BA%86%E4%BD%A0%E7%9A%84%E4%BD%9C%E5%93%81%E9%9B%86" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
+  </header>
+
+  <main id="top">
+    <!-- ================= THE WHEEL ================= -->
+    <section id="work" class="wheel" aria-labelledby="wheel-title" aria-roledescription="carousel">
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+      <div class="wheel-head">
+        <h1 id="wheel-title" class="wheel-title">Natan Souza <span>打造有个性的网站。</span></h1>
+        <p class="wheel-hint" aria-hidden="true"><span class="hint-desk">拖动、使用方向键，或点击一部手机。</span><span class="hint-mob">滑动手机。</span></p>
+      </div>
+
+      <div class="scene" id="scene" tabindex="0" aria-label="项目轮盘。用左右方向键转动。">
+        <div class="ring" id="ring"></div>
+      </div>
+
+      <div class="wheel-foot">
+        <div class="info" id="info" aria-live="polite"></div>
+        <div class="controls">
+          <button class="ctrl" type="button" id="prev" aria-label="上一个项目"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="dots" id="dots" role="group" aria-label="Jump to a project"></div>
+          <p class="count" id="count" aria-hidden="true">01 / 10</p>
+          <button class="ctrl" type="button" id="next" aria-label="下一个项目"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <!-- Source of truth for every project. With JavaScript it feeds the wheel; without it, it is a plain list. -->
+      <ol class="projects" id="projects" aria-label="项目">
+        <li data-key="cooperam" data-theme="cooperam" data-poster="../img/work/cooperam.webp" data-site="https://sistemacooperam.com.br" data-private>
+          <p class="p-meta"><span class="tag">运行中</span> 网页系统 · 巴西</p>
+          <h2 class="p-name">Cooperam</h2>
+          <p class="p-text">为一家劳动合作社管理日班、排班和社员付款，采用两步登录，支持浅色和深色模式。已上线并在使用中。</p>
+          <p class="p-links"><a class="go" href="https://sistemacooperam.com.br" target="_blank" rel="noopener">查看系统 <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li data-key="paladsys" data-theme="paladsys" data-poster="../img/work/paladsys.webp" data-site="https://novo.paladsys.com/" data-private>
+          <p class="p-meta"><span class="tag">已上线</span> 企业网站 · 巴西</p>
+          <h2 class="p-name">Paladsys</h2>
+          <p class="p-text">一家开发和运营云计算与数据韧性技术的巴西公司的网站。深色、精准、沉稳，旨在赢得大型机构的信任。</p>
+          <p class="p-links"><a class="go" href="https://novo.paladsys.com/" target="_blank" rel="noopener">查看网站 <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li data-key="alma" data-theme="alma" data-poster="../img/work/alma.webp">
+          <p class="p-meta"><span class="tag">即将上线</span> 网页系统 · 巴西</p>
+          <h2 class="p-name">Alma Pantaneira</h2>
+          <p class="p-text">为 Médicos do Pantanal 打造的财务管理系统。用邮箱或 CPF 登录，采用球队队徽的绿色和金色。即将上线。</p>
+          <p class="p-links"><span class="soon">尚未公开</span></p>
+        </li>
+        <li data-key="munal" data-theme="munal" data-poster="../img/work/munal.webp" data-src="/munal-tandoori-concept/" data-scores="87,100,96">
+          <p class="p-meta">尼泊尔餐厅 · 伦敦帕特尼</p>
+          <h2 class="p-name">Munal Tandoori</h2>
+          <p class="p-text">从一份 PDF 中拯救出来的 123 道菜。每个价格、辣度和坚果提示都放在一个数据文件里，菜单一次只显示一个分类，还能搜索。</p>
+          <p class="p-links"><a class="go" href="/munal-tandoori-concept/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/munal-tandoori-concept" target="_blank" rel="noopener">代码</a></p>
+        </li>
+        <li data-key="vanilla" data-theme="vanilla" data-poster="../img/work/vanilla.webp" data-src="/vanilla-patisserie-concept/" data-scores="91,96,100">
+          <p class="p-meta">甜品店 · 伦敦罗汉普顿</p>
+          <h2 class="p-name">Vanilla Patisserie</h2>
+          <p class="p-text">一个可以玩的蛋糕设计器：尺寸、蛋糕胚、夹馅、装饰。切开的蛋糕实时变化，设计直接发送到店里。</p>
+          <p class="p-links"><a class="go" href="/vanilla-patisserie-concept/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/vanilla-patisserie-concept" target="_blank" rel="noopener">代码</a></p>
+        </li>
+        <li data-key="ostuni" data-theme="ostuni" data-poster="../img/work/ostuni.webp" data-src="/ostuni-restaurant-concept/" data-scores="100,100,100">
+          <p class="p-meta">意大利餐厅 · 伦敦帕特尼</p>
+          <h2 class="p-name">Ostuni</h2>
+          <p class="p-text">海军蓝和金色，正是餐厅本来的样子。会动的手绘新鲜意面，以及一道一道上菜的菜单。</p>
+          <p class="p-links"><a class="go" href="/ostuni-restaurant-concept/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/ostuni-restaurant-concept" target="_blank" rel="noopener">代码</a></p>
+        </li>
+        <li data-key="lila" data-theme="lila" data-poster="../img/work/lila.webp" data-src="/lila-thai-concept/" data-scores="100,100,100">
+          <p class="p-meta">泰国餐厅 · 伦敦帕特尼</p>
+          <h2 class="p-name">Lila Thai</h2>
+          <p class="p-text">"Lila" 是丁香紫的意思，餐厅里就像一片丛林。深绿、兰花紫、一进门就绽放的兰花，还有实时的"营业中"标识。</p>
+          <p class="p-links"><a class="go" href="/lila-thai-concept/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/lila-thai-concept" target="_blank" rel="noopener">代码</a></p>
+        </li>
+        <li data-key="cafejoy" data-theme="cafejoy" data-poster="../img/work/cafejoy.webp" data-src="/cafe-joy-concept/" data-scores="95,100,100">
+          <p class="p-meta">社区咖啡馆 · 伦敦罗汉普顿</p>
+          <h2 class="p-name">Cafe Joy</h2>
+          <p class="p-text">价格原本写在柜台后的黑板上。现在装进了口袋，还有一个显示每种杯型价格的饮品选择器。</p>
+          <p class="p-links"><a class="go" href="/cafe-joy-concept/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/cafe-joy-concept" target="_blank" rel="noopener">代码</a></p>
+        </li>
+        <li data-key="fogo" data-theme="fogo" data-poster="../img/work/fogo.webp" data-src="/fogo-lento/" data-scores="100,100,100">
+          <p class="p-meta"><span class="tag">Demo</span> 巴西烤肉</p>
+          <h2 class="p-name">Fogo Lento</h2>
+          <p class="p-text">木炭、余烬和慢火。飘浮的火星、分页菜单，以及带表单校验的订座功能。</p>
+          <p class="p-links"><a class="go" href="/fogo-lento/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/fogo-lento" target="_blank" rel="noopener">代码</a></p>
+        </li>
+        <li data-key="lumen" data-theme="lumen" data-poster="../img/work/lumen.webp" data-src="/lumen-dental/" data-scores="100,100,100">
+          <p class="p-meta"><span class="tag">Demo</span> 牙科诊所</p>
+          <h2 class="p-name">Lumen Dental</h2>
+          <p class="p-text">三步完成预约：一项服务、一个日期、一个空闲时段。会自动更新的"最近可约"标签，以及解答常见来电问题的 FAQ。</p>
+          <p class="p-links"><a class="go" href="/lumen-dental/" target="_blank" rel="noopener">打开网站 <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/lumen-dental" target="_blank" rel="noopener">代码</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= THE DEVELOPER ================= -->
+    <section id="about" class="dev" aria-labelledby="dev-title">
+      <div class="dev-visual" aria-hidden="true">
+        <div class="orbit" id="orbit">
+          <svg class="ring-svg r1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <svg class="ring-svg r2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <div class="avatar" id="avatar"><img src="../img/natan.webp" alt="" width="420" height="420" loading="lazy" decoding="async"></div>
+          <div class="sats" id="sats">
+            <span class="sat" data-k="fe" style="--brand:#61dafb"><span class="sat-in">React</span></span>
+            <span class="sat" data-k="fe" style="--brand:#f7df1e"><span class="sat-in">JavaScript</span></span>
+            <span class="sat" data-k="be" style="--brand:#8892bf"><span class="sat-in">PHP</span></span>
+            <span class="sat" data-k="fe" style="--brand:#e34f26"><span class="sat-in">HTML</span></span>
+            <span class="sat" data-k="be" style="--brand:#ffd43b"><span class="sat-in">Python</span></span>
+            <span class="sat" data-k="fe" style="--brand:#2965f1"><span class="sat-in">CSS</span></span>
+            <span class="sat" data-k="be" style="--brand:#f29111"><span class="sat-in">MySQL</span></span>
+            <span class="sat" data-k="tool" style="--brand:#f05032"><span class="sat-in">Git</span></span>
+            <span class="sat" data-k="tool" style="--brand:#ffffff"><span class="sat-in">Vercel</span></span>
+          </div>
+          <span class="glyph g1">&lt;/&gt;</span><span class="glyph g2">{ }</span><span class="glyph g3">=&gt;</span><span class="glyph g4">;</span>
+        </div>
+      </div>
+
+      <div class="dev-copy">
+        <p class="eyebrow">开发者</p>
+        <h2 id="dev-title" class="dev-title">你好，我是 Natan。<br><span>整个项目我一人搞定。</span></h2>
+        <p class="dev-lede">前端、后端、数据库和部署。从第一条消息到上线那天，你只需要和一个人沟通。</p>
+
+        <ul class="skills" aria-label="技能">
+          <li><span class="sk-k">Front end</span><span class="sk-v">React · JavaScript · HTML · CSS</span></li>
+          <li><span class="sk-k">Back end</span><span class="sk-v">PHP · Python · MySQL</span></li>
+          <li><span class="sk-k">上线</span><span class="sk-v">Git · GitHub · Vercel</span></li>
+        </ul>
+
+        <p class="eyebrow eyebrow-sm">我能为你打造什么</p>
+        <ul class="services">
+          <li><button type="button" data-goto="cooperam"><span class="sv-n">01</span><span class="sv-t">网页系统</span><span class="sv-d">登录、仪表盘、排班、付款。</span><span class="sv-see">查看 Cooperam <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="munal"><span class="sv-n">02</span><span class="sv-t">改版</span><span class="sv-d">保留你已有的一切，让它在手机上好用。</span><span class="sv-see">查看 Munal Tandoori <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="vanilla"><span class="sv-n">03</span><span class="sv-t">商家网站</span><span class="sv-d">从你的店里提炼出的风格，加上顾客会用的工具。</span><span class="sv-see">查看 Vanilla Patisserie <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="lumen"><span class="sv-n">04</span><span class="sv-t">落地页</span><span class="sv-d">一个页面，一个目标：一次预约、一通电话、一笔订单。</span><span class="sv-see">查看 Lumen Dental <span aria-hidden="true">↑</span></span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS: four giant numbers that fill up ================= -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <p class="eyebrow">合作流程</p>
+      <h2 id="process-title" class="pr-title">清楚的报价。书面的范围。<mark>没有意外。</mark></h2>
+      <ol class="pr-row" id="pr-row">
+        <li class="pr-step is-on"><span class="pr-n" aria-hidden="true">01</span><h3>了解需求</h3><p>一通简短的电话或几条消息。你的顾客需要找到什么，接下来该做什么？</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">02</span><h3>视觉风格</h3><p>你的颜色、你的标志、你的故事，变成别人没有的样子。</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">03</span><h3>开发</h3><p>移动优先，无障碍且快速，过程中会简短地同步进展。</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">04</span><h3>上线</h3><p>在真实手机上测试后上线，包含一轮修改。</p></li>
+      </ol>
+    </section>
+
+    <!-- ================= MANIFESTO: a paint-chip fan of the ten identities ================= -->
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <div class="mf-copy">
+        <p class="eyebrow">原则</p>
+        <h2 id="manifesto-title" class="mf-title">不用<span class="strike">模板<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 60 10, 120 34, 180 18 S 270 12, 296 22"/></svg></span>。每家店都有自己的<span class="voice-wrap"><span class="voice" id="voice">声音。</span></span></h2>
+        <p class="mf-sub">十家店，十套配色，十种字体。滑动它们，像翻色卡一样，或点一个颜色把它拿到最前面。</p>
+        <ul class="proof" aria-label="数字一览">
+          <li><strong data-count="10">10</strong><span>个已完成项目</span></li>
+          <li><strong data-count="10">10</strong><span>种个性，各不相同</span></li>
+          <li><strong data-count="99">99</strong><span>平均无障碍得分（满分 100）</span></li>
+          <li><strong data-count="24" data-suffix="h">24h</strong><span>内回复</span></li>
+        </ul>
+      </div>
+
+      <div class="fan-wrap">
+        <ul class="fan" id="fan" aria-label="十种个性">
+          <li><button class="chip" type="button" data-theme="cooperam" data-key="cooperam" style="--i:0;--p:0"><span class="c-aa">Aa</span><span class="c-name">Cooperam</span><span class="c-hex">#08154C</span></button></li>
+          <li><button class="chip" type="button" data-theme="paladsys" data-key="paladsys" style="--i:1;--p:1"><span class="c-aa">Aa</span><span class="c-name">Paladsys</span><span class="c-hex">#030D15</span></button></li>
+          <li><button class="chip" type="button" data-theme="alma" data-key="alma" style="--i:2;--p:2"><span class="c-aa">Aa</span><span class="c-name">Alma Pantaneira</span><span class="c-hex">#1E7A3E</span></button></li>
+          <li><button class="chip" type="button" data-theme="munal" data-key="munal" style="--i:3;--p:3"><span class="c-aa">Aa</span><span class="c-name">Munal Tandoori</span><span class="c-hex">#FFF3E3</span></button></li>
+          <li><button class="chip" type="button" data-theme="vanilla" data-key="vanilla" style="--i:4;--p:4"><span class="c-aa">Aa</span><span class="c-name">Vanilla Patisserie</span><span class="c-hex">#F3EBE2</span></button></li>
+          <li><button class="chip" type="button" data-theme="ostuni" data-key="ostuni" style="--i:5;--p:5"><span class="c-aa">Aa</span><span class="c-name">Ostuni</span><span class="c-hex">#1C283A</span></button></li>
+          <li><button class="chip" type="button" data-theme="lila" data-key="lila" style="--i:6;--p:6"><span class="c-aa">Aa</span><span class="c-name">Lila Thai</span><span class="c-hex">#173A2F</span></button></li>
+          <li><button class="chip" type="button" data-theme="cafejoy" data-key="cafejoy" style="--i:7;--p:7"><span class="c-aa">Aa</span><span class="c-name">Cafe Joy</span><span class="c-hex">#FFC93C</span></button></li>
+          <li><button class="chip" type="button" data-theme="fogo" data-key="fogo" style="--i:8;--p:8"><span class="c-aa">Aa</span><span class="c-name">Fogo Lento</span><span class="c-hex">#14110F</span></button></li>
+          <li><button class="chip" type="button" data-theme="lumen" data-key="lumen" style="--i:9;--p:9"><span class="c-aa">Aa</span><span class="c-name">Lumen Dental</span><span class="c-hex">#E3F6EE</span></button></li>
+        </ul>
+        <span class="fan-pin" aria-hidden="true"></span>
+        <button class="fan-go" type="button" id="fan-go">查看 <b id="fan-go-name">Lumen Dental</b> <span aria-hidden="true">↑</span></button>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT: a postcard from Campo Grande ================= -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <article class="postcard">
+        <div class="pc-msg">
+          <p class="eyebrow">联系</p>
+          <h2 id="contact-title" class="pc-title">想让你的店上线吗？</h2>
+          <p class="pc-text">告诉我你做什么、你的顾客是谁。我在巴西大坎普，24 小时内回复。</p>
+          <p class="pc-sig">Natan</p>
+        </div>
+        <div class="pc-addr">
+          <div class="pc-stamp"><img src="../img/natan-240.webp" alt="" width="240" height="240" loading="lazy"></div>
+          <div class="pc-postmark" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="pm-c" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#pm-c">CAMPO GRANDE · MS · BRAZIL ·</textPath></text></svg>
+            <span id="pm-date">2026</span>
+          </div>
+          <div class="pc-lines">
+            <a class="pc-wa" href="https://wa.me/5567996277029?text=%E4%BD%A0%E5%A5%BD%20Natan%EF%BC%8C%E6%88%91%E7%9C%8B%E4%BA%86%E4%BD%A0%E7%9A%84%E4%BD%9C%E5%93%81%E9%9B%86" target="_blank" rel="noopener"><small>WhatsApp</small>+55 67 99627-7029 <span aria-hidden="true">→</span></a>
+            <a href="mailto:work.natansouza@gmail.com?subject=%E6%96%B0%E9%A1%B9%E7%9B%AE"><small>邮箱</small>work.natansouza@gmail.com</a>
+            <a href="https://github.com/natansouza-dev" target="_blank" rel="noopener"><small>GitHub</small>natansouza-dev</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ================= LIVE VIEW ================= -->
+  <div class="live" id="live" hidden role="dialog" aria-modal="true" aria-labelledby="live-name">
+    <div class="live-device" id="live-device">
+      <div class="live-screen" id="live-screen"></div>
+    </div>
+    <div class="live-side">
+      <p class="live-tag"><span class="dot" aria-hidden="true"></span> 在线网站</p>
+      <p class="live-name" id="live-name"></p>
+      <p class="live-help">这是真实的网站，不是视频。滚动、打开菜单、点点按钮试试。</p>
+      <div class="live-actions">
+        <a class="btn btn-solid" id="live-open" href="#" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a>
+        <button class="btn btn-ghost" type="button" id="live-close">返回轮盘</button>
+      </div>
+    </div>
+    <div class="live-mob-bar"><a id="live-open-m" href="#" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a></div>
+    <button class="live-x" type="button" id="live-x" aria-label="关闭在线预览"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+
+  <script>window.I18N = {"scores": ["性能", "无障碍", "最佳做法"], "scoresLabel": "Google Lighthouse 移动端评分", "try": "在线试用", "live": "在线网站", "locale": "zh-CN"};</script>
+  <script src="../live.js" defer></script>
+  <script src="../script.js" defer></script>
+</body>
+</html>

@@ -563,3 +563,6 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
   .p-links a, .p-links button { padding: .6rem .8rem; font-size: .76rem; }
   .i-no { font-size: 3.6rem; }
 }
+
+/* Korean breaks lines between words, not inside them */
+:lang(ko) { word-break: keep-all; }
