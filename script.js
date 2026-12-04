@@ -306,48 +306,96 @@
   const avatar = $("avatar");
   if (orbit && sats.length) {
     let angle = 0, running = false, last = 0;
-    // Each chip floats like a balloon on a soft string: it can be flicked or dragged anywhere
-    // inside the outer blue ring, then drifts slowly back to its orbit.
-    const body = sats.map(() => ({ ox: 0, oy: 0, vx: 0, vy: 0, drag: null, phase: Math.random() * 6.28 }));
+    // Each chip floats like a balloon on a soft string. Drag or throw it anywhere inside the outer blue ring.
+    // A tap sends it to the middle, where the chips pile up and stick together; when the last one arrives,
+    // the pile holds for a moment and then slowly comes apart, the chips pushing each other away.
+    const body = sats.map(() => ({ ox: 0, oy: 0, vx: 0, vy: 0, px: 0, py: 0, drag: null, phase: Math.random() * 6.28, gathered: false, slot: 0 }));
     const base = [];
+    let gatheredCount = 0, releaseAt = 0, holdTimer = 0;
+    const slotPos = (k, size) => {                         // a loose, organic pile around the centre
+      if (!k) return [0, 0];
+      const r = size * 0.085 * Math.sqrt(k), a = k * 2.39996;
+      return [Math.cos(a) * r * 1.35, Math.sin(a) * r * 0.75];
+    };
+    const release = () => {
+      releaseAt = performance.now();
+      body.forEach((b, i) => {
+        const dirx = b.px || (Math.random() - 0.5), diry = b.py || (Math.random() - 0.5), d = Math.hypot(dirx, diry) || 1;
+        b.gathered = false;
+        b.ox = b.px - base[i][0]; b.oy = b.py - base[i][1];
+        const sp = 40 + Math.random() * 40;               // slow drift apart
+        b.vx = (dirx / d) * sp; b.vy = (diry / d) * sp;
+      });
+      gatheredCount = 0;
+      sats.forEach((s) => s.classList.remove("is-hot"));
+    };
     const place = (dt = 0) => {
       const size = orbit.clientWidth;
       const R = size * 0.78;
       const LIMIT = size * 0.86;                             // the outer blue ring
-      sats.forEach((s, i) => {
+      const now = performance.now();
+      const since = (now - releaseAt) / 1000;
+      const springK = releaseAt && since < 6 ? 2.2 * Math.max(0.02, (since - 1.5) / 4.5) : 2.2; // a slow return after the pile breaks
+      const repel = releaseAt && since < 6 ? (1 - since / 6) : 0;
+      // current absolute positions, for the push between chips
+      const pos = sats.map((s, i) => {
         const a = angle + (i / sats.length) * Math.PI * 2;
-        const tilt = i % 2 ? 0.34 : -0.22;                 // two tilted orbits
-        const bx = Math.cos(a) * R, z = Math.sin(a), by = Math.sin(a) * R * tilt;
-        base[i] = [bx, by];
+        const tilt = i % 2 ? 0.34 : -0.22;
+        base[i] = [Math.cos(a) * R, Math.sin(a) * R * tilt, Math.sin(a)];
         const b = body[i];
-        if (!b.drag && dt) {
-          // soft spring back to the orbit, light damping, a little buoyant wobble while loose
-          const loose = Math.min(1, Math.hypot(b.ox, b.oy) / 40);
-          b.phase += dt * 2.2;
-          b.vx += (-2.2 * b.ox - 1.15 * b.vx + Math.sin(b.phase) * 30 * loose) * dt;
-          b.vy += (-2.2 * b.oy - 1.15 * b.vy + Math.cos(b.phase * 0.8) * 22 * loose) * dt;
-          b.ox += b.vx * dt; b.oy += b.vy * dt;
+        return b.gathered ? [b.px, b.py] : [base[i][0] + b.ox, base[i][1] + b.oy];
+      });
+      sats.forEach((s, i) => {
+        const [bx, by, z] = base[i];
+        const b = body[i];
+        let x, y;
+        if (b.gathered) {
+          // pulled firmly into its place in the pile
+          const [tx, ty] = slotPos(b.slot, size);
+          if (dt && !b.drag) {
+            b.vx += (14 * (tx - b.px) - 5.5 * b.vx) * dt;
+            b.vy += (14 * (ty - b.py) - 5.5 * b.vy) * dt;
+            b.px += b.vx * dt; b.py += b.vy * dt;
+          }
+          x = b.px; y = b.py;
+        } else {
+          if (!b.drag && dt) {
+            const loose = Math.min(1, Math.hypot(b.ox, b.oy) / 40);
+            b.phase += dt * 2.2;
+            let fx = -springK * b.ox - 1.15 * b.vx + Math.sin(b.phase) * 30 * loose;
+            let fy = -springK * b.oy - 1.15 * b.vy + Math.cos(b.phase * 0.8) * 22 * loose;
+            if (repel) {
+              pos.forEach(([qx, qy], j) => {
+                if (j === i) return;
+                const dx = pos[i][0] - qx, dy = pos[i][1] - qy, d = Math.hypot(dx, dy) || 1;
+                if (d < 140) { const f = 260 * repel * (1 - d / 140); fx += (dx / d) * f; fy += (dy / d) * f; }
+              });
+            }
+            b.vx += fx * dt; b.vy += fy * dt;
+            b.ox += b.vx * dt; b.oy += b.vy * dt;
+          }
+          x = bx + b.ox; y = by + b.oy;
         }
         // keep it inside the outer ring, bouncing softly off the edge
-        let x = bx + b.ox, y = by + b.oy;
         const hw = s.offsetWidth / 2, d = Math.hypot(x, y), max = LIMIT - hw;
         if (d > max) {
           const nx = x / d, ny = y / d;
-          x = nx * max; y = ny * max; b.ox = x - bx; b.oy = y - by;
+          x = nx * max; y = ny * max;
+          if (!b.gathered) { b.ox = x - bx; b.oy = y - by; }
           const vn = b.vx * nx + b.vy * ny;
           if (vn > 0) { b.vx -= 1.6 * vn * nx; b.vy -= 1.6 * vn * ny; }
         }
-        // on narrow phones the ring is wider than the screen: keep thrown chips on screen too
+        // on narrow phones the ring is wider than the screen: keep chips on screen too
         const halfW = innerWidth / 2 - 6 - hw;
-        if (b.ox && Math.abs(x) > halfW && Math.abs(bx) <= halfW) {
+        if (!b.gathered && b.ox && Math.abs(x) > halfW && Math.abs(bx) <= halfW) {
           x = Math.sign(x) * halfW; b.ox = x - bx; if (Math.sign(b.vx) === Math.sign(x)) b.vx *= -0.6;
         }
-        const lift = Math.min(1, Math.hypot(b.ox, b.oy) / 60);
+        const lift = b.gathered ? 1 : Math.min(1, Math.hypot(b.ox, b.oy) / 60);
         const scale = (0.78 + (z + 1) * 0.16) * (1 - lift) + 1.08 * lift;
         const tiltDeg = Math.max(-25, Math.min(25, b.vx * 0.05));
         s.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${tiltDeg.toFixed(1)}deg) scale(${scale.toFixed(3)})`;
         s.style.opacity = Math.max(0.35 + (z + 1) * 0.33, lift).toFixed(2);
-        s.style.zIndex = lift > 0.2 || b.drag ? 6 : z > 0 ? 3 : 0;
+        s.style.zIndex = b.gathered ? 7 + b.slot : lift > 0.2 || b.drag ? 6 : z > 0 ? 3 : 0;
       });
     };
     let speed = 1;                                         // slows down while a chip is under the pointer
@@ -359,11 +407,11 @@
         e.preventDefault();
         s.setPointerCapture?.(e.pointerId);
         b.drag = { x: e.clientX, y: e.clientY, ox: b.ox, oy: b.oy, moved: false, samples: [] };
-        b.vx = b.vy = 0;
+        if (!b.gathered) { b.vx = b.vy = 0; }
         s.classList.add("is-hot");
       });
       s.addEventListener("pointermove", (e) => {
-        if (!b.drag) return;
+        if (!b.drag || b.gathered) return;
         const dx = e.clientX - b.drag.x, dy = e.clientY - b.drag.y;
         if (Math.hypot(dx, dy) > 4) b.drag.moved = true;
         b.ox = b.drag.ox + dx; b.oy = b.drag.oy + dy;
@@ -372,25 +420,29 @@
         while (b.drag.samples.length > 2 && now - b.drag.samples[0][2] > 100) b.drag.samples.shift();
         if (!running) place();
       });
-      const release = () => {
+      const letGo = () => {
         if (!b.drag) return;
-        const sm = b.drag.samples;
-        if (b.drag.moved && sm.length > 1) {
-          // let go: it keeps the speed of the throw
+        const sm = b.drag.samples, moved = b.drag.moved;
+        b.drag = null;
+        if (b.gathered) return;
+        if (moved && sm.length > 1) {
+          // a throw: it keeps the speed it was thrown with
           const [x0, y0, t0] = sm[0], [x1, y1, t1] = sm[sm.length - 1], dt = Math.max(16, t1 - t0) / 1000;
           b.vx = (x1 - x0) / dt; b.vy = (y1 - y0) / dt;
-        } else {
-          // a tap: a gentle push away from the portrait, like flicking a balloon
-          const [bx, by] = base[i], d = Math.hypot(bx, by) || 1, k = 380 + Math.random() * 160;
-          const j = (Math.random() - 0.5) * 0.9;
-          b.vx = (bx / d) * k * Math.cos(j) - (by / d) * k * Math.sin(j);
-          b.vy = (by / d) * k * Math.cos(j) + (bx / d) * k * Math.sin(j) - 120;
+          clearTimeout(s._t); s._t = setTimeout(() => s.classList.remove("is-hot"), 2200);
+          return;
         }
-        b.drag = null;
-        clearTimeout(s._t); s._t = setTimeout(() => s.classList.remove("is-hot"), 2200);
+        // a tap: off to the pile in the middle
+        clearTimeout(s._t);
+        b.px = base[i][0] + b.ox; b.py = base[i][1] + b.oy;
+        b.gathered = true; b.slot = gatheredCount++;
+        if (gatheredCount === sats.length) {
+          clearTimeout(holdTimer);
+          holdTimer = setTimeout(release, 1600);         // all stuck together for a moment, then they let go
+        }
       };
-      s.addEventListener("pointerup", release);
-      s.addEventListener("pointercancel", release);
+      s.addEventListener("pointerup", letGo);
+      s.addEventListener("pointercancel", letGo);
     });
     const loop = (t) => {
       if (!running) return;
