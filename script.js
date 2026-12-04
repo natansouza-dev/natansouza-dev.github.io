@@ -337,6 +337,11 @@
           const vn = b.vx * nx + b.vy * ny;
           if (vn > 0) { b.vx -= 1.6 * vn * nx; b.vy -= 1.6 * vn * ny; }
         }
+        // on narrow phones the ring is wider than the screen: keep thrown chips on screen too
+        const halfW = innerWidth / 2 - 6 - hw;
+        if (b.ox && Math.abs(x) > halfW && Math.abs(bx) <= halfW) {
+          x = Math.sign(x) * halfW; b.ox = x - bx; if (Math.sign(b.vx) === Math.sign(x)) b.vx *= -0.6;
+        }
         const lift = Math.min(1, Math.hypot(b.ox, b.oy) / 60);
         const scale = (0.78 + (z + 1) * 0.16) * (1 - lift) + 1.08 * lift;
         const tiltDeg = Math.max(-25, Math.min(25, b.vx * 0.05));
