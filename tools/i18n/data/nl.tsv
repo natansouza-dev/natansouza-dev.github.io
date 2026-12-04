@@ -1,0 +1,897 @@
+pg000	<title>Natan Souza · Webontwikkelaar</title>
+pg001	content="Natan Souza ontwerpt en bouwt websites en websystemen, elk met een eigen identiteit. Draai aan het wiel en probeer elk project live."
+pg002	<meta property="og:title" content="Natan Souza · Webontwikkelaar">
+pg003	content="Tien projecten, tien identiteiten. Draai aan het wiel en probeer elke website live."
+pg004	Naar de projectenlijst
+pg005	<a href="#work">Projecten</a>
+pg006	<a href="#about">Over mij</a>
+pg007	<a href="#contact">Contact</a>
+pg008	aria-label="Hoofdmenu"
+pg009	bouwt websites met karakter.
+pg010	Sleep, gebruik de pijlen of klik op een telefoon.
+pg011	Veeg over de telefoons.
+pg012	aria-label="Projectwiel. Gebruik de pijltjestoetsen links en rechts om te draaien."
+pg013	aria-label="Vorig project"
+pg014	aria-label="Volgend project"
+pg015	aria-label="Projecten"
+pg016	<span class="tag">In productie</span> Websysteem · Brazilië
+pg017	Dagdiensten, roosters en betalingen aan de leden van een arbeiderscoöperatie, achter een inlog in twee stappen met lichte en donkere modus. Live en in gebruik.
+pg018	Bekijk het systeem
+pg019	<span class="tag">Live</span> Bedrijfswebsite · Brazilië
+pg020	De website van een Braziliaans bedrijf dat cloudcomputing- en dataresilience-technologie ontwikkelt en beheert. Donker, precies en rustig, gemaakt om het vertrouwen van grote organisaties te winnen.
+pg021	Bekijk de website
+pg022	<span class="tag">Binnenkort</span> Websysteem · Brazilië
+pg023	Financieel beheer voor Médicos do Pantanal. Inloggen met e-mail of CPF, in het groen en goud van het eigen teamembleem. Binnenkort live.
+pg024	Nog niet openbaar
+pg025	Nepalees restaurant · Putney, Londen
+pg026	123 gerechten gered uit een pdf. Elke prijs, elk pittigheidsniveau en elke notenwaarschuwing in één databestand, een menu dat één sectie tegelijk toont, en zoeken.
+pg027	Patisserie · Roehampton, Londen
+pg028	Een taartontwerper om mee te spelen: formaat, biscuit, vulling, topping. De opengesneden taart verandert live, en het ontwerp gaat direct naar de winkel.
+pg029	Italiaans restaurant · Putney, Londen
+pg030	Marineblauw en goud, zoals het restaurant zich al kleedt. Handgetekende verse pasta die beweegt, en een menu dat gang voor gang wordt geserveerd.
+pg031	Thais restaurant · Putney, Londen
+pg032	"Lila" betekent lila en de eetzaal is een jungle. Diepgroen, orchideepaars, een orchidee die opbloeit bij binnenkomst en een live bord "nu open".
+pg033	Buurtcafé · Roehampton, Londen
+pg034	De prijzen stonden op een bord achter de toonbank. Nu passen ze in je broekzak, met een drankkiezer die elke maat prijst.
+pg035	Braziliaanse grill
+pg036	Houtskool, gloeiende kolen en langzaam vuur. Zwevende vonken, een menu met tabbladen en tafelreserveringen met formuliercontrole.
+pg037	Tandartspraktijk
+pg038	Afspraak in drie tikken: een behandeling, een datum, een vrij tijdslot. Een label "eerstvolgende plek" dat zichzelf bijwerkt, en een FAQ voor de vragen waarvoor mensen bellen.
+pg039	<p class="eyebrow">De ontwikkelaar</p>
+pg040	Hoi, ik ben Natan.<br><span>Ik bouw het hele ding.</span>
+pg041	Front-end, back-end, database en deploy. Je praat met één persoon, van het eerste bericht tot de dag dat het live gaat.
+pg042	aria-label="Vaardigheden"
+pg043	<span class="sk-k">Opleveren</span>
+pg044	Wat ik voor je kan bouwen
+pg045	<span class="sv-t">Websystemen</span><span class="sv-d">Logins, dashboards, roosters, betalingen.</span><span class="sv-see">Bekijk Cooperam
+pg046	<span class="sv-t">Redesigns</span><span class="sv-d">Houd alles wat je hebt. Laat het werken op een telefoon.</span><span class="sv-see">Bekijk Munal Tandoori
+pg047	<span class="sv-t">Websites voor zaken</span><span class="sv-d">Een identiteit uit je eigen winkel, plus tools die je klanten gebruiken.</span><span class="sv-see">Bekijk Vanilla Patisserie
+pg048	<span class="sv-t">Landingspagina's</span><span class="sv-d">Eén pagina, één doel: een boeking, een telefoontje, een bestelling.</span><span class="sv-see">Bekijk Lumen Dental
+pg049	<p class="eyebrow">Hoe het werkt</p>
+pg050	Duidelijke offerte. Schriftelijke afspraken. <mark>Geen verrassingen.</mark>
+pg051	<h3>Kennismaking</h3><p>Een kort gesprek of een paar berichten. Wat moeten je klanten vinden, en wat moeten ze daarna doen?</p>
+pg052	<h3>Identiteit</h3><p>Jouw kleuren, je logo, je verhaal, omgezet in een stijl die niemand anders heeft.</p>
+pg053	<h3>Bouwen</h3><p>Mobile first, toegankelijk en snel, met korte updates onderweg.</p>
+pg054	<h3>Lancering</h3><p>Live, getest op echte telefoons, met een correctieronde inbegrepen.</p>
+pg055	<p class="eyebrow">De regel</p>
+pg056	class="mf-title">Geen <span class="strike">templates
+pg057	</span>. Elke zaak krijgt een eigen <span class="voice-wrap"><span class="voice" id="voice">stem.</span>
+pg058	Tien zaken, tien paletten, tien lettertypes. Veeg om ze door te bladeren als een kleurenwaaier, of tik op een kleur om hem naar voren te halen.
+pg059	aria-label="In cijfers"
+pg060	<span>projecten gebouwd</span>
+pg061	<span>identiteiten, geen enkele gelijk</span>
+pg062	<span>gemiddelde toegankelijkheid, van 100</span>
+pg063	<span>om te antwoorden</span>
+pg064	id="fan-go">Bekijk <b
+pg065	aria-label="De tien identiteiten"
+pg066	<p class="eyebrow">Contact</p>
+pg067	Je zaak graag online?
+pg068	Vertel me wat je doet en wie je klanten zijn. Ik antwoord binnen 24 uur, vanuit Campo Grande, Brazilië.
+pg069	CAMPO GRANDE · MS · BRAZILIË ·
+pg070	<small>E-mail</small>
+pg071	subject=Nieuw project
+pg072	Live website</p>
+pg073	Dit is de echte website, geen video. Scroll, open het menu, tik op de knoppen.
+pg074	Terug naar het wiel
+pg075	aria-label="Liveweergave sluiten"
+pa0	text=Hoi Natan, ik zag je portfolio
+pa1	Openen in nieuw tabblad
+pa2	Website openen <span
+pa3	>Code</a>
+common.000	Naar de inhoud
+common.001	Menu openen
+common.002	Menu sluiten
+common.003	Menu
+common.004	Bezoek
+common.005	Route
+common.006	Openen in Maps
+common.007	Openingstijden
+common.008	Gesloten
+common.009	Datum
+common.010	Tijd
+common.011	Personen
+common.012	Telefoon
+common.013	E-mail
+common.014	Bellen
+common.015	Telefoon
+common.016	Afhalen
+common.017	Ter plaatse eten
+common.018	Bezorging
+common.019	Tafel reserveren
+common.020	Ons verhaal
+common.021	Reserveringen
+common.022	Lunch
+common.023	Diner
+common.024	Conceptproject ontworpen en gebouwd door
+common.025	Maandag
+common.026	Dinsdag
+common.027	Woensdag
+common.028	Donderdag
+common.029	Vrijdag
+common.030	Zaterdag
+common.031	Zondag
+common.032	vandaag
+common.033	Morgen
+common.034	Hoofdmenu
+common.035	Menu openen
+common.036	Sluiten
+common.037	Foto sluiten
+common.038	Foto
+ostuni.000	Italiaans restaurant
+ostuni.001	Het menu
+ostuni.002	Putney · vanaf 18.00 uur
+ostuni.003	Verse pasta.
+ostuni.004	Familierecepten.
+ostuni.005	Lange Italiaanse avonden.
+ostuni.006	Recepten die van generatie op generatie zijn doorgegeven, ingrediënten uit Italië en van lokale ambachtslieden, en een wijnkaart die bij elk bord past.
+ostuni.007	Bekijk het menu
+ostuni.008	4,8 op Google · 91 reviews
+ostuni.009	Tagliatelle, vers uitgerold
+ostuni.010	Een familietafel,
+ostuni.011	een nieuw hoofdstuk.
+ostuni.012	Ostuni is een familierestaurant. De recepten komen van thuis en zijn van generatie op generatie doorgegeven, gekookt zoals het ons geleerd is.
+ostuni.013	We halen ingrediënten uit Italië en werken met lokale ambachtslieden, zodat elk bord smaakt zoals het hoort. Aan Upper Richmond Road begint ons nieuwe hoofdstuk.
+ostuni.014	Verse
+ostuni.015	pasta
+ostuni.016	Italiaanse
+ostuni.017	ingrediënten
+ostuni.018	Gekozen
+ostuni.019	wijnen
+ostuni.020	Een avond,
+ostuni.021	gang voor gang.
+ostuni.022	Tik op een gang om te proeven.
+ostuni.023	Om te beginnen
+ostuni.024	Zacht, romig en simpel, zoals het hoort
+ostuni.025	Een favoriet om te delen
+ostuni.026	Vers gemaakt
+ostuni.027	Vers uitgerold, het hart van het menu
+ostuni.028	Verse pasta van de dag
+ostuni.029	Vraag wat de keuken vanavond maakt
+ostuni.030	Hoofdgerechten
+ostuni.031	Uit de keuken
+ostuni.032	Hoofdgerechten met ingrediënten uit Italië en van lokale ambachtslieden
+ostuni.033	Om af te sluiten
+ostuni.034	De Italiaanse klassieker
+ostuni.035	Sorbet van Siciliaanse bloedsinaasappel
+ostuni.036	Fris en verkwikkend
+ostuni.037	Om te drinken
+ostuni.038	De perfecte start van de avond
+ostuni.039	Bitter, krachtig, Italiaans
+ostuni.040	Wijnkaart
+ostuni.041	Gekozen om bij het eten te passen
+ostuni.042	Volledig menu en prijzen in het restaurant.
+ostuni.043	Reserveer je
+ostuni.044	tafel.
+ostuni.045	Kies een avond, een tijd en met hoeveel je bent. We laten je de snelste manier zien om te bevestigen.
+ostuni.046	Of bel ons:
+ostuni.047	Deze tafel aanvragen
+ostuni.048	277 Upper Richmond Road,
+ostuni.049	Londen SW15 6SP. 's Avonds vanaf 18.00 uur. Ter plaatse of afhalen.
+ostuni.050	Kies een datum vanaf vandaag.
+ostuni.051	Gangen
+ostuni.052	De gevel van Ostuni aan Upper Richmond Road, met donkergroene luifel en warme lichten
+ostuni.053	Kaart: 277 Upper Richmond Rd, Londen SW15 6SP
+lila.000	Home
+lila.001	Openingstijden
+lila.002	Online bestellen
+lila.003	Thais eten,
+lila.004	tussen de orchideeën.
+lila.005	Een gezellig Thais restaurant aan Upper Richmond Road, vol planten en bloemen. Kom lunchen of dineren, neem het mee of laat het bezorgen.
+lila.006	4,4 op Google · 271 reviews
+lila.007	Schuif aan.
+lila.008	Blijf even.
+lila.009	Warm hout, donkerblauwe stoelen, gouden kussens en overal planten. Lila Thai is de plek voor een familiediner, bijpraten met vrienden of een rustige maaltijd alleen.
+lila.010	Geniet van onze selectie Thaise en Aziatische gerechten, bij de lunch of het diner.
+lila.011	Veganistische opties
+lila.012	Vegetarisch
+lila.013	Halal-opties
+lila.014	Kinderen welkom
+lila.015	Honger thuis?
+lila.016	Bekijk het hele menu en bestel online in een paar tikken.
+lila.017	Menu bekijken en bestellen
+lila.018	Lunch en diner,
+lila.019	zes dagen per week.
+lila.020	De gouden markering laat zien waar we nu zijn, in Londense tijd.
+lila.021	Londen SW15 6TL.
+lila.022	Lila Thai, home
+lila.023	Openingstijden per dag
+lila.024	Binnen bij Lila Thai: houten tafels met menukaarten, donkerblauwe banken, mosterdgele kussens en planten
+lila.025	Kaart: 320 Upper Richmond Rd, Londen SW15 6TL
+fogo.000	Braziliaanse grill · Austin, TX
+fogo.001	Langzaam gegaard.
+fogo.002	Boven echt vuur.
+fogo.003	Picanha, worstjes en gegrilde ananas, gegaard boven eikenhout zoals in het zuiden van Brazilië. Kom met honger.
+fogo.004	Bekijk het menu
+fogo.005	Open
+fogo.006	Di t/m zo
+fogo.007	17.00 tot 23.00 uur
+fogo.008	Hout
+fogo.009	Texaanse eik
+fogo.010	Een stukje
+fogo.011	, in Texas.
+fogo.012	In het zuiden van Brazilië betekent zondag churrasco: familie rond het vuur, vlees aan lange spiesen, niemand heeft haast. Fogo Lento brengt diezelfde tafel naar Austin.
+fogo.013	We zouten onze picanha alleen met grof zout, laten het vuur het werk doen en serveren hem direct van de spies. Al het andere, van de zwarte bonen tot de pão de queijo, maken we elke dag zelf.
+fogo.014	langzaam gegaarde feijoada
+fogo.015	ingrediënten in onze picanha: rund, zout, vuur
+fogo.016	zelfgemaakt
+fogo.017	Van het vuur
+fogo.018	Grill
+fogo.019	Voorgerechten
+fogo.020	Bijgerechten
+fogo.021	Desserts
+fogo.022	Staartstuk met grof zout, van de spies gesneden
+fogo.023	Flank steak met knoflook en chimichurri
+fogo.024	Zelfgemaakte varkensworst, gegrild boven eik
+fogo.025	Kippendijen in bacon gewikkeld
+fogo.026	Churrasco voor twee
+fogo.027	Picanha, fraldinha, linguiça, kip en alle bijgerechten
+fogo.028	Warme kaasbroodjes, zes stuks
+fogo.029	Krokante kipkroketten met catupiry-kaas
+fogo.030	Gefrituurd deegpasteitje gevuld met gekruid rundvlees
+fogo.031	Gegrilde provolone
+fogo.032	Met oregano en een scheutje honing
+fogo.033	Zwarte bonenstoof met varkensvlees, 14 uur gegaard
+fogo.034	Geroosterd maniokmeel met bacon en ui
+fogo.035	Salsa van tomaat, ui en paprika
+fogo.036	Gegrilde ananas
+fogo.037	Met kaneel en bruine suiker
+fogo.038	Chocoladetruffels, vier stuks
+fogo.039	Braziliaanse flan met karamel
+fogo.040	Guavepasta met verse kaas
+fogo.041	Reserveer je plek bij het vuur.
+fogo.042	Online reserveren in minder dan een minuut. Voor groepen groter dan 10, bel ons en we dekken een lange tafel voor je.
+fogo.043	Naam
+fogo.044	Kies
+fogo.045	Reservering aanvragen
+fogo.046	Kom langs
+fogo.047	Volg de rook.
+fogo.048	Di t/m do
+fogo.049	17.00 tot 22.00 uur
+fogo.050	Vr en za
+fogo.051	12.00 tot 21.00 uur
+fogo.052	. Fogo Lento is een fictief restaurant; adres en telefoonnummer zijn voorbeelden.
+fogo.053	1 tot 10 personen. Voor meer, bel ons.
+fogo.054	Kies een datum.
+fogo.055	Kies een datum in de toekomst.
+fogo.056	Kies een tijd.
+fogo.057	Vul een geldig e-mailadres in.
+fogo.058	Vul je naam in.
+fogo.059	Fogo Lento, home
+fogo.060	Menucategorieën
+fogo.061	Kaart van East Austin, Texas
+cafejoy.000	Kies een drankje
+cafejoy.001	Foto's
+cafejoy.002	Openingstijden
+cafejoy.003	Route
+cafejoy.004	Een klein kopje
+cafejoy.005	geluk
+cafejoy.006	aan Danebury Avenue.
+cafejoy.007	Koffie, thee en warme chocolademelk, ontbijt en brunch, verse broodjes en taart. Blijf even, of neem het mee.
+cafejoy.008	Bekijk het menu
+cafejoy.009	185 Google-reviews
+cafejoy.010	per persoon
+cafejoy.011	7 dagen
+cafejoy.012	per week
+cafejoy.013	elke dag verse taart
+cafejoy.014	ook veganistische opties
+cafejoy.015	Warme chocolademelk
+cafejoy.016	Thee
+cafejoy.017	Ontbijt
+cafejoy.018	Broodjes
+cafejoy.019	Taart
+cafejoy.020	Waar heb je zin in?
+cafejoy.021	Kies een drankje.
+cafejoy.022	Wij zetten het kopje klaar.
+cafejoy.023	Espresso, opgeschuimde melk en een dikke laag schuim. De klassieker.
+cafejoy.024	Zachte espresso, veel melk en een zoet lint van karamel.
+cafejoy.025	Rijk, warm en troostend. Perfect voor een grijze Londense middag.
+cafejoy.026	Een echte kop thee, zoals jij hem lekker vindt. Melk apart.
+cafejoy.027	Normaal £3.70 · Groot £4.50
+cafejoy.028	Normaal £3.00 · Groot £3.70
+cafejoy.029	Latte £3.70 + karamelsiroop 70p
+cafejoy.030	English breakfast £2.20 · Kruidenthee £2.40
+cafejoy.031	Lekker met
+cafejoy.032	een stuk taart van de toonbank
+cafejoy.033	een broodje tussen de middag
+cafejoy.034	iets zoets, of een rustige ochtend
+cafejoy.035	een knus hoekje en een goed boek
+cafejoy.036	Op het bord
+cafejoy.037	Eenvoudig eten,
+cafejoy.038	met zorg gemaakt.
+cafejoy.039	Koffie & thee
+cafejoy.040	Normaal
+cafejoy.041	Groot
+cafejoy.042	English breakfast-thee
+cafejoy.043	Kruidenthee
+cafejoy.044	Extra shot £1.00 · Extra siroop 70p · Soja-, amandel- of havermelk 60p
+cafejoy.045	Full English: bacon, worstje, bonen, ei, rösti & toast
+cafejoy.046	Roerei op toast
+cafejoy.047	Bonen op toast
+cafejoy.048	Toast, jam & boter
+cafejoy.049	Tosti's
+cafejoy.050	Gesmolten kaas
+cafejoy.051	Ham & kaas
+cafejoy.052	Ham, kaas, tomaat & ui
+cafejoy.053	Croissant met gesmolten kaas
+cafejoy.054	Croissant met ham & gesmolten kaas
+cafejoy.055	Croissant met ham, kaas & tomaat
+cafejoy.056	Ham, kaas & boter
+cafejoy.057	Bacon, kip & mayo
+cafejoy.058	Kip, tomaat & sla
+cafejoy.059	Kip, avocado & mayo
+cafejoy.060	Brie, zongedroogde tomaat & gekarameliseerde ui
+cafejoy.061	Mozzarella, tomaat & pesto
+cafejoy.062	Mediterrane falafel & hummus
+cafejoy.063	Tonijn, komkommer & mayo
+cafejoy.064	Ham & gesmolten kaas
+cafejoy.065	Tonijn met gesmolten kaas
+cafejoy.066	Warme gerechten
+cafejoy.067	Lasagne van Aberdeen Angus
+cafejoy.068	Pastaschotel met groenten
+cafejoy.069	Prijzen in £, van het bord in het café. Vraag aan de toonbank naar de taarten van vandaag.
+cafejoy.070	Veganistische & vegetarische opties
+cafejoy.071	Zitplaatsen binnen & buiten
+cafejoy.072	Rolstoeltoegankelijk
+cafejoy.073	LGBTQ+-vriendelijk
+cafejoy.074	Studenten welkom
+cafejoy.075	Vers uit de keuken
+cafejoy.076	Kom met honger.
+cafejoy.077	Ga blij weg.
+cafejoy.078	De taartentoonbank
+cafejoy.079	Taart, croissants en koekjes, vers gebakken
+cafejoy.080	vanaf £3.70
+cafejoy.081	Baguette met kip, avocado & mayo
+cafejoy.082	vanaf £3.00
+cafejoy.083	Al trek?
+cafejoy.084	Loop binnen op 49 Danebury Avenue.
+cafejoy.085	Vroeg open.
+cafejoy.086	Elke dag.
+cafejoy.087	Kom gedag zeggen
+cafejoy.088	Londen SW15 4DQ.
+cafejoy.089	Route plannen
+cafejoy.090	Cafe Joy, home
+cafejoy.091	Kies een drankje
+cafejoy.092	Groter bekijken: De taartentoonbank
+cafejoy.093	Groter bekijken: Cappuccino
+cafejoy.094	Groter bekijken: Full English
+cafejoy.095	Groter bekijken: Croissant met ham & gesmolten kaas
+cafejoy.096	Groter bekijken: Baguette met kip, avocado & mayo
+cafejoy.097	Groter bekijken: Lasagne van Aberdeen Angus
+cafejoy.098	Groter bekijken: Warme chocolademelk
+cafejoy.099	Taart, croissants, koekjes en brownies in een glazen vitrine, met de espressomachine erachter
+cafejoy.100	Een cappuccino met latte art in een wit kopje bij het raam
+cafejoy.101	Een volledig Engels ontbijt met bacon, worstje, bonen, ei, rösti en toast, met een mok thee
+cafejoy.102	Een getoaste croissant met gesmolten ham en kaas, naast een flat white
+cafejoy.103	Een doormidden gesneden baguette met kip, avocado en mayo, met koffie to go
+cafejoy.104	Een portie lasagne met rundvlees en een salade
+cafejoy.105	Een mok warme chocolademelk met slagroom naast een stuk chocoladetaart
+cafejoy.106	Kaart: 49 Danebury Ave, Londen SW15 4DQ
+lumen.000	Behandelingen
+lumen.001	Eerste bezoek
+lumen.002	Team
+lumen.003	FAQ
+lumen.004	Online boeken
+lumen.005	Nieuwe patiënten welkom in Denver
+lumen.006	Tandzorg die niet voelt als een
+lumen.007	klus
+lumen.008	Zachte reinigingen, eerlijk advies en duidelijke prijzen. We leggen alles uit voordat we beginnen en jagen je nooit de stoel uit.
+lumen.009	Afspraak maken
+lumen.010	Avondopening
+lumen.011	De meeste PPO-verzekeringen
+lumen.012	Spoedgevallen dezelfde dag
+lumen.013	Eerstvolgende plek
+lumen.014	Reiniging klaar
+lumen.015	Tot over 6 maanden
+lumen.016	Alles wat je glimlach nodig heeft, op één plek.
+lumen.017	Controles en reinigingen
+lumen.018	Een volledig onderzoek, röntgenfoto's als dat nodig is en een zachte reiniging. De meeste bezoeken duren minder dan een uur.
+lumen.019	Tanden bleken
+lumen.020	Bleken in de praktijk in één bezoek, of bleekhoesjes op maat om thuis te gebruiken wanneer het jou uitkomt.
+lumen.021	Onzichtbare aligners
+lumen.022	Rechtere tanden zonder metalen beugel. We zeggen je eerlijk of het bij je past.
+lumen.023	Vullingen en kronen
+lumen.024	Tandkleurige vullingen en kronen binnen een week die er natuurlijk uitzien en aanvoelen.
+lumen.025	Spoedbezoeken
+lumen.026	Tand afgebroken of plotseling pijn? Bel voor 12.00 uur en we doen ons best om je vandaag te helpen.
+lumen.027	Kindertandheelkunde
+lumen.028	Vriendelijke eerste bezoeken voor kinderen vanaf 3 jaar, met veel geduld en nul preken.
+lumen.029	Je eerste bezoek
+lumen.030	Geen verrassingen. Zo gaat het precies.
+lumen.031	Kies een tijd die jou uitkomt. Het duurt ongeveer een minuut.
+lumen.032	Snelle controle
+lumen.033	We kijken, we luisteren en maken alleen röntgenfoto's als het nodig is.
+lumen.034	Duidelijk plan
+lumen.035	Je krijgt een schriftelijk plan met prijzen voordat er een behandeling begint.
+lumen.036	Makkelijke nazorg
+lumen.037	We sturen herinneringen per sms, zodat je er nooit aan hoeft te denken.
+lumen.038	Het team
+lumen.039	Klein team. Elke keer dezelfde gezichten.
+lumen.040	Algemene tandheelkunde
+lumen.041	Aligners en cosmetisch
+lumen.042	Mondhygiëne
+lumen.043	Kies een tijd. Wij regelen de rest.
+lumen.044	Kies een behandeling en een dag. We sturen een bevestiging per e-mail en de dag ervoor een herinnering per sms.
+lumen.045	Ma t/m do
+lumen.046	8.00 tot 19.00 uur
+lumen.047	8.00 tot 15.00 uur
+lumen.048	Weekend
+lumen.049	Behandeling
+lumen.050	Kies een behandeling
+lumen.051	Controle en reiniging
+lumen.052	Consult aligners
+lumen.053	Vulling of kroon
+lumen.054	Spoedbezoek
+lumen.055	Controle voor kinderen
+lumen.056	Kies een datum om vrije tijden te zien.
+lumen.057	Volledige naam
+lumen.058	Afspraak bevestigen
+lumen.059	Vragen die we vaak horen
+lumen.060	Nemen jullie mijn verzekering aan?
+lumen.061	We werken met de meeste PPO-tandverzekeringen en dienen de claim voor je in. Stuur ons de naam van je polis en we controleren je dekking vóór je bezoek.
+lumen.062	En als ik geen verzekering heb?
+lumen.063	We hebben duidelijke prijzen voor zelfbetalers en een jaarabonnement met twee reinigingen, onderzoeken en röntgenfoto's.
+lumen.064	Ik ben zenuwachtig voor de tandarts. Kunnen jullie helpen?
+lumen.065	Zeker. Zeg het ons bij het boeken. We gaan rustiger, leggen elke stap uit en je kunt ons op elk moment vragen te stoppen.
+lumen.066	Hoe annuleer of verzet ik mijn afspraak?
+lumen.067	Antwoord op de herinnerings-sms of bel ons. Laat het ons minstens 24 uur van tevoren weten.
+lumen.068	Kom gedag zeggen.
+lumen.069	Centrum van Denver, CO
+lumen.070	Gratis parkeren achter het gebouw.
+lumen.071	. Lumen Dental Studio, het team en de contactgegevens zijn fictief.
+lumen.072	Kies een datum vanaf morgen.
+lumen.073	Kies een datum.
+lumen.074	Kies een behandeling.
+lumen.075	Vul een telefoonnummer met netnummer in.
+lumen.076	Vul je volledige naam in.
+lumen.077	Kies een tijd.
+lumen.078	Die dag zijn we gesloten.
+lumen.079	In het weekend zijn we gesloten. Kies een doordeweekse dag.
+lumen.080	(geboekt)
+lumen.081	Lumen Dental Studio, home
+lumen.082	Kaart van het centrum van Denver, Colorado
+vanilla.000	Onze zoetigheden
+vanilla.001	Taarten
+vanilla.002	Ontwerp een taart
+vanilla.003	Galerij
+vanilla.004	Nu bestellen
+vanilla.005	Handgemaakt in Roehampton, Londen
+vanilla.006	Kleine kunstwerken
+vanilla.007	die je kunt eten.
+vanilla.008	Feesttaarten, punten met verse room, Turkse en Arabische baklava en gebak, plus noten en gedroogd fruit. Alles in één winkel aan Vale Parade.
+vanilla.009	Bestel een taart
+vanilla.010	Bekijk onze zoetigheden
+vanilla.011	op Google · 300+ reviews
+vanilla.012	gemaakt
+vanilla.013	met
+vanilla.014	liefde
+vanilla.015	Kies je
+vanilla.016	favoriet.
+vanilla.017	Of probeer ze allemaal.
+vanilla.018	Feesttaarten
+vanilla.019	Op bestelling
+vanilla.020	Turks en Arabisch
+vanilla.021	Taartpunten
+vanilla.022	Vers in de vitrine
+vanilla.023	Rollen en gebak
+vanilla.024	Per kilo verkocht
+vanilla.025	Kindertaarten
+vanilla.026	Thema's waar ze dol op zijn
+vanilla.027	Noten en gedroogd fruit
+vanilla.028	Ook cadeauschalen
+vanilla.029	In onze vitrine
+vanilla.030	Meer dan taart.
+vanilla.031	Een hele vitrine vol lekkers.
+vanilla.032	Perzische zoetigheden, baklava, noten en gedroogd fruit, per kilo of op cadeauschalen. Vraag in de winkel naar het aanbod van vandaag.
+vanilla.033	Perzische zoetigheden
+vanilla.034	Roomsoesjes
+vanilla.035	Deense taart
+vanilla.036	Turkse baklava
+vanilla.037	Arabische baklava
+vanilla.038	Vogelnestbaklava
+vanilla.039	Pistachebaklava
+vanilla.040	Gemengde schalen voor Eid, Nowruz en feesten.
+vanilla.041	Noten en zaden
+vanilla.042	Pistachenoten
+vanilla.043	Gepelde pistachenoten
+vanilla.044	Amandelen
+vanilla.045	Walnoten
+vanilla.046	Cashewnoten
+vanilla.047	Rauwe en geroosterde hazelnoten
+vanilla.048	Gemengde noten
+vanilla.049	Pompoen-, zonnebloem- en watermeloenpitten
+vanilla.050	Gedroogd fruit
+vanilla.051	Gedroogde abrikozen
+vanilla.052	Zuurbessen (zereshk)
+vanilla.053	Zwarte rozijnen (maviz)
+vanilla.054	Gouden, groene en bruine sultanarozijnen
+vanilla.055	De taart waar iedereen
+vanilla.056	over praat.
+vanilla.057	Verjaardagen, verlovingen, Eid, babyshowers en kantoorfeestjes. Vertel ons de smaak, het formaat en het thema, en we maken een taart die bij het moment past.
+vanilla.058	Geef ons de datum, het formaat en het thema
+vanilla.059	We bevestigen ontwerp en prijs
+vanilla.060	Haal hem op aan Vale Parade
+vanilla.061	Bestel mijn taart
+vanilla.062	Ontwerp je taart
+vanilla.063	Droom hem.
+vanilla.064	Wij bakken hem.
+vanilla.065	Kies het formaat, de smaken en de afwerking en zie je taart ontstaan, opengesneden zodat je elke laag ziet. Stuur het ontwerp naar de winkel en zij bevestigen prijs en datum.
+vanilla.066	Voorbeeld van je taart
+vanilla.067	Gemaakt in onze winkel
+vanilla.068	Een drip cake met karamel
+vanilla.069	Een geglazuurde taart met vers fruit
+vanilla.070	Een taart met spiegelglazuur en bonbons
+vanilla.071	Een verjaardagstaart met twee lagen
+vanilla.072	Een drip cake met Oreo en bessen
+vanilla.073	Onze chocoladetaart
+vanilla.074	Onze red velvet-laagjestaart
+vanilla.075	Formaat
+vanilla.076	1 laag · 8–12 personen
+vanilla.077	2 lagen · 20–30
+vanilla.078	3 lagen · 40–60
+vanilla.079	Biscuit
+vanilla.080	Chocolade
+vanilla.081	Red velvet
+vanilla.082	Pistache
+vanilla.083	Vulling
+vanilla.084	Verse room
+vanilla.085	Ganache
+vanilla.086	Chocoladeganache
+vanilla.087	Karamel
+vanilla.088	Gezouten karamel
+vanilla.089	Bessen
+vanilla.090	Afwerking
+vanilla.091	Witte room
+vanilla.092	Zachtroze
+vanilla.093	Drip
+vanilla.094	Geen
+vanilla.095	Goud
+vanilla.096	Topping
+vanilla.097	Verse bessen
+vanilla.098	Bonbons
+vanilla.099	Macarons
+vanilla.100	Tekst bovenop
+vanilla.101	(optioneel, max. 20 letters)
+vanilla.102	Stuur mijn ontwerp
+vanilla.103	Verras me
+vanilla.104	Opent een e-mail aan de winkel met je ontwerp. Online wordt niets afgerekend.
+vanilla.105	Rechtstreeks uit
+vanilla.106	onze vitrine.
+vanilla.107	Tik op een foto om hem groter te zien. Vind je er een mooi? Tik op het hartje.
+vanilla.108	Bestellen
+vanilla.109	Laten we je
+vanilla.110	volgende moment
+vanilla.111	zoeter maken.
+vanilla.112	Vertel ons wat je nodig hebt en wanneer. We antwoorden meestal dezelfde dag met ideeën en een prijs.
+vanilla.113	Je naam
+vanilla.114	Wat wil je?
+vanilla.115	Kies er een
+vanilla.116	Taart op maat
+vanilla.117	Iets anders
+vanilla.118	Gewenste datum
+vanilla.119	Thema, kleuren of tekst
+vanilla.120	Stuur mijn aanvraag
+vanilla.121	Bezoek de winkel
+vanilla.122	Kom even
+vanilla.123	gedag zeggen.
+vanilla.124	Winkel
+vanilla.125	Mobiel
+vanilla.126	In de winkel vind je ook Turkse en Arabische baklava, noten en gedroogd fruit.
+vanilla.127	Deze bestellen
+vanilla.128	Nu open
+vanilla.129	Tussen 1 en 500 personen.
+vanilla.130	Voeg een telefoonnummer toe.
+vanilla.131	Kies wat je wilt.
+vanilla.132	Vertel ons je naam.
+vanilla.133	We hebben minstens 2 dagen van tevoren nodig.
+vanilla.134	Vanilla Patisseries, home
+vanilla.135	Fotoviewer
+vanilla.136	Vorige foto
+vanilla.137	Volgende foto
+vanilla.138	Ik vind deze foto mooi
+vanilla.139	bijv. Gefeliciteerd met je 30e Maya
+vanilla.140	bijv. chocolade, 2 lagen, roze en goud, 'Gefeliciteerd met je 30e'
+vanilla.141	Taart met chocoladedrip, Oreo's en verse bessen
+vanilla.142	Pistachebaklava die in vierkantjes wordt gesneden
+vanilla.143	Roomtaartpunten met aardbeien en bramen
+vanilla.144	Kokos-, karamel- en roomrollen in de vitrine
+vanilla.145	Regenboog-eenhoorn verjaardagstaart
+vanilla.146	Amandelen, cashewnoten, walnoten en gedroogd fruit op een houten plank
+vanilla.147	Regenboog-eenhoorn verjaardagstaart met twee lagen
+vanilla.148	Paarse taart met spiegelglazuur, gouden krullen, bessen en bonbons
+vanilla.149	De winkel aan Vale Parade, met witte en gouden bogen
+vanilla.150	Drip cake met karamel op een witte standaard
+vanilla.151	Vitrine vol roomtaarten en taartpunten
+vanilla.152	Punt chocoladetaart met noten en rode bessen
+vanilla.153	Paarse taart met spiegelglazuur en gouden krullen
+vanilla.154	Biscuits gevuld met room en pistache
+vanilla.155	Red velvet-laagjestaart, aangesneden
+vanilla.156	In de winkel, met baklava en gebak
+vanilla.157	Tiramisublokjes met bramen
+vanilla.158	Karameltaart met macarons en bessen
+vanilla.159	Schalen met baklava en gebak in de vitrine
+vanilla.160	Drip cake met Oreo en bessen
+vanilla.161	Kaart: 1 Vale Parade, Londen SW15 3PS
+munal.000	Bloemkool
+munal.001	Champignons
+munal.002	Gemengde groenten
+munal.003	Gekookte rijst
+munal.004	Gebakken rijst met ei
+munal.005	Gebakken rijst met champignons
+munal.006	Over ons
+munal.007	Evenementen
+munal.008	Vacatures
+munal.009	Contact
+munal.010	Tafel reserveren
+munal.011	Online bestellen
+munal.012	Zeg hallo tegen
+munal.013	Beste Nepalese keuken · Sinds 1990
+munal.014	Welkom in ons tandoori-familierestaurant. We zijn gespecialiseerd in Indiaas en Nepalees eten.
+munal.015	520 Google-reviews
+munal.016	jaar in Putney
+munal.017	per persoon
+munal.018	· FAMILIEBEDRIJF · SINDS 1990 · PUTNEY · LONDEN
+munal.019	Online bestellen
+munal.020	Afhalen aan de stoeprand
+munal.021	Contactloze bezorging
+munal.022	Besloten feesten
+munal.023	Over ons
+munal.024	Welkom in ons tandoori-familierestaurant
+munal.025	Munal Tandoori hoort sinds 1990 bij Putney. Door de jaren heen zijn we gestaag gegroeid en hebben we in de buurt een benijdenswaardige reputatie opgebouwd, met ons eten en onze service.
+munal.026	We zijn gespecialiseerd in Indiaas en Nepalees eten, met een ruime keuze aan gerechten om in het restaurant te eten of mee naar huis te nemen. Ons menu heeft talloze prijzen gewonnen voor de beste authentieke keuken.
+munal.027	Eigenaren & directeuren
+munal.028	Waarom Munal?
+munal.029	De munal, of danphe, is de himalayamonal: de nationale vogel van Nepal, en sinds de eerste dag de vogel op ons uithangbord.
+munal.030	Dagspecials
+munal.031	Verwen je smaakpapillen
+munal.032	Een voorproefje van de Nepalese lekkernijen waarvoor onze vaste gasten terugkomen.
+munal.033	Gestoomde Nepalese dumplings met tomatenchutney
+munal.034	Aardappel en bloemkool
+munal.035	Inktvis
+munal.036	Munals speciale gefrituurde inktvis, op Nepalese wijze
+munal.037	Uienringen in licht gekruid beslag
+munal.038	Basmati met ei en doperwten
+munal.039	Bekroond menu
+munal.040	Het volledige menu
+munal.041	Elk gerecht van ons menu, met prijzen. Kies een sectie of zoek een gerecht.
+munal.042	Zoek in het menu
+munal.043	Voorgerechten
+munal.044	Munals specials
+munal.045	Kip
+munal.046	Lam
+munal.047	Zeevruchten
+munal.048	Groente
+munal.049	Bijgerechten
+munal.050	Rijst
+munal.051	Brood
+munal.052	Sauzen
+munal.053	Pittig
+munal.054	Heel pittig
+munal.055	Bevat cashewnoten
+munal.056	Naturel of pittig
+munal.057	Uienringen in licht gekruid beslag, gefrituurd
+munal.058	Linzensoep
+munal.059	Deegdriehoek met groentevulling
+munal.060	Deegdriehoek gevuld met lamsgehakt
+munal.061	Kip zonder bot in gekruid beslag, met Nepalese tomatenchutney
+munal.062	Gestoomde dumplings gevuld met lamsgehakt, met tomatenchutney
+munal.063	Gestoomde dumplings gevuld met kipgehakt, met tomatenchutney
+munal.064	Stukjes kip uit de tandoor met kruiden, specerijen en ui, op een bedje van sla
+munal.065	Stukjes lam uit de tandoor met kruiden, specerijen en ui, op een bedje van sla
+munal.066	In kruiden gemarineerde inktvis in beslag, op Nepalese wijze
+munal.067	Kipfilet gemarineerd in yoghurt en middelpittige specerijen, gegaard in de kleioven
+munal.068	Lam gemarineerd in yoghurt en middelpittige specerijen, gegaard in de kleioven
+munal.069	Gamba in krokant paneermeel
+munal.070	Tandoorigerechten
+munal.071	Gegaard in de kleioven
+munal.072	Kipfilet gemarineerd in yoghurt en middelpittige specerijen
+munal.073	Lam gemarineerd in yoghurt en middelpittige specerijen
+munal.074	Gehakt met specerijen
+munal.075	Gekruide kipspies met ui, paprika en tomaat
+munal.076	Gekruide lamsspies met ui, paprika en tomaat
+munal.077	Piepkuiken gemarineerd in yoghurt en milde specerijen
+munal.078	Tandoorikip, chicken tikka, lamb tikka, sheek kebab en gamba
+munal.079	Gamba's met een mix van specerijen
+munal.080	Munals speciale variaties
+munal.081	Favorieten van het huis
+munal.082	Kipfilet met specerijen en kerrieblaadjes
+munal.083	Kip met knoflook, groene paprika, ui, cashewnoten en koriander
+munal.084	Kip met komijnzaad, groene paprika, ui, chili en koriander
+munal.085	Kip uit de kleioven in een rijke botersaus
+munal.086	Lam in een romige saus met cashewnoten
+munal.087	Gefrituurd lam met groene paprika en ui in zoetzure saus
+munal.088	Kip in een dikke masalasaus
+munal.089	Lam in een dikke masalasaus
+munal.090	Met groene chili, groene paprika, ui en koriander
+munal.091	Kip met groene paprika en ui
+munal.092	Lam met knoflook en gember in een milde saus van champignons en erwten
+munal.093	Nepalese kruiden en specerijen in een dikke saus
+munal.094	Nepalese kruiden en specerijen
+munal.095	Kipgerechten
+munal.096	Kerriesaus
+munal.097	Pittige kerriesaus
+munal.098	Heel pittige saus met aardappel
+munal.099	Milde roomsaus met cashewpoeder, room en suiker
+munal.100	Ui en groene paprika in een dikke saus
+munal.101	Zoetzuur met linzen
+munal.102	Met spinazie
+munal.103	Groene paprika en ui in saus
+munal.104	Met gebakken champignons
+munal.105	Tomaat en specerijen in een verse tomatensaus
+munal.106	Romige masalasaus
+munal.107	Middelpittig, met fenegriekblad
+munal.108	Lamsgerechten
+munal.109	Heel pittige kerriesaus
+munal.110	Vraag het ons
+munal.111	Milde roomsaus met cashewnoten, room en suiker
+munal.112	Met fenegriekblad
+munal.113	Zeevruchtengerechten
+munal.114	Milde kerriesaus
+munal.115	Sterk gekruid, met groene paprika en ui
+munal.116	Sterk gekruid, in zoetzure saus
+munal.117	Kabeljauwfilet in een speciale middelpittige saus
+munal.118	Gemarineerde kabeljauw, gefrituurd, in een speciale masalasaus
+munal.119	Speciale pittige saus
+munal.120	Sterk gekruid, met groene paprika en ui in saus
+munal.121	Zoetzure saus
+munal.122	Met groene paprika, ui en groene chili
+munal.123	Gegrild in de kleioven, in een rijke botersaus
+munal.124	Karahigerechten
+munal.125	Bereid op een basis van verse ui
+munal.126	Gemengde groenten op een basis van verse ui
+munal.127	Kipfilet met specerijen op een basis van verse ui
+munal.128	Lam met groene paprika en ui
+munal.129	Garnalen met groene paprika en ui
+munal.130	Stukjes gamba met kruiden, specerijen en koriander
+munal.131	Groentecurry's
+munal.132	Linzen
+munal.133	Zelfgemaakte verse kaas met spinazie
+munal.134	Zelfgemaakte verse kaas met erwten
+munal.135	Met paprika, ui en groene chili
+munal.136	Gemengde groenten in masalasaus
+munal.137	Verse kaas in masalasaus
+munal.138	Droge groentebijgerechten
+munal.139	Okra
+munal.140	Aubergine
+munal.141	Aardappelen met Nepalese kruiding
+munal.142	Gekruide bloemkool
+munal.143	Kikkererwten met Nepalese kruiding
+munal.144	Gekruide gemengde groenten
+munal.145	Gesneden champignons
+munal.146	Spinazie
+munal.147	Aardappel en spinazie
+munal.148	Biryani's
+munal.149	Allemaal geserveerd met kerriesaus
+munal.150	Gemengde groenten met rijst, een groot gerecht
+munal.151	Kipfilet met rijst
+munal.152	Mals lamsvlees met rijst
+munal.153	Garnalen met rijst
+munal.154	Stukjes chicken tikka met rijst
+munal.155	Stukjes lamb tikka met rijst
+munal.156	Gamba's met rijst
+munal.157	Rijst & bijgerechten
+munal.158	Gestoomde basmati
+munal.159	Gekruide basmati
+munal.160	Basmati met champignons
+munal.161	Basmati met kip, lam, garnalen, erwten en milde specerijen
+munal.162	Yoghurt met komkommer en komijn
+munal.163	Vers gebakken brood
+munal.164	Ongerezen brood
+munal.165	Gerezen brood
+munal.166	Gerezen brood met knoflook
+munal.167	Gevuld met lamsgehakt
+munal.168	Gevuld met rozijnen, kokos en cashewnoten
+munal.169	Ongerezen brood met boter
+munal.170	Sauzen & pickles
+munal.171	Muntsaus
+munal.172	Mangochutney
+munal.173	Gemengde pickles
+munal.174	Gesneden ui
+munal.175	Geen gerechten gevonden. Probeer een ander woord of bel ons op 020 8876 3083.
+munal.176	Allergenen:
+munal.177	sommige gerechten bevatten zuivel, ei, noten, plantaardige olie, mosterdolie, ui, gember, knoflook, pinda's, selderij, sesam, soja, gluten en kruiden en specerijen. Vraag bij het bestellen het personeel naar de ingrediënten.
+munal.178	Download het menu (pdf)
+munal.179	Uit de kleioven
+munal.180	Tandoorikip, chicken tikka, lamb tikka, sheek kebab en gamba.
+munal.181	Mooie woorden
+munal.182	Wat onze gasten zeggen
+munal.183	“Een uitstekend restaurant met uitstekende service. Ik kom zeker terug voor meer van jullie menu.”
+munal.184	“Goede curry, daardoor heel druk, dus reserveer voor drukke doordeweekse avonden. Kan traag zijn als het druk is, maar het wachten waard en het bier is koud.”
+munal.185	Boek een evenement
+munal.186	Een privé- of zakelijk evenement plannen?
+munal.187	Vier je evenement in het beste restaurant van de buurt. Van een tafel voor twee tot een heel feest: vertel ons wat je in gedachten hebt en we nemen contact met je op.
+munal.188	Bedrijfsfeest
+munal.189	Schoolevenement
+munal.190	Verloving
+munal.191	Babyshower
+munal.192	Verjaardagsfeest
+munal.193	Gezellig samenzijn
+munal.194	Bruiloft
+munal.195	Liever bellen? Bel
+munal.196	of
+munal.197	Aanvraag tafel & evenement
+munal.198	Soort evenement
+munal.199	-- Soort evenement --
+munal.200	Tafelreservering
+munal.201	Anders
+munal.202	Je naam
+munal.203	Nog iets?
+munal.204	Aanvraag versturen
+munal.205	Je e-mailapp opent met de gegevens klaar om te versturen naar info@munaltandoori.co.uk.
+munal.206	Openingstijden feestdagen
+munal.207	Kerst & Oud en Nieuw
+munal.208	24 december
+munal.209	25 december
+munal.210	26 december
+munal.211	27 december
+munal.212	1 januari
+munal.213	Kom bij het team
+munal.214	Openstaande vacatures
+munal.215	2 plekken
+munal.216	Keukenhulp
+munal.217	Fulltime
+munal.218	1 plek
+munal.219	Bezorger
+munal.220	Fulltime · eigen scooter of fiets vereist
+munal.221	Zo solliciteer je
+munal.222	Kom persoonlijk langs, of stuur je cv naar
+munal.223	, ter attentie van de manager.
+munal.224	Mobiel:
+munal.225	Contact
+munal.226	Adres
+munal.227	Putney, Londen SW15 5QL
+munal.228	Open
+munal.229	's Avonds vanaf 17.00 uur
+munal.230	Bel ons voor de tijden van vandaag
+munal.231	We hebben een ruime keuze aan gerechten, dus waarom neem je geen kijkje in
+munal.232	ons menu
+munal.233	om zelf te zien?
+munal.234	Scan om te bestellen
+munal.235	Richt je telefooncamera hierop om direct te bestellen, om af te halen of te laten bezorgen.
+munal.236	Vind ons op
+munal.237	Volg ons op
+munal.238	Vul de gemarkeerde velden in.
+munal.239	Je e-mailapp zou nu moeten openen. Lukt dat niet, bel ons op 020 8876 3083.
+munal.240	Snel contact
+munal.241	Munal Tandoori, beste Nepalese keuken, sinds 1990
+munal.242	Butter chicken, lamscurry, pilavrijst, knoflooknaan en papadums op een wit tafelkleed
+munal.243	Services
+munal.244	De himalayamonal
+munal.245	Zoek: korma, naan, momo…
+munal.246	Menusecties
+munal.247	Bevat cashewnoten
+munal.248	Bevat cashewnoten
+munal.249	Pittig
+munal.250	Pittig
+munal.251	Heel pittig
+munal.252	Heel pittig
+munal.253	Een sissende tandoori mixed grill met kip, lamb tikka, sheek kebab en gamba
+munal.254	Tijd, dieetwensen, gelegenheid…
+munal.255	QR-code naar munal-tandoori.co.uk
+munal.256	Kaart: Munal Tandoori, 393 Upper Richmond Road
+munal.257	Bel Munal Tandoori op 020 8876 3083
+ps.alma.0	FINANCIEEL BEHEER
+ps.alma.1	Welkom terug
+ps.alma.2	Log in met je e-mail of CPF en je wachtwoord om het systeem te openen.
+ps.alma.3	E-mail/CPF
+ps.alma.4	Vul je e-mail of CPF in
+ps.alma.5	Wachtwoord
+ps.alma.6	Vul je wachtwoord in
+ps.alma.7	Wachtwoord vergeten?
+ps.alma.8	Inloggen
+ps.alma.9	Problemen met inloggen? Neem contact op met de systeembeheerder.
+ps.paladsys.0	Technologie
+ps.paladsys.1	zoals het hoort
+ps.paladsys.2	We ontwikkelen en beheren cloudcomputing- en dataresilience-technologie voor organisaties die prestaties, beschikbaarheid en controle eisen.
+ps.paladsys.3	Technologische autonomie
+ps.paladsys.4	Nationale R&D,<br>geleid door Brazilianen.
+ps.paladsys.5	Technologiearchitectuur
+ps.paladsys.6	Nationaal domein.<br>Internationale standaarden.
+ps.paladsys.7	Operationele continuïteit
+ps.paladsys.8	Data bewaard.<br>Processen die overeind blijven.
+ps.cooperam.0	BEHEER VAN DAGDIENSTEN
+ps.cooperam.1	Welkom terug
+ps.cooperam.2	Vul je geregistreerde e-mail in om het systeem te openen.
+ps.cooperam.3	E-mail
+ps.cooperam.4	Wachtwoord
+ps.cooperam.5	Doorgaan
+ps.cooperam.6	Problemen met inloggen? Neem contact op met het kantoor.

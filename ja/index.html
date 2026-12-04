@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Natan Souza · Webデベロッパー</title>
+  <meta name="description" content="Natan Souzaは、それぞれに個性を持つWebサイトとWebシステムをデザインし、開発しています。ホイールを回して、すべてのプロジェクトを実際に試してください。">
+  <meta name="theme-color" content="#08154c">
+  <!-- alt -->
+  <link rel="alternate" hreflang="en" href="https://natansouza-dev.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://natansouza-dev.github.io/pt/">
+  <link rel="alternate" hreflang="es" href="https://natansouza-dev.github.io/es/">
+  <link rel="alternate" hreflang="fr" href="https://natansouza-dev.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://natansouza-dev.github.io/de/">
+  <link rel="alternate" hreflang="it" href="https://natansouza-dev.github.io/it/">
+  <link rel="alternate" hreflang="nl" href="https://natansouza-dev.github.io/nl/">
+  <link rel="alternate" hreflang="ja" href="https://natansouza-dev.github.io/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://natansouza-dev.github.io/">
+  <!-- /alt -->
+  <link rel="canonical" href="https://natansouza-dev.github.io/ja/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Natan Souza · Webデベロッパー">
+  <meta property="og:description" content="10のプロジェクト、10のアイデンティティ。ホイールを回して、すべてのサイトを実際に試してください。">
+  <meta property="og:url" content="https://natansouza-dev.github.io/ja/">
+  <meta property="og:image" content="https://natansouza-dev.github.io/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+  <!-- The projects' own typefaces: loaded without blocking the page -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="../styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-theme="cooperam">
+  <a class="skip" href="#projects">プロジェクト一覧へスキップ</a>
+
+  <header class="top">
+    <a class="mark" href="#top"><span class="mark-ns" aria-hidden="true">ns</span><span class="mark-name">Natan Souza</span></a>
+    <nav class="top-nav" aria-label="メイン">
+      <a href="#work">実績</a>
+      <a href="#about">プロフィール</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+    <div class="lang" id="lang">
+      <button class="lang-btn" id="lang-btn" type="button" aria-expanded="false" aria-controls="lang-pop" title="言語">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>
+        <span class="lang-code" aria-hidden="true">JA</span><span class="sr">言語: 日本語</span>
+      </button>
+      <div class="lang-pop" id="lang-pop" hidden>
+        <label class="sr" for="lang-q">言語を探す</label>
+        <input class="lang-q" id="lang-q" type="text" placeholder="頭文字を入力…" data-none="その文字で始まる言語はありません。" autocomplete="off" spellcheck="false" aria-describedby="lang-n">
+        <!-- langs -->
+        <ul class="lang-list" id="lang-list">
+          <li><a href="/" hreflang="en" lang="en" data-names="English|英語"><b>English</b><small lang="ja">英語</small></a></li>
+          <li><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-names="Português|Portuguese|ポルトガル語"><b>Português</b><small lang="ja">ポルトガル語</small></a></li>
+          <li><a href="/es/" hreflang="es" lang="es" data-names="Español|Spanish|スペイン語"><b>Español</b><small lang="ja">スペイン語</small></a></li>
+          <li><a href="/fr/" hreflang="fr" lang="fr" data-names="Français|French|フランス語"><b>Français</b><small lang="ja">フランス語</small></a></li>
+          <li><a href="/de/" hreflang="de" lang="de" data-names="Deutsch|German|ドイツ語"><b>Deutsch</b><small lang="ja">ドイツ語</small></a></li>
+          <li><a href="/it/" hreflang="it" lang="it" data-names="Italiano|Italian|イタリア語"><b>Italiano</b><small lang="ja">イタリア語</small></a></li>
+          <li><a href="/nl/" hreflang="nl" lang="nl" data-names="Nederlands|Dutch|オランダ語"><b>Nederlands</b><small lang="ja">オランダ語</small></a></li>
+          <li><a href="/ja/" hreflang="ja" lang="ja" aria-current="page" data-names="日本語|Japanese"><b>日本語</b></a></li>
+        </ul>
+        <!-- /langs -->
+        <p class="lang-none" id="lang-n" role="status"></p>
+      </div>
+    </div>
+    <a class="top-cta" href="https://wa.me/5567996277029?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Natan%E3%81%95%E3%82%93%E3%80%82%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
+  </header>
+
+  <main id="top">
+    <!-- ================= THE WHEEL ================= -->
+    <section id="work" class="wheel" aria-labelledby="wheel-title" aria-roledescription="carousel">
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+      <div class="wheel-head">
+        <h1 id="wheel-title" class="wheel-title">Natan Souza <span>が作る、個性のあるWebサイト。</span></h1>
+        <p class="wheel-hint" aria-hidden="true"><span class="hint-desk">ドラッグ、矢印キー、またはスマホをクリック。</span><span class="hint-mob">スマホをスワイプしてください。</span></p>
+      </div>
+
+      <div class="scene" id="scene" tabindex="0" aria-label="プロジェクトホイール。左右の矢印キーで回せます。">
+        <div class="ring" id="ring"></div>
+      </div>
+
+      <div class="wheel-foot">
+        <div class="info" id="info" aria-live="polite"></div>
+        <div class="controls">
+          <button class="ctrl" type="button" id="prev" aria-label="前のプロジェクト"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="dots" id="dots" role="group" aria-label="Jump to a project"></div>
+          <p class="count" id="count" aria-hidden="true">01 / 10</p>
+          <button class="ctrl" type="button" id="next" aria-label="次のプロジェクト"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <!-- Source of truth for every project. With JavaScript it feeds the wheel; without it, it is a plain list. -->
+      <ol class="projects" id="projects" aria-label="プロジェクト">
+        <li data-key="cooperam" data-theme="cooperam" data-poster="../img/work/cooperam-ja.webp" data-site="https://sistemacooperam.com.br" data-private>
+          <p class="p-meta"><span class="tag">稼働中</span> Webシステム · ブラジル</p>
+          <h2 class="p-name">Cooperam</h2>
+          <p class="p-text">労働者協同組合のための日勤シフト、スケジュール、組合員への支払い管理。2段階ログインとライト／ダークモードに対応。現在稼働中です。</p>
+          <p class="p-links"><a class="go" href="https://sistemacooperam.com.br" target="_blank" rel="noopener">システムを見る <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li data-key="paladsys" data-theme="paladsys" data-poster="../img/work/paladsys-ja.webp" data-site="https://novo.paladsys.com/" data-private>
+          <p class="p-meta"><span class="tag">公開中</span> 企業サイト · ブラジル</p>
+          <h2 class="p-name">Paladsys</h2>
+          <p class="p-text">クラウドコンピューティングとデータレジリエンス技術を開発・運用するブラジル企業のWebサイト。ダークで精密、落ち着いたデザインで、大きな組織の信頼を得るために作りました。</p>
+          <p class="p-links"><a class="go" href="https://novo.paladsys.com/" target="_blank" rel="noopener">サイトを見る <span aria-hidden="true">↗</span></a></p>
+        </li>
+        <li data-key="alma" data-theme="alma" data-poster="../img/work/alma-ja.webp">
+          <p class="p-meta"><span class="tag">近日公開</span> Webシステム · ブラジル</p>
+          <h2 class="p-name">Alma Pantaneira</h2>
+          <p class="p-text">Médicos do Pantanalのための財務管理システム。メールアドレスまたはCPFでログインし、チームのエンブレムと同じ緑と金色で仕上げています。まもなく公開。</p>
+          <p class="p-links"><span class="soon">まだ非公開</span></p>
+        </li>
+        <li data-key="munal" data-theme="munal" data-poster="../img/work/munal-ja.webp" data-src="/munal-tandoori-concept/" data-scores="87,100,96">
+          <p class="p-meta">ネパール料理店 · ロンドン・パトニー</p>
+          <h2 class="p-name">Munal Tandoori</h2>
+          <p class="p-text">PDFから救い出した123品の料理。価格、辛さ、ナッツ表示をひとつのデータファイルにまとめ、セクションごとに表示するメニューと検索機能を付けました。</p>
+          <p class="p-links"><a class="go" href="/munal-tandoori-concept/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/munal-tandoori-concept" target="_blank" rel="noopener">コード</a></p>
+        </li>
+        <li data-key="vanilla" data-theme="vanilla" data-poster="../img/work/vanilla-ja.webp" data-src="/vanilla-patisserie-concept/" data-scores="91,96,100">
+          <p class="p-meta">パティスリー · ロンドン・ローハンプトン</p>
+          <h2 class="p-name">Vanilla Patisserie</h2>
+          <p class="p-text">遊べるケーキデザイナー：サイズ、スポンジ、フィリング、トッピング。カットしたケーキがリアルタイムで変わり、デザインはそのままお店に届きます。</p>
+          <p class="p-links"><a class="go" href="/vanilla-patisserie-concept/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/vanilla-patisserie-concept" target="_blank" rel="noopener">コード</a></p>
+        </li>
+        <li data-key="ostuni" data-theme="ostuni" data-poster="../img/work/ostuni-ja.webp" data-src="/ostuni-restaurant-concept/" data-scores="100,100,100">
+          <p class="p-meta">イタリア料理店 · ロンドン・パトニー</p>
+          <h2 class="p-name">Ostuni</h2>
+          <p class="p-text">お店がすでにまとっているネイビーとゴールド。手描きの生パスタが動き、メニューはコースのように一皿ずつ出てきます。</p>
+          <p class="p-links"><a class="go" href="/ostuni-restaurant-concept/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/ostuni-restaurant-concept" target="_blank" rel="noopener">コード</a></p>
+        </li>
+        <li data-key="lila" data-theme="lila" data-poster="../img/work/lila-ja.webp" data-src="/lila-thai-concept/" data-scores="100,100,100">
+          <p class="p-meta">タイ料理店 · ロンドン・パトニー</p>
+          <h2 class="p-name">Lila Thai</h2>
+          <p class="p-text">「Lila」はライラックの意味で、店内はまるでジャングル。深い緑、蘭の紫、訪れると咲く蘭の花、そしてリアルタイムの「営業中」表示。</p>
+          <p class="p-links"><a class="go" href="/lila-thai-concept/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/lila-thai-concept" target="_blank" rel="noopener">コード</a></p>
+        </li>
+        <li data-key="cafejoy" data-theme="cafejoy" data-poster="../img/work/cafejoy-ja.webp" data-src="/cafe-joy-concept/" data-scores="95,100,100">
+          <p class="p-meta">地元のカフェ · ロンドン・ローハンプトン</p>
+          <h2 class="p-name">Cafe Joy</h2>
+          <p class="p-text">価格はカウンター後ろの黒板にしかありませんでした。今はポケットの中に。サイズごとの価格がわかるドリンク選択付きです。</p>
+          <p class="p-links"><a class="go" href="/cafe-joy-concept/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/cafe-joy-concept" target="_blank" rel="noopener">コード</a></p>
+        </li>
+        <li data-key="fogo" data-theme="fogo" data-poster="../img/work/fogo-ja.webp" data-src="/fogo-lento/" data-scores="100,100,100">
+          <p class="p-meta"><span class="tag">Demo</span> ブラジル式グリル</p>
+          <h2 class="p-name">Fogo Lento</h2>
+          <p class="p-text">炭、燠火、そしてじっくり焼く火。舞い上がる火の粉、タブ式メニュー、入力チェック付きのテーブル予約。</p>
+          <p class="p-links"><a class="go" href="/fogo-lento/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/fogo-lento" target="_blank" rel="noopener">コード</a></p>
+        </li>
+        <li data-key="lumen" data-theme="lumen" data-poster="../img/work/lumen-ja.webp" data-src="/lumen-dental/" data-scores="100,100,100">
+          <p class="p-meta"><span class="tag">Demo</span> 歯科医院</p>
+          <h2 class="p-name">Lumen Dental</h2>
+          <p class="p-text">3タップで予約：診療内容、日付、空き時間。自動で更新される「次の空き」バッジと、電話でよく聞かれる質問へのFAQ。</p>
+          <p class="p-links"><a class="go" href="/lumen-dental/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true">↗</span></a><a href="https://github.com/natansouza-dev/lumen-dental" target="_blank" rel="noopener">コード</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= THE DEVELOPER ================= -->
+    <section id="about" class="dev" aria-labelledby="dev-title">
+      <div class="dev-visual" aria-hidden="true">
+        <div class="orbit" id="orbit">
+          <svg class="ring-svg r1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <svg class="ring-svg r2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/></svg>
+          <div class="avatar" id="avatar"><img src="../img/natan.webp" alt="" width="420" height="420" loading="lazy" decoding="async"></div>
+          <div class="sats" id="sats">
+            <span class="sat" data-k="fe" style="--brand:#61dafb"><span class="sat-in">React</span></span>
+            <span class="sat" data-k="fe" style="--brand:#f7df1e"><span class="sat-in">JavaScript</span></span>
+            <span class="sat" data-k="be" style="--brand:#8892bf"><span class="sat-in">PHP</span></span>
+            <span class="sat" data-k="fe" style="--brand:#e34f26"><span class="sat-in">HTML</span></span>
+            <span class="sat" data-k="be" style="--brand:#ffd43b"><span class="sat-in">Python</span></span>
+            <span class="sat" data-k="fe" style="--brand:#2965f1"><span class="sat-in">CSS</span></span>
+            <span class="sat" data-k="be" style="--brand:#f29111"><span class="sat-in">MySQL</span></span>
+            <span class="sat" data-k="tool" style="--brand:#f05032"><span class="sat-in">Git</span></span>
+            <span class="sat" data-k="tool" style="--brand:#ffffff"><span class="sat-in">Vercel</span></span>
+          </div>
+          <span class="glyph g1">&lt;/&gt;</span><span class="glyph g2">{ }</span><span class="glyph g3">=&gt;</span><span class="glyph g4">;</span>
+        </div>
+      </div>
+
+      <div class="dev-copy">
+        <p class="eyebrow">開発者</p>
+        <h2 id="dev-title" class="dev-title">こんにちは、Natanです。<br><span>すべてを一人で作ります。</span></h2>
+        <p class="dev-lede">フロントエンド、バックエンド、データベース、デプロイまで。最初のメッセージから公開の日まで、やり取りは一人だけです。</p>
+
+        <ul class="skills" aria-label="スキル">
+          <li><span class="sk-k">Front end</span><span class="sk-v">React · JavaScript · HTML · CSS</span></li>
+          <li><span class="sk-k">Back end</span><span class="sk-v">PHP · Python · MySQL</span></li>
+          <li><span class="sk-k">公開</span><span class="sk-v">Git · GitHub · Vercel</span></li>
+        </ul>
+
+        <p class="eyebrow eyebrow-sm">あなたのために作れるもの</p>
+        <ul class="services">
+          <li><button type="button" data-goto="cooperam"><span class="sv-n">01</span><span class="sv-t">Webシステム</span><span class="sv-d">ログイン、ダッシュボード、スケジュール、支払い。</span><span class="sv-see">Cooperamを見る <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="munal"><span class="sv-n">02</span><span class="sv-t">リデザイン</span><span class="sv-d">今あるものはそのままに。スマホで使えるように。</span><span class="sv-see">Munal Tandooriを見る <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="vanilla"><span class="sv-n">03</span><span class="sv-t">お店のWebサイト</span><span class="sv-d">お店から生まれたデザインと、お客さまが使える機能。</span><span class="sv-see">Vanilla Patisserieを見る <span aria-hidden="true">↑</span></span></button></li>
+          <li><button type="button" data-goto="lumen"><span class="sv-n">04</span><span class="sv-t">ランディングページ</span><span class="sv-d">1ページ、1つの目的：予約、電話、注文。</span><span class="sv-see">Lumen Dentalを見る <span aria-hidden="true">↑</span></span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS: four giant numbers that fill up ================= -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <p class="eyebrow">進め方</p>
+      <h2 id="process-title" class="pr-title">明確な見積もり。書面の作業範囲。<mark>想定外なし。</mark></h2>
+      <ol class="pr-row" id="pr-row">
+        <li class="pr-step is-on"><span class="pr-n" aria-hidden="true">01</span><h3>ヒアリング</h3><p>短い通話か数回のメッセージで。お客さまが何を探していて、次に何をすべきかを確認します。</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">02</span><h3>アイデンティティ</h3><p>あなたの色、ロゴ、ストーリーを、ほかにないデザインに。</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">03</span><h3>開発</h3><p>モバイルファーストで、アクセシブルで高速。途中経過も短くお知らせします。</p></li>
+        <li class="pr-step"><span class="pr-n" aria-hidden="true">04</span><h3>公開</h3><p>実機のスマホでテストして公開。修正1回分を含みます。</p></li>
+      </ol>
+    </section>
+
+    <!-- ================= MANIFESTO: a paint-chip fan of the ten identities ================= -->
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <div class="mf-copy">
+        <p class="eyebrow">ルール</p>
+        <h2 id="manifesto-title" class="mf-title"><span class="strike">テンプレート<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26 C 60 10, 120 34, 180 18 S 270 12, 296 22"/></svg></span>は使わない。どのお店にも自分だけの<span class="voice-wrap"><span class="voice" id="voice">声を。</span></span></h2>
+        <p class="mf-sub">10のお店、10のパレット、10の書体。スワイプして色見本のようにめくるか、色をタップして前に出してください。</p>
+        <ul class="proof" aria-label="数字で見る">
+          <li><strong data-count="10">10</strong><span>制作したプロジェクト</span></li>
+          <li><strong data-count="10">10</strong><span>アイデンティティ、どれも違う</span></li>
+          <li><strong data-count="99">99</strong><span>アクセシビリティ平均（100点中）</span></li>
+          <li><strong data-count="24" data-suffix="h">24h</strong><span>以内に返信</span></li>
+        </ul>
+      </div>
+
+      <div class="fan-wrap">
+        <ul class="fan" id="fan" aria-label="10のアイデンティティ">
+          <li><button class="chip" type="button" data-theme="cooperam" data-key="cooperam" style="--i:0;--p:0"><span class="c-aa">Aa</span><span class="c-name">Cooperam</span><span class="c-hex">#08154C</span></button></li>
+          <li><button class="chip" type="button" data-theme="paladsys" data-key="paladsys" style="--i:1;--p:1"><span class="c-aa">Aa</span><span class="c-name">Paladsys</span><span class="c-hex">#030D15</span></button></li>
+          <li><button class="chip" type="button" data-theme="alma" data-key="alma" style="--i:2;--p:2"><span class="c-aa">Aa</span><span class="c-name">Alma Pantaneira</span><span class="c-hex">#1E7A3E</span></button></li>
+          <li><button class="chip" type="button" data-theme="munal" data-key="munal" style="--i:3;--p:3"><span class="c-aa">Aa</span><span class="c-name">Munal Tandoori</span><span class="c-hex">#FFF3E3</span></button></li>
+          <li><button class="chip" type="button" data-theme="vanilla" data-key="vanilla" style="--i:4;--p:4"><span class="c-aa">Aa</span><span class="c-name">Vanilla Patisserie</span><span class="c-hex">#F3EBE2</span></button></li>
+          <li><button class="chip" type="button" data-theme="ostuni" data-key="ostuni" style="--i:5;--p:5"><span class="c-aa">Aa</span><span class="c-name">Ostuni</span><span class="c-hex">#1C283A</span></button></li>
+          <li><button class="chip" type="button" data-theme="lila" data-key="lila" style="--i:6;--p:6"><span class="c-aa">Aa</span><span class="c-name">Lila Thai</span><span class="c-hex">#173A2F</span></button></li>
+          <li><button class="chip" type="button" data-theme="cafejoy" data-key="cafejoy" style="--i:7;--p:7"><span class="c-aa">Aa</span><span class="c-name">Cafe Joy</span><span class="c-hex">#FFC93C</span></button></li>
+          <li><button class="chip" type="button" data-theme="fogo" data-key="fogo" style="--i:8;--p:8"><span class="c-aa">Aa</span><span class="c-name">Fogo Lento</span><span class="c-hex">#14110F</span></button></li>
+          <li><button class="chip" type="button" data-theme="lumen" data-key="lumen" style="--i:9;--p:9"><span class="c-aa">Aa</span><span class="c-name">Lumen Dental</span><span class="c-hex">#E3F6EE</span></button></li>
+        </ul>
+        <span class="fan-pin" aria-hidden="true"></span>
+        <button class="fan-go" type="button" id="fan-go">見る： <b id="fan-go-name">Lumen Dental</b> <span aria-hidden="true">↑</span></button>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT: a postcard from Campo Grande ================= -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <article class="postcard">
+        <div class="pc-msg">
+          <p class="eyebrow">お問い合わせ</p>
+          <h2 id="contact-title" class="pc-title">あなたのお店をオンラインに？</h2>
+          <p class="pc-text">どんなお仕事か、お客さまはどんな方か教えてください。ブラジルのカンポ・グランデから24時間以内に返信します。</p>
+          <p class="pc-sig">Natan</p>
+        </div>
+        <div class="pc-addr">
+          <div class="pc-stamp"><img src="../img/natan-240.webp" alt="" width="240" height="240" loading="lazy"></div>
+          <div class="pc-postmark" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="pm-c" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#pm-c">CAMPO GRANDE · MS · BRAZIL ·</textPath></text></svg>
+            <span id="pm-date">2026</span>
+          </div>
+          <div class="pc-lines">
+            <a class="pc-wa" href="https://wa.me/5567996277029?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Natan%E3%81%95%E3%82%93%E3%80%82%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F" target="_blank" rel="noopener"><small>WhatsApp</small>+55 67 99627-7029 <span aria-hidden="true">→</span></a>
+            <a href="mailto:work.natansouza@gmail.com?subject=%E6%96%B0%E3%81%97%E3%81%84%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88"><small>メール</small>work.natansouza@gmail.com</a>
+            <a href="https://github.com/natansouza-dev" target="_blank" rel="noopener"><small>GitHub</small>natansouza-dev</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ================= LIVE VIEW ================= -->
+  <div class="live" id="live" hidden role="dialog" aria-modal="true" aria-labelledby="live-name">
+    <div class="live-device" id="live-device">
+      <div class="live-screen" id="live-screen"></div>
+    </div>
+    <div class="live-side">
+      <p class="live-tag"><span class="dot" aria-hidden="true"></span> ライブサイト</p>
+      <p class="live-name" id="live-name"></p>
+      <p class="live-help">動画ではなく本物のサイトです。スクロールして、メニューを開き、ボタンを押してみてください。</p>
+      <div class="live-actions">
+        <a class="btn btn-solid" id="live-open" href="#" target="_blank" rel="noopener">新しいタブで開く <span aria-hidden="true">↗</span></a>
+        <button class="btn btn-ghost" type="button" id="live-close">ホイールに戻る</button>
+      </div>
+    </div>
+    <div class="live-mob-bar"><a id="live-open-m" href="#" target="_blank" rel="noopener">新しいタブで開く <span aria-hidden="true">↗</span></a></div>
+    <button class="live-x" type="button" id="live-x" aria-label="ライブ表示を閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+
+  <script>window.I18N = {"scores": ["速度", "アクセシビリティ", "ベストプラクティス"], "scoresLabel": "Google Lighthouseのモバイルスコア", "try": "ライブで試す", "live": "ライブサイト", "locale": "ja-JP"};</script>
+  <script src="../live.js" defer></script>
+  <script src="../script.js" defer></script>
+</body>
+</html>
