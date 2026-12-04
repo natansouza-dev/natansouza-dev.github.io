@@ -320,9 +320,19 @@
         s.style.zIndex = z > 0 ? 3 : 0;
       });
     };
+    let speed = 1;                                         // slows down while a chip is under the pointer
+    sats.forEach((s) => {
+      s.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") speed = 0.15; });
+      s.addEventListener("pointerleave", () => { speed = 1; });
+      s.addEventListener("click", () => {
+        s.classList.remove("is-sway"); void s.offsetWidth; s.classList.add("is-sway", "is-hot");
+        clearTimeout(s._t); s._t = setTimeout(() => s.classList.remove("is-hot"), 1800);
+      });
+      s.addEventListener("animationend", () => s.classList.remove("is-sway"));
+    });
     const loop = (t) => {
       if (!running) return;
-      if (last) angle += (t - last) * 0.00028;
+      if (last) angle += (t - last) * 0.00028 * speed;
       last = t;
       place();
       requestAnimationFrame(loop);
