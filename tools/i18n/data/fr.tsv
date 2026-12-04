@@ -1,0 +1,897 @@
+pg000	<title>Natan Souza · Développeur web</title>
+pg001	content="Natan Souza conçoit et développe des sites et des systèmes web, chacun avec sa propre identité. Faites tourner la roue et essayez chaque projet en direct."
+pg002	<meta property="og:title" content="Natan Souza · Développeur web">
+pg003	content="Dix projets, dix identités. Faites tourner la roue et essayez chaque site en direct."
+pg004	Aller à la liste des projets
+pg005	<a href="#work">Projets</a>
+pg006	<a href="#about">À propos</a>
+pg007	<a href="#contact">Contact</a>
+pg008	aria-label="Principal"
+pg009	crée des sites qui ont du caractère.
+pg010	Faites glisser, utilisez les flèches ou cliquez sur un téléphone.
+pg011	Faites glisser les téléphones.
+pg012	aria-label="Roue des projets. Utilisez les flèches gauche et droite pour la faire tourner."
+pg013	aria-label="Projet précédent"
+pg014	aria-label="Projet suivant"
+pg015	aria-label="Projets"
+pg016	<span class="tag">En production</span> Système web · Brésil
+pg017	Vacations, plannings et paiements des membres d'une coopérative de travail, avec une connexion en deux étapes et des modes clair et sombre. En ligne et utilisé au quotidien.
+pg018	Voir le système
+pg019	<span class="tag">En ligne</span> Site d'entreprise · Brésil
+pg020	Le site d'une entreprise brésilienne qui développe et exploite des technologies de cloud computing et de résilience des données. Sombre, précis et calme, conçu pour gagner la confiance des grandes organisations.
+pg021	Voir le site
+pg022	<span class="tag">Bientôt</span> Système web · Brésil
+pg023	Gestion financière pour Médicos do Pantanal. Connexion par e-mail ou CPF, dans le vert et le jaune de l'écusson de l'équipe. Lancement prochain.
+pg024	Pas encore public
+pg025	Restaurant népalais · Putney, Londres
+pg026	123 plats sauvés d'un PDF. Chaque prix, niveau d'épices et allergène aux noix dans un seul fichier de données, une carte qui affiche une section à la fois, et une recherche.
+pg027	Pâtisserie · Roehampton, Londres
+pg028	Un configurateur de gâteaux ludique : taille, génoise, garniture, décoration. Le gâteau en coupe change en direct, et la création part directement à la boutique.
+pg029	Restaurant italien · Putney, Londres
+pg030	Bleu marine et or, comme le restaurant s'habille déjà. Des pâtes fraîches dessinées à la main qui s'animent, et une carte servie plat par plat.
+pg031	Restaurant thaï · Putney, Londres
+pg032	« Lila » veut dire lilas et la salle est une jungle. Vert profond, violet orchidée, une orchidée qui éclot à l'arrivée et un panneau « ouvert » en temps réel.
+pg033	Café de quartier · Roehampton, Londres
+pg034	Les prix vivaient sur une ardoise derrière le comptoir. Maintenant ils tiennent dans la poche, avec un sélecteur de boissons qui affiche le prix de chaque taille.
+pg035	Grill brésilien
+pg036	Charbon, braises et feu doux. Des étincelles qui flottent, une carte à onglets et des réservations avec validation du formulaire.
+pg037	Cabinet dentaire
+pg038	Un rendez-vous en trois gestes : un soin, une date, un créneau libre. Un badge « prochain créneau » qui se met à jour tout seul, et une FAQ pour les questions qu'on pose au téléphone.
+pg039	<p class="eyebrow">Le développeur</p>
+pg040	Bonjour, je suis Natan.<br><span>Je construis tout.</span>
+pg041	Front-end, back-end, base de données et déploiement. Vous parlez à une seule personne, du premier message jusqu'à la mise en ligne.
+pg042	aria-label="Compétences"
+pg043	<span class="sk-k">Mise en ligne</span>
+pg044	Ce que je peux créer pour vous
+pg045	<span class="sv-t">Systèmes web</span><span class="sv-d">Connexions, tableaux de bord, plannings, paiements.</span><span class="sv-see">Voir Cooperam
+pg046	<span class="sv-t">Refontes</span><span class="sv-d">Gardez tout ce que vous avez. Rendez-le utilisable sur mobile.</span><span class="sv-see">Voir Munal Tandoori
+pg047	<span class="sv-t">Sites pour commerces</span><span class="sv-d">Une identité tirée de votre boutique, avec des outils que vos clients utilisent.</span><span class="sv-see">Voir Vanilla Patisserie
+pg048	<span class="sv-t">Landing pages</span><span class="sv-d">Une page, un objectif : une réservation, un appel, une commande.</span><span class="sv-see">Voir Lumen Dental
+pg049	<p class="eyebrow">Comment ça marche</p>
+pg050	Devis clair. Périmètre écrit. <mark>Aucune surprise.</mark>
+pg051	<h3>Découverte</h3><p>Un court appel ou quelques messages. Que doivent trouver vos clients, et que doivent-ils faire ensuite ?</p>
+pg052	<h3>Identité</h3><p>Vos couleurs, votre logo, votre histoire, transformés en un style que personne d'autre n'a.</p>
+pg053	<h3>Développement</h3><p>Pensé d'abord pour le mobile, accessible et rapide, avec de courts points d'avancement en route.</p>
+pg054	<h3>Lancement</h3><p>En ligne, testé sur de vrais téléphones, avec une série de retouches incluse.</p>
+pg055	<p class="eyebrow">La règle</p>
+pg056	class="mf-title">Pas de <span class="strike">templates
+pg057	</span>. Chaque commerce a sa propre <span class="voice-wrap"><span class="voice" id="voice">voix.</span>
+pg058	Dix commerces, dix palettes, dix typographies. Faites glisser pour les feuilleter comme un nuancier, ou touchez une couleur pour la mettre devant.
+pg059	aria-label="En chiffres"
+pg060	<span>projets réalisés</span>
+pg061	<span>identités, aucune pareille</span>
+pg062	<span>d'accessibilité en moyenne, sur 100</span>
+pg063	<span>pour répondre</span>
+pg064	id="fan-go">Voir <b
+pg065	aria-label="Les dix identités"
+pg066	<p class="eyebrow">Contact</p>
+pg067	Et si votre commerce était en ligne ?
+pg068	Dites-moi ce que vous faites et qui sont vos clients. Je réponds sous 24 heures, depuis Campo Grande, au Brésil.
+pg069	CAMPO GRANDE · MS · BRÉSIL ·
+pg070	<small>E-mail</small>
+pg071	subject=Nouveau projet
+pg072	Site en direct</p>
+pg073	C'est le vrai site, pas une vidéo. Faites défiler, ouvrez le menu, touchez les boutons.
+pg074	Retour à la roue
+pg075	aria-label="Fermer la vue en direct"
+pa0	text=Bonjour Natan, j'ai vu votre portfolio
+pa1	Ouvrir dans un nouvel onglet
+pa2	Ouvrir le site <span
+pa3	>Code</a>
+common.000	Aller au contenu
+common.001	Ouvrir le menu
+common.002	Fermer le menu
+common.003	Carte
+common.004	Venir
+common.005	Itinéraire
+common.006	Ouvrir dans Maps
+common.007	Horaires d'ouverture
+common.008	Fermé
+common.009	Date
+common.010	Heure
+common.011	Couverts
+common.012	Téléphone
+common.013	E-mail
+common.014	Appeler
+common.015	Téléphone
+common.016	À emporter
+common.017	Sur place
+common.018	Livraison
+common.019	Réserver une table
+common.020	Notre histoire
+common.021	Réservations
+common.022	Déjeuner
+common.023	Dîner
+common.024	Projet concept conçu et développé par
+common.025	Lundi
+common.026	Mardi
+common.027	Mercredi
+common.028	Jeudi
+common.029	Vendredi
+common.030	Samedi
+common.031	Dimanche
+common.032	aujourd'hui
+common.033	Demain
+common.034	Principal
+common.035	Ouvrir le menu
+common.036	Fermer
+common.037	Fermer la photo
+common.038	Photo
+ostuni.000	Restaurant italien
+ostuni.001	La carte
+ostuni.002	Putney · dès 18 h
+ostuni.003	Pâtes fraîches.
+ostuni.004	Recettes de famille.
+ostuni.005	Longues soirées italiennes.
+ostuni.006	Des recettes transmises de génération en génération, des ingrédients d'Italie et d'artisans locaux, et une carte des vins choisie pour accompagner chaque assiette.
+ostuni.007	Découvrir la carte
+ostuni.008	4,8 sur Google · 91 avis
+ostuni.009	Tagliatelles, abaissées à la minute
+ostuni.010	Une table de famille,
+ostuni.011	un nouveau chapitre.
+ostuni.012	Ostuni est un restaurant familial. Les recettes viennent de la maison et se transmettent de génération en génération, cuisinées comme on nous les a apprises.
+ostuni.013	Nous faisons venir nos ingrédients d'Italie et travaillons avec des artisans locaux, pour que chaque assiette ait le goût qu'elle doit avoir. Sur Upper Richmond Road commence notre nouveau chapitre.
+ostuni.014	Pâtes
+ostuni.015	fraîches
+ostuni.016	Ingrédients
+ostuni.017	italiens
+ostuni.018	Vins
+ostuni.019	choisis
+ostuni.020	Une soirée,
+ostuni.021	plat par plat.
+ostuni.022	Touchez un plat pour le goûter.
+ostuni.023	Pour commencer
+ostuni.024	Douce, crémeuse et simple, comme il se doit
+ostuni.025	Un classique à partager
+ostuni.026	Faites maison
+ostuni.027	Abaissées à la minute, le cœur de la carte
+ostuni.028	Pâtes fraîches du jour
+ostuni.029	Demandez ce que prépare la cuisine ce soir
+ostuni.030	Plats principaux
+ostuni.031	De la cuisine
+ostuni.032	Plats principaux avec des ingrédients d'Italie et d'artisans locaux
+ostuni.033	Pour finir
+ostuni.034	Le classique italien
+ostuni.035	Sorbet à l'orange sanguine de Sicile
+ostuni.036	Vif et rafraîchissant
+ostuni.037	À boire
+ostuni.038	Le début parfait de la soirée
+ostuni.039	Amer, intense, italien
+ostuni.040	Carte des vins
+ostuni.041	Choisis pour accompagner les plats
+ostuni.042	Carte complète et prix au restaurant.
+ostuni.043	Réservez votre
+ostuni.044	table.
+ostuni.045	Choisissez un soir, une heure et le nombre de personnes. Nous vous montrons le moyen le plus rapide de confirmer.
+ostuni.046	Ou appelez-nous :
+ostuni.047	Demander cette table
+ostuni.048	277 Upper Richmond Road,
+ostuni.049	Londres SW15 6SP. Le soir dès 18 h. Sur place ou à emporter.
+ostuni.050	Choisissez une date à partir d'aujourd'hui.
+ostuni.051	Plats
+ostuni.052	La devanture d'Ostuni sur Upper Richmond Road, avec son auvent vert foncé et ses lumières chaudes
+ostuni.053	Carte : 277 Upper Richmond Rd, Londres SW15 6SP
+lila.000	Accueil
+lila.001	Horaires
+lila.002	Commander en ligne
+lila.003	Cuisine thaï,
+lila.004	parmi les orchidées.
+lila.005	Un restaurant thaï chaleureux sur Upper Richmond Road, plein de plantes et de fleurs. Venez déjeuner ou dîner, emportez ou faites-vous livrer.
+lila.006	4,4 sur Google · 271 avis
+lila.007	Prenez une chaise.
+lila.008	Restez un moment.
+lila.009	Bois chaleureux, banquettes bleu nuit, coussins dorés et des plantes partout. Lila Thai est l'endroit idéal pour un dîner en famille, des retrouvailles entre amis ou un repas tranquille en solo.
+lila.010	Profitez de notre sélection de plats thaïs et asiatiques, au déjeuner ou au dîner.
+lila.011	Options véganes
+lila.012	Végétarien
+lila.013	Options halal
+lila.014	Enfants bienvenus
+lila.015	Une faim à la maison ?
+lila.016	Consultez toute la carte et commandez en ligne en quelques gestes.
+lila.017	Voir la carte et commander
+lila.018	Déjeuner et dîner,
+lila.019	six jours sur sept.
+lila.020	Le repère doré montre où nous en sommes maintenant, à l'heure de Londres.
+lila.021	Londres SW15 6TL.
+lila.022	Lila Thai, accueil
+lila.023	Horaires par jour
+lila.024	Dans Lila Thai : tables en bois avec les cartes, banquettes bleu nuit, coussins moutarde et plantes
+lila.025	Carte : 320 Upper Richmond Rd, Londres SW15 6TL
+fogo.000	Grill brésilien · Austin, TX
+fogo.001	Cuit lentement.
+fogo.002	Sur un vrai feu.
+fogo.003	Picanha, saucisses et ananas grillé, cuits sur du chêne comme dans le sud du Brésil. Venez avec l'appétit.
+fogo.004	Voir la carte
+fogo.005	Ouvert
+fogo.006	Mar. à dim.
+fogo.007	17 h à 23 h
+fogo.008	Bois
+fogo.009	Chêne du Texas
+fogo.010	Un petit bout du
+fogo.011	, au Texas.
+fogo.012	Dans le sud du Brésil, dimanche rime avec churrasco : la famille autour du feu, la viande sur de longues broches, personne n'est pressé. Fogo Lento apporte cette même table à Austin.
+fogo.013	Nous salons notre picanha uniquement au gros sel, laissons le feu faire le travail et la servons directement de la broche. Tout le reste, des haricots noirs au pão de queijo, est fait maison chaque jour.
+fogo.014	feijoada mijotée
+fogo.015	ingrédients dans notre picanha : bœuf, sel, feu
+fogo.016	fait maison
+fogo.017	Du feu
+fogo.018	Grill
+fogo.019	Entrées
+fogo.020	Accompagnements
+fogo.021	Desserts
+fogo.022	Picanha au gros sel, tranchée sur la broche
+fogo.023	Bavette à l'ail et au chimichurri
+fogo.024	Saucisse de porc maison, grillée sur du chêne
+fogo.025	Cuisses de poulet enroulées de bacon
+fogo.026	Churrasco pour deux
+fogo.027	Picanha, fraldinha, linguiça, poulet et tous les accompagnements
+fogo.028	Pains au fromage chauds, six pièces
+fogo.029	Croquettes de poulet croustillantes au fromage catupiry
+fogo.030	Chausson frit farci de bœuf assaisonné
+fogo.031	Provolone grillé
+fogo.032	À l'origan et un filet de miel
+fogo.033	Ragoût de haricots noirs au porc, mijoté 14 heures
+fogo.034	Farine de manioc grillée au bacon et à l'oignon
+fogo.035	Salsa tomate, oignon et poivron
+fogo.036	Ananas grillé
+fogo.037	À la cannelle et au sucre roux
+fogo.038	Truffes au chocolat, quatre pièces
+fogo.039	Flan brésilien au caramel
+fogo.040	Pâte de goyave et fromage frais
+fogo.041	Réservez votre place près du feu.
+fogo.042	Réservez en ligne en moins d'une minute. Pour les groupes de plus de 10, appelez-nous et nous vous préparerons une grande table.
+fogo.043	Nom
+fogo.044	Choisir
+fogo.045	Demander une réservation
+fogo.046	Venir
+fogo.047	Suivez la fumée.
+fogo.048	Mar. à jeu.
+fogo.049	17 h à 22 h
+fogo.050	Ven. et sam.
+fogo.051	12 h à 21 h
+fogo.052	. Fogo Lento est un restaurant fictif ; l'adresse et le téléphone sont des exemples.
+fogo.053	De 1 à 10 personnes. Au-delà, appelez-nous.
+fogo.054	Choisissez une date.
+fogo.055	Choisissez une date à venir.
+fogo.056	Choisissez une heure.
+fogo.057	Saisissez un e-mail valide.
+fogo.058	Saisissez votre nom.
+fogo.059	Fogo Lento, accueil
+fogo.060	Catégories de la carte
+fogo.061	Carte de l'est d'Austin, Texas
+cafejoy.000	Choisir une boisson
+cafejoy.001	Photos
+cafejoy.002	Horaires
+cafejoy.003	Nous trouver
+cafejoy.004	Une petite tasse de
+cafejoy.005	joie
+cafejoy.006	sur Danebury Avenue.
+cafejoy.007	Café, thé et chocolat chaud, petit-déjeuner et brunch, sandwichs frais et gâteaux. Restez un moment ou emportez-le.
+cafejoy.008	Voir la carte
+cafejoy.009	185 avis Google
+cafejoy.010	par personne
+cafejoy.011	7 jours
+cafejoy.012	sur 7
+cafejoy.013	gâteaux frais chaque jour
+cafejoy.014	options véganes aussi
+cafejoy.015	Chocolat chaud
+cafejoy.016	Thé
+cafejoy.017	Petit-déjeuner
+cafejoy.018	Sandwichs
+cafejoy.019	Gâteaux
+cafejoy.020	Qu'est-ce qui vous fait envie ?
+cafejoy.021	Choisissez une boisson.
+cafejoy.022	On prépare la tasse.
+cafejoy.023	Espresso, lait chaud et une épaisse couche de mousse. Le classique.
+cafejoy.024	Espresso doux, beaucoup de lait et un filet sucré de caramel.
+cafejoy.025	Riche, chaud et réconfortant. Parfait pour un après-midi gris à Londres.
+cafejoy.026	Une vraie tasse de thé, comme vous l'aimez. Le lait à part.
+cafejoy.027	Normal £3.70 · Grand £4.50
+cafejoy.028	Normal £3.00 · Grand £3.70
+cafejoy.029	Latte £3.70 + sirop caramel 70p
+cafejoy.030	English breakfast £2.20 · Infusion £2.40
+cafejoy.031	Se marie bien avec
+cafejoy.032	une part de gâteau du comptoir
+cafejoy.033	un sandwich à midi
+cafejoy.034	une douceur, ou une matinée tranquille
+cafejoy.035	un coin douillet et un bon livre
+cafejoy.036	Sur l'ardoise
+cafejoy.037	Une cuisine simple,
+cafejoy.038	faite avec soin.
+cafejoy.039	Café et thé
+cafejoy.040	Normal
+cafejoy.041	Grand
+cafejoy.042	Thé English breakfast
+cafejoy.043	Infusion
+cafejoy.044	Shot supplémentaire £1.00 · Sirop supplémentaire 70p · Lait de soja, d'amande ou d'avoine 60p
+cafejoy.045	Full English : bacon, saucisse, haricots, œuf, galette de pommes de terre et toast
+cafejoy.046	Œufs brouillés sur toast
+cafejoy.047	Haricots à la tomate sur toast
+cafejoy.048	Toast, confiture et beurre
+cafejoy.049	Croques
+cafejoy.050	Fromage fondu
+cafejoy.051	Jambon-fromage
+cafejoy.052	Jambon, fromage, tomate et oignon
+cafejoy.053	Croissant au fromage fondu
+cafejoy.054	Croissant jambon-fromage fondu
+cafejoy.055	Croissant jambon, fromage et tomate
+cafejoy.056	Jambon, fromage et beurre
+cafejoy.057	Bacon, poulet et mayo
+cafejoy.058	Poulet, tomate et salade
+cafejoy.059	Poulet, avocat et mayo
+cafejoy.060	Brie, tomate séchée et oignon caramélisé
+cafejoy.061	Mozzarella, tomate et pesto
+cafejoy.062	Falafel méditerranéen et houmous
+cafejoy.063	Thon, concombre et mayo
+cafejoy.064	Jambon-fromage fondu
+cafejoy.065	Thon au fromage fondu
+cafejoy.066	Plats chauds
+cafejoy.067	Lasagnes Aberdeen Angus
+cafejoy.068	Gratin de pâtes aux légumes
+cafejoy.069	Prix en £, d'après l'ardoise du café. Demandez au comptoir les gâteaux du jour.
+cafejoy.070	Options véganes et végétariennes
+cafejoy.071	Places à l'intérieur et en terrasse
+cafejoy.072	Accessible en fauteuil roulant
+cafejoy.073	LGBTQ+ friendly
+cafejoy.074	Étudiants bienvenus
+cafejoy.075	Tout juste sorti de la cuisine
+cafejoy.076	Venez affamé.
+cafejoy.077	Repartez heureux.
+cafejoy.078	Le comptoir à gâteaux
+cafejoy.079	Gâteaux, croissants et cookies, cuits du jour
+cafejoy.080	dès £3.70
+cafejoy.081	Baguette poulet, avocat et mayo
+cafejoy.082	dès £3.00
+cafejoy.083	Une petite faim ?
+cafejoy.084	Passez au 49 Danebury Avenue.
+cafejoy.085	Ouvert tôt le matin.
+cafejoy.086	Tous les jours.
+cafejoy.087	Venez dire bonjour
+cafejoy.088	Londres SW15 4DQ.
+cafejoy.089	Itinéraire
+cafejoy.090	Cafe Joy, accueil
+cafejoy.091	Choisir une boisson
+cafejoy.092	Agrandir : Le comptoir à gâteaux
+cafejoy.093	Agrandir : Cappuccino
+cafejoy.094	Agrandir : Full English
+cafejoy.095	Agrandir : Croissant jambon-fromage fondu
+cafejoy.096	Agrandir : Baguette poulet, avocat et mayo
+cafejoy.097	Agrandir : Lasagnes Aberdeen Angus
+cafejoy.098	Agrandir : Chocolat chaud
+cafejoy.099	Gâteaux, croissants, cookies et brownies dans une vitrine, avec la machine à espresso derrière
+cafejoy.100	Un cappuccino avec un latte art dans une tasse blanche près de la fenêtre
+cafejoy.101	Un petit-déjeuner anglais complet avec bacon, saucisse, haricots, œuf, galette de pommes de terre et toast, avec une tasse de thé
+cafejoy.102	Un croissant grillé au jambon et fromage fondus, à côté d'un flat white
+cafejoy.103	Une baguette poulet, avocat et mayo coupée en deux, avec un café à emporter
+cafejoy.104	Une part de lasagnes au bœuf avec une salade
+cafejoy.105	Une tasse de chocolat chaud à la chantilly à côté d'une part de gâteau au chocolat
+cafejoy.106	Carte : 49 Danebury Ave, Londres SW15 4DQ
+lumen.000	Soins
+lumen.001	Première visite
+lumen.002	Équipe
+lumen.003	FAQ
+lumen.004	Réserver en ligne
+lumen.005	Nouveaux patients acceptés à Denver
+lumen.006	Des soins dentaires qui ne sont pas une
+lumen.007	corvée
+lumen.008	Des détartrages en douceur, des conseils honnêtes et des prix clairs. Nous expliquons tout avant de commencer et ne vous pressons jamais.
+lumen.009	Prendre rendez-vous
+lumen.010	Ouvert en soirée
+lumen.011	La plupart des assurances PPO
+lumen.012	Urgences le jour même
+lumen.013	Prochain créneau
+lumen.014	Détartrage terminé
+lumen.015	À dans 6 mois
+lumen.016	Tout ce dont votre sourire a besoin, au même endroit.
+lumen.017	Contrôles et détartrages
+lumen.018	Un examen complet, des radios si besoin et un détartrage en douceur. La plupart des visites durent moins d'une heure.
+lumen.019	Blanchiment des dents
+lumen.020	Blanchiment au cabinet en une séance, ou gouttières sur mesure à utiliser chez vous à votre rythme.
+lumen.021	Aligneurs transparents
+lumen.022	Des dents plus droites sans bagues métalliques. Nous vous dirons honnêtement si c'est adapté pour vous.
+lumen.023	Plombages et couronnes
+lumen.024	Des plombages couleur dent et des couronnes en une semaine, d'aspect et de sensation naturels.
+lumen.025	Urgences
+lumen.026	Dent cassée ou douleur soudaine ? Appelez avant midi et nous ferons de notre mieux pour vous recevoir aujourd'hui.
+lumen.027	Dentisterie pour enfants
+lumen.028	Des premières visites bienveillantes pour les enfants dès 3 ans, avec beaucoup de patience et zéro sermon.
+lumen.029	Votre première visite
+lumen.030	Aucune surprise. Voici exactement comment ça se passe.
+lumen.031	Choisissez l'heure qui vous convient. Ça prend environ une minute.
+lumen.032	Contrôle rapide
+lumen.033	Nous regardons, nous écoutons, et nous faisons des radios seulement si nécessaire.
+lumen.034	Plan clair
+lumen.035	Vous recevez un plan écrit avec les prix avant tout traitement.
+lumen.036	Suivi facile
+lumen.037	Nous envoyons des rappels par SMS, pour que vous n'ayez jamais à y penser.
+lumen.038	L'équipe
+lumen.039	Une petite équipe. Les mêmes visages à chaque visite.
+lumen.040	Dentiste généraliste
+lumen.041	Aligneurs et esthétique
+lumen.042	Hygiéniste dentaire
+lumen.043	Choisissez un créneau. On s'occupe du reste.
+lumen.044	Choisissez un soin et un jour. Nous enverrons une confirmation par e-mail et un rappel par SMS la veille.
+lumen.045	Lun. à jeu.
+lumen.046	8 h à 19 h
+lumen.047	8 h à 15 h
+lumen.048	Week-ends
+lumen.049	Soin
+lumen.050	Choisir un soin
+lumen.051	Contrôle et détartrage
+lumen.052	Consultation aligneurs
+lumen.053	Plombage ou couronne
+lumen.054	Visite d'urgence
+lumen.055	Contrôle enfant
+lumen.056	Choisissez une date pour voir les créneaux libres.
+lumen.057	Nom complet
+lumen.058	Confirmer le rendez-vous
+lumen.059	Les questions qu'on nous pose souvent
+lumen.060	Acceptez-vous mon assurance ?
+lumen.061	Nous travaillons avec la plupart des assurances dentaires PPO et faisons la demande de remboursement pour vous. Envoyez-nous le nom de votre contrat et nous vérifierons votre couverture avant la visite.
+lumen.062	Et si je n'ai pas d'assurance ?
+lumen.063	Nous proposons des tarifs clairs sans assurance et un abonnement annuel qui couvre deux détartrages, les examens et les radios.
+lumen.064	Le dentiste me rend nerveux. Pouvez-vous m'aider ?
+lumen.065	Bien sûr. Dites-le-nous à la réservation. Nous irons plus doucement, expliquerons chaque étape, et vous pourrez nous demander d'arrêter à tout moment.
+lumen.066	Comment annuler ou déplacer mon rendez-vous ?
+lumen.067	Répondez au SMS de rappel ou appelez-nous. Prévenez-nous au moins 24 heures à l'avance.
+lumen.068	Venez dire bonjour.
+lumen.069	Centre-ville de Denver, CO
+lumen.070	Parking gratuit derrière le bâtiment.
+lumen.071	. Lumen Dental Studio, son équipe et ses coordonnées sont fictifs.
+lumen.072	Choisissez une date à partir de demain.
+lumen.073	Choisissez une date.
+lumen.074	Choisissez un soin.
+lumen.075	Saisissez un numéro avec l'indicatif.
+lumen.076	Saisissez votre nom complet.
+lumen.077	Choisissez une heure.
+lumen.078	Nous sommes fermés ce jour-là.
+lumen.079	Nous sommes fermés le week-end. Choisissez un jour de semaine.
+lumen.080	(réservé)
+lumen.081	Lumen Dental Studio, accueil
+lumen.082	Carte du centre de Denver, Colorado
+vanilla.000	Nos douceurs
+vanilla.001	Gâteaux
+vanilla.002	Créer un gâteau
+vanilla.003	Galerie
+vanilla.004	Commander
+vanilla.005	Fait main à Roehampton, Londres
+vanilla.006	De petites œuvres d'art
+vanilla.007	qui se mangent.
+vanilla.008	Gâteaux de fête, parts à la crème fraîche, baklavas et pâtisseries turques et arabes, ainsi que des fruits secs. Le tout dans une boutique sur Vale Parade.
+vanilla.009	Commander un gâteau
+vanilla.010	Voir nos douceurs
+vanilla.011	sur Google · plus de 300 avis
+vanilla.012	fait
+vanilla.013	avec
+vanilla.014	amour
+vanilla.015	Choisissez votre
+vanilla.016	préféré.
+vanilla.017	Ou goûtez-les tous.
+vanilla.018	Gâteaux de fête
+vanilla.019	Sur commande
+vanilla.020	Turcs et arabes
+vanilla.021	Parts de gâteau
+vanilla.022	Fraîches en vitrine
+vanilla.023	Roulés et pâtisseries
+vanilla.024	Vendus au kilo
+vanilla.025	Gâteaux pour enfants
+vanilla.026	Des thèmes qu'ils vont adorer
+vanilla.027	Fruits secs
+vanilla.028	Plateaux cadeaux aussi
+vanilla.029	Dans notre vitrine
+vanilla.030	Plus que des gâteaux.
+vanilla.031	Toute une vitrine de gourmandises.
+vanilla.032	Douceurs persanes, baklavas, noix et fruits secs, au kilo ou en plateaux cadeaux. Demandez en boutique la sélection du jour.
+vanilla.033	Douceurs persanes
+vanilla.034	Choux à la crème
+vanilla.035	Gâteau danois
+vanilla.036	Baklava turc
+vanilla.037	Baklava arabe
+vanilla.038	Baklava nid d'oiseau
+vanilla.039	Baklava à la pistache
+vanilla.040	Plateaux assortis pour l'Aïd, Norouz et les fêtes.
+vanilla.041	Noix et graines
+vanilla.042	Pistaches
+vanilla.043	Pistaches décortiquées
+vanilla.044	Amandes
+vanilla.045	Noix
+vanilla.046	Noix de cajou
+vanilla.047	Noisettes crues et grillées
+vanilla.048	Mélange de noix
+vanilla.049	Graines de courge, de tournesol et de pastèque
+vanilla.050	Fruits secs
+vanilla.051	Abricots secs
+vanilla.052	Épine-vinette (zereshk)
+vanilla.053	Raisins noirs (maviz)
+vanilla.054	Raisins secs dorés, verts et bruns
+vanilla.055	Le gâteau dont tout le monde
+vanilla.056	parle.
+vanilla.057	Anniversaires, fiançailles, Aïd, baby showers et fêtes au bureau. Dites-nous le parfum, la taille et le thème, et nous ferons un gâteau à la hauteur du moment.
+vanilla.058	Donnez-nous la date, la taille et le thème
+vanilla.059	Nous confirmons le design et le prix
+vanilla.060	Récupérez-le à Vale Parade
+vanilla.061	Commander mon gâteau
+vanilla.062	Créez votre gâteau
+vanilla.063	Imaginez-le.
+vanilla.064	Nous le cuisons.
+vanilla.065	Choisissez la taille, les parfums et la finition et regardez votre gâteau prendre forme, coupé pour voir chaque couche. Envoyez la création à la boutique qui vous confirmera le prix et la date.
+vanilla.066	Aperçu de votre gâteau
+vanilla.067	Fait dans notre boutique
+vanilla.068	Un drip cake au caramel
+vanilla.069	Un gâteau glacé aux fruits rouges frais
+vanilla.070	Un gâteau au glaçage miroir avec des chocolats
+vanilla.071	Un gâteau d'anniversaire à deux étages
+vanilla.072	Un drip cake Oreo et fruits rouges
+vanilla.073	Notre gâteau au chocolat
+vanilla.074	Notre layer cake red velvet
+vanilla.075	Taille
+vanilla.076	1 étage · 8–12 personnes
+vanilla.077	2 étages · 20–30
+vanilla.078	3 étages · 40–60
+vanilla.079	Génoise
+vanilla.080	Chocolat
+vanilla.081	Red velvet
+vanilla.082	Pistache
+vanilla.083	Garniture
+vanilla.084	Crème fraîche
+vanilla.085	Ganache
+vanilla.086	Ganache au chocolat
+vanilla.087	Caramel
+vanilla.088	Caramel salé
+vanilla.089	Fruits rouges
+vanilla.090	Finition
+vanilla.091	Crème blanche
+vanilla.092	Rose poudré
+vanilla.093	Coulis
+vanilla.094	Aucun
+vanilla.095	Doré
+vanilla.096	Décoration
+vanilla.097	Fruits rouges frais
+vanilla.098	Chocolats
+vanilla.099	Macarons
+vanilla.100	Message sur le dessus
+vanilla.101	(facultatif, 20 lettres max.)
+vanilla.102	Envoyer ma création
+vanilla.103	Surprenez-moi
+vanilla.104	Ouvre un e-mail à la boutique avec votre création. Rien n'est débité en ligne.
+vanilla.105	Tout droit de
+vanilla.106	notre vitrine.
+vanilla.107	Touchez une photo pour l'agrandir. Coup de cœur ? Touchez le cœur.
+vanilla.108	Commander
+vanilla.109	Rendons votre
+vanilla.110	prochain moment
+vanilla.111	plus doux.
+vanilla.112	Dites-nous ce qu'il vous faut et pour quand. Nous répondons généralement le jour même avec des idées et un prix.
+vanilla.113	Votre nom
+vanilla.114	Que souhaitez-vous ?
+vanilla.115	Choisissez
+vanilla.116	Gâteau personnalisé
+vanilla.117	Autre chose
+vanilla.118	Date souhaitée
+vanilla.119	Thème, couleurs ou message
+vanilla.120	Envoyer ma demande
+vanilla.121	Venir à la boutique
+vanilla.122	Venez dire
+vanilla.123	bonjour.
+vanilla.124	Boutique
+vanilla.125	Portable
+vanilla.126	En boutique, vous trouverez aussi des baklavas turcs et arabes, des noix et des fruits secs.
+vanilla.127	Commander celui-ci
+vanilla.128	Ouvert
+vanilla.129	Entre 1 et 500 personnes.
+vanilla.130	Ajoutez un numéro de téléphone.
+vanilla.131	Choisissez ce que vous souhaitez.
+vanilla.132	Dites-nous votre nom.
+vanilla.133	Il nous faut au moins 2 jours de délai.
+vanilla.134	Vanilla Patisseries, accueil
+vanilla.135	Visionneuse de photos
+vanilla.136	Photo précédente
+vanilla.137	Photo suivante
+vanilla.138	J'adore cette photo
+vanilla.139	ex. Joyeux 30 ans Maya
+vanilla.140	ex. chocolat, 2 étages, rose et or, « Joyeux 30 ans »
+vanilla.141	Gâteau avec coulis de chocolat, Oreos et fruits rouges frais
+vanilla.142	Baklava à la pistache découpé en carrés
+vanilla.143	Parts de gâteau à la crème garnies de fraises et de mûres
+vanilla.144	Roulés coco, caramel et crème en vitrine
+vanilla.145	Gâteau d'anniversaire licorne arc-en-ciel
+vanilla.146	Amandes, noix de cajou, noix et fruits secs sur une planche en bois
+vanilla.147	Gâteau d'anniversaire licorne arc-en-ciel à deux étages
+vanilla.148	Gâteau violet au glaçage miroir avec volutes dorées, fruits rouges et chocolats
+vanilla.149	La boutique sur Vale Parade, avec ses arches blanches et dorées
+vanilla.150	Drip cake au caramel sur un présentoir blanc
+vanilla.151	Vitrine pleine de gâteaux et de parts à la crème
+vanilla.152	Part de gâteau au chocolat avec noix et groseilles
+vanilla.153	Gâteau violet au glaçage miroir avec volutes dorées
+vanilla.154	Biscuits garnis de crème et de pistache
+vanilla.155	Layer cake red velvet, coupé
+vanilla.156	Dans la boutique, avec baklavas et pâtisseries
+vanilla.157	Carrés de tiramisu aux mûres
+vanilla.158	Gâteau au caramel avec macarons et fruits rouges
+vanilla.159	Plateaux de baklavas et de pâtisseries en vitrine
+vanilla.160	Drip cake Oreo et fruits rouges
+vanilla.161	Carte : 1 Vale Parade, Londres SW15 3PS
+munal.000	Chou-fleur
+munal.001	Champignons
+munal.002	Légumes variés
+munal.003	Riz nature
+munal.004	Riz frit à l'œuf
+munal.005	Riz frit aux champignons
+munal.006	À propos
+munal.007	Événements
+munal.008	Recrutement
+munal.009	Contact
+munal.010	Réserver une table
+munal.011	Commander en ligne
+munal.012	Dites bonjour à
+munal.013	La meilleure cuisine népalaise · Depuis 1990
+munal.014	Bienvenue dans notre restaurant tandoori familial. Nous sommes spécialisés dans la cuisine indienne et népalaise.
+munal.015	520 avis Google
+munal.016	ans à Putney
+munal.017	par personne
+munal.018	· AFFAIRE FAMILIALE · DEPUIS 1990 · PUTNEY · LONDRES
+munal.019	Commande en ligne
+munal.020	Retrait en bord de trottoir
+munal.021	Livraison sans contact
+munal.022	Événements privés
+munal.023	À propos
+munal.024	Bienvenue dans notre restaurant tandoori familial
+munal.025	Munal Tandoori fait partie de Putney depuis 1990. Au fil des années, nous avons grandi régulièrement et acquis une réputation enviable dans le quartier, pour notre cuisine comme pour notre service.
+munal.026	Nous sommes spécialisés dans la cuisine indienne et népalaise, avec un large choix de plats à déguster au restaurant ou à emporter. Notre carte a remporté de nombreux prix de la meilleure cuisine authentique.
+munal.027	Propriétaires et gérants
+munal.028	Pourquoi Munal ?
+munal.029	Le munal, ou danphe, est le lophophore de l'Himalaya : l'oiseau national du Népal, et l'oiseau de notre enseigne depuis le premier jour.
+munal.030	Suggestions du jour
+munal.031	Faites-vous plaisir
+munal.032	Un avant-goût des spécialités népalaises pour lesquelles nos habitués reviennent.
+munal.033	Raviolis népalais à la vapeur, chutney de tomate
+munal.034	Pomme de terre et chou-fleur
+munal.035	Calamar
+munal.036	Calamars frits spécial Munal, à la népalaise
+munal.037	Oignon émincé dans une pâte légèrement épicée
+munal.038	Basmati à l'œuf et aux petits pois
+munal.039	Carte primée
+munal.040	La carte complète
+munal.041	Tous les plats de notre carte, avec les prix. Choisissez une section ou cherchez un plat.
+munal.042	Chercher dans la carte
+munal.043	Entrées
+munal.044	Spécialités Munal
+munal.045	Poulet
+munal.046	Agneau
+munal.047	Fruits de mer
+munal.048	Légumes
+munal.049	Accompagnements
+munal.050	Riz
+munal.051	Pains
+munal.052	Sauces
+munal.053	Épicé
+munal.054	Très épicé
+munal.055	Contient des noix de cajou
+munal.056	Nature ou épicé
+munal.057	Oignon émincé dans une pâte légèrement épicée, frit
+munal.058	Soupe de lentilles
+munal.059	Triangle de pâte farci aux légumes
+munal.060	Triangle de pâte farci à l'agneau haché
+munal.061	Poulet désossé en pâte épicée, servi avec un chutney de tomate népalais
+munal.062	Raviolis vapeur farcis à l'agneau haché, servis avec un chutney de tomate
+munal.063	Raviolis vapeur farcis au poulet haché, servis avec un chutney de tomate
+munal.064	Poulet émincé cuit au tandoor avec herbes, épices et oignon, sur un lit de salade
+munal.065	Agneau émincé cuit au tandoor avec herbes, épices et oignon, sur un lit de salade
+munal.066	Calamars marinés aux herbes en beignet, à la népalaise
+munal.067	Blanc de poulet mariné au yaourt et aux épices douces, cuit au four en terre
+munal.068	Agneau mariné au yaourt et aux épices douces, cuit au four en terre
+munal.069	Gambas en chapelure croustillante
+munal.070	Plats tandoori
+munal.071	Cuits au four en terre
+munal.072	Blanc de poulet mariné au yaourt et aux épices douces
+munal.073	Agneau mariné au yaourt et aux épices douces
+munal.074	Viande hachée aux épices
+munal.075	Brochette de poulet épicé avec oignon, poivron et tomate
+munal.076	Brochette d'agneau épicé avec oignon, poivron et tomate
+munal.077	Coquelet mariné au yaourt et aux épices douces
+munal.078	Poulet tandoori, chicken tikka, lamb tikka, sheek kebab et gambas
+munal.079	Gambas avec un mélange d'épices
+munal.080	Variétés spéciales Munal
+munal.081	Les favoris de la maison
+munal.082	Blanc de poulet aux épices et feuilles de curry
+munal.083	Poulet à l'ail, poivron vert, oignon, noix de cajou et coriandre
+munal.084	Poulet au cumin, poivron vert, oignon, piment et coriandre
+munal.085	Poulet du four en terre dans une riche sauce au beurre
+munal.086	Agneau en sauce crémeuse aux noix de cajou
+munal.087	Agneau frit au poivron vert et à l'oignon en sauce aigre-douce
+munal.088	Poulet dans une sauce masala épaisse
+munal.089	Agneau dans une sauce masala épaisse
+munal.090	Avec piment vert, poivron vert, oignon et coriandre
+munal.091	Poulet au poivron vert et à l'oignon
+munal.092	Agneau à l'ail et au gingembre dans une sauce douce aux champignons et petits pois
+munal.093	Herbes et épices népalaises dans une sauce épaisse
+munal.094	Herbes et épices népalaises
+munal.095	Plats de poulet
+munal.096	Sauce curry
+munal.097	Sauce curry épicée
+munal.098	Sauce très épicée aux pommes de terre
+munal.099	Sauce douce à la crème avec poudre de cajou, crème et sucre
+munal.100	Oignon et poivron vert dans une sauce épaisse
+munal.101	Aigre-doux aux lentilles
+munal.102	Aux épinards
+munal.103	Poivron vert et oignon en sauce
+munal.104	Aux champignons sautés
+munal.105	Tomate et épices dans une sauce à la tomate fraîche
+munal.106	Sauce masala crémeuse
+munal.107	Moyen, aux feuilles de fenugrec
+munal.108	Plats d'agneau
+munal.109	Sauce curry très épicée
+munal.110	Demandez-nous
+munal.111	Sauce douce à la crème avec noix de cajou, crème et sucre
+munal.112	Aux feuilles de fenugrec
+munal.113	Plats de fruits de mer
+munal.114	Sauce curry douce
+munal.115	Très épicé, avec poivron vert et oignon
+munal.116	Très épicé, en sauce aigre-douce
+munal.117	Filet de cabillaud dans une sauce spéciale moyennement épicée
+munal.118	Cabillaud mariné et frit, dans une sauce masala spéciale
+munal.119	Sauce épicée spéciale
+munal.120	Très épicé, avec poivron vert et oignon en sauce
+munal.121	Sauce aigre-douce
+munal.122	Avec poivron vert, oignon et piment vert
+munal.123	Grillé au four en terre, dans une riche sauce au beurre
+munal.124	Plats karahi
+munal.125	Cuits sur une base d'oignon frais
+munal.126	Légumes variés sur une base d'oignon frais
+munal.127	Blanc de poulet aux épices sur une base d'oignon frais
+munal.128	Agneau au poivron vert et à l'oignon
+munal.129	Crevettes au poivron vert et à l'oignon
+munal.130	Gambas émincées aux herbes, épices et coriandre
+munal.131	Currys de légumes
+munal.132	Lentilles
+munal.133	Fromage frais maison aux épinards
+munal.134	Fromage frais maison aux petits pois
+munal.135	Avec poivron, oignon et piment vert
+munal.136	Légumes variés en sauce masala
+munal.137	Fromage frais en sauce masala
+munal.138	Accompagnements de légumes secs
+munal.139	Gombos
+munal.140	Aubergine
+munal.141	Pommes de terre à la népalaise
+munal.142	Chou-fleur épicé
+munal.143	Pois chiches à la népalaise
+munal.144	Légumes variés assaisonnés
+munal.145	Champignons émincés
+munal.146	Épinards
+munal.147	Pomme de terre et épinards
+munal.148	Biryanis
+munal.149	Tous servis avec une sauce curry
+munal.150	Légumes variés avec du riz, un grand plat
+munal.151	Blanc de poulet avec du riz
+munal.152	Agneau tendre avec du riz
+munal.153	Crevettes avec du riz
+munal.154	Chicken tikka émincé avec du riz
+munal.155	Lamb tikka émincé avec du riz
+munal.156	Gambas avec du riz
+munal.157	Riz et accompagnements
+munal.158	Basmati vapeur
+munal.159	Basmati assaisonné
+munal.160	Basmati aux champignons
+munal.161	Basmati au poulet, agneau, crevettes, petits pois et épices douces
+munal.162	Yaourt au concombre et au cumin
+munal.163	Pains cuits du jour
+munal.164	Pain sans levain
+munal.165	Pain au levain
+munal.166	Pain au levain à l'ail
+munal.167	Farci à l'agneau haché
+munal.168	Farci aux raisins secs, coco et noix de cajou
+munal.169	Pain sans levain au beurre
+munal.170	Sauces et pickles
+munal.171	Sauce à la menthe
+munal.172	Chutney de mangue
+munal.173	Pickles variés
+munal.174	Oignons émincés
+munal.175	Aucun plat ne correspond à votre recherche. Essayez un autre mot, ou appelez-nous au 020 8876 3083.
+munal.176	Allergènes :
+munal.177	certains de nos plats contiennent des produits laitiers, des œufs, des fruits à coque, de l'huile végétale, de l'huile de moutarde, de l'oignon, du gingembre, de l'ail, des arachides, du céleri, du sésame, du soja, du gluten, des herbes et des épices. Renseignez-vous auprès du personnel au moment de commander.
+munal.178	Télécharger la carte (PDF)
+munal.179	Du four en terre
+munal.180	Poulet tandoori, chicken tikka, lamb tikka, sheek kebab et gambas.
+munal.181	Avis
+munal.182	Ce que disent nos clients
+munal.183	« Un excellent restaurant avec un excellent service. Je reviendrai sans faute pour goûter d'autres plats de votre carte. »
+munal.184	« Bon curry, donc très fréquenté : réservez pour les soirs de semaine chargés. Ça peut être lent quand c'est plein, mais ça vaut l'attente et la bière est fraîche. »
+munal.185	Réserver un événement
+munal.186	Vous organisez un événement privé ou professionnel ?
+munal.187	Organisez votre événement dans le meilleur restaurant du coin. D'une table pour deux à une grande fête, dites-nous ce que vous avez en tête et nous reviendrons vers vous.
+munal.188	Soirée d'entreprise
+munal.189	Événement scolaire
+munal.190	Fiançailles
+munal.191	Baby shower
+munal.192	Fête d'anniversaire
+munal.193	Rencontre entre amis
+munal.194	Mariage
+munal.195	Vous préférez parler ? Appelez le
+munal.196	ou le
+munal.197	Demande de table ou d'événement
+munal.198	Type d'événement
+munal.199	-- Type d'événement --
+munal.200	Réservation de table
+munal.201	Autre
+munal.202	Votre nom
+munal.203	Autre chose ?
+munal.204	Envoyer la demande
+munal.205	Votre messagerie va s'ouvrir avec les détails prêts à envoyer à info@munaltandoori.co.uk.
+munal.206	Horaires des fêtes
+munal.207	Noël et Nouvel An
+munal.208	24 décembre
+munal.209	25 décembre
+munal.210	26 décembre
+munal.211	27 décembre
+munal.212	1er janvier
+munal.213	Rejoignez l'équipe
+munal.214	Postes à pourvoir
+munal.215	2 postes
+munal.216	Aide de cuisine
+munal.217	Temps plein
+munal.218	1 poste
+munal.219	Livreur
+munal.220	Temps plein · deux-roues personnel requis
+munal.221	Comment postuler
+munal.222	Venez nous voir en personne, ou envoyez votre CV à
+munal.223	, à l'attention du gérant.
+munal.224	Portable :
+munal.225	Contact
+munal.226	Adresse
+munal.227	Putney, Londres SW15 5QL
+munal.228	Ouverture
+munal.229	Le soir dès 17 h
+munal.230	Appelez-nous pour les horaires du jour
+munal.231	Nous proposons un large choix de plats, alors pourquoi ne pas jeter un œil à
+munal.232	notre carte
+munal.233	pour vous faire votre idée ?
+munal.234	Scanner pour commander
+munal.235	Pointez l'appareil photo de votre téléphone ici pour commander directement, à emporter ou en livraison.
+munal.236	Retrouvez-nous sur
+munal.237	Suivez-nous sur
+munal.238	Remplissez les champs signalés.
+munal.239	Votre messagerie devrait s'ouvrir. Sinon, appelez-nous au 020 8876 3083.
+munal.240	Contact rapide
+munal.241	Munal Tandoori, la meilleure cuisine népalaise, depuis 1990
+munal.242	Poulet au beurre, curry d'agneau, riz pilau, naan à l'ail et papadums sur une nappe blanche
+munal.243	Services
+munal.244	Le lophophore de l'Himalaya
+munal.245	Rechercher : korma, naan, momo…
+munal.246	Sections de la carte
+munal.247	Contient des noix de cajou
+munal.248	Contient des noix de cajou
+munal.249	Épicé
+munal.250	Épicé
+munal.251	Très épicé
+munal.252	Très épicé
+munal.253	Un mixed grill tandoori grésillant avec poulet, lamb tikka, sheek kebab et gambas
+munal.254	Heure, régime alimentaire, occasion…
+munal.255	QR code vers munal-tandoori.co.uk
+munal.256	Carte : Munal Tandoori, 393 Upper Richmond Road
+munal.257	Appeler Munal Tandoori au 020 8876 3083
+ps.alma.0	GESTION FINANCIÈRE
+ps.alma.1	Bon retour
+ps.alma.2	Connectez-vous avec votre e-mail ou CPF et votre mot de passe pour accéder au système.
+ps.alma.3	E-mail/CPF
+ps.alma.4	Saisissez votre e-mail ou CPF
+ps.alma.5	Mot de passe
+ps.alma.6	Saisissez votre mot de passe
+ps.alma.7	Mot de passe oublié ?
+ps.alma.8	Se connecter
+ps.alma.9	Un problème de connexion ? Contactez l'administrateur du système.
+ps.paladsys.0	La technologie
+ps.paladsys.1	telle qu'elle doit être
+ps.paladsys.2	Nous développons et exploitons des technologies de cloud computing et de résilience des données pour les organisations qui exigent performance, disponibilité et contrôle.
+ps.paladsys.3	Autonomie technologique
+ps.paladsys.4	R&D nationale,<br>dirigée par des Brésiliens.
+ps.paladsys.5	Architecture technologique
+ps.paladsys.6	Maîtrise nationale.<br>Normes internationales.
+ps.paladsys.7	Continuité opérationnelle
+ps.paladsys.8	Données préservées.<br>Des opérations qui tiennent.
+ps.cooperam.0	GESTION DES VACATIONS
+ps.cooperam.1	Bon retour
+ps.cooperam.2	Saisissez votre e-mail enregistré pour accéder au système.
+ps.cooperam.3	E-mail
+ps.cooperam.4	Mot de passe
+ps.cooperam.5	Continuer
+ps.cooperam.6	Un problème de connexion ? Contactez le bureau.

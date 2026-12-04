@@ -4,10 +4,8 @@
 
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (id) => document.getElementById(id);
-  const PT = document.documentElement.lang.startsWith("pt");
-  const T = PT
-    ? { scores: ["Velocidade", "Acessibi\u00adlidade", "Boas práticas"], scoresLabel: "Notas do Google Lighthouse no celular", try: "Ver ao vivo", live: "site ao vivo", locale: "pt-BR" }
-    : { scores: ["Speed", "Accessi\u00adbility", "Best practices"], scoresLabel: "Google Lighthouse mobile scores", try: "Try it live", live: "live website", locale: "en-GB" };
+  // Translated pages set window.I18N (see tools/i18n/build.py); English is the default.
+  const T = window.I18N || { scores: ["Speed", "Accessi\u00adbility", "Best practices"], scoresLabel: "Google Lighthouse mobile scores", try: "Try it live", live: "live website", locale: "en-GB" };
 
   /* ================= Data from the project list ================= */
   const list = [...document.querySelectorAll("#projects > li")];
@@ -228,8 +226,8 @@
     const f = document.createElement("iframe");
     f.src = p.src;
     f.title = `${p.name}, ${T.live}`;
-    if (PT && window.translateLive) {
-      // Portuguese page: show the project translated inside the phone (it stays English in its own tab)
+    if (window.translateLive) {
+      // translated page: show the project translated inside the phone (it stays English in its own tab)
       f.style.opacity = "0";
       f.addEventListener("load", async () => {
         try { await window.translateLive(f, p.key); } finally { f.style.opacity = ""; }
@@ -589,4 +587,62 @@
     const d = new Date();
     pm.innerHTML = `${String(d.getDate()).padStart(2, "0")} ${d.toLocaleString(T.locale, { month: "short" }).replace(".", "").toUpperCase()}<br>${d.getFullYear()}`;
   }
+})();
+
+// Language picker: type the first letters of a language (in its own name, in English
+// or in the page's language) and the list narrows to it. Enter opens the first match.
+(() => {
+  "use strict";
+  const btn = document.getElementById("lang-btn");
+  const pop = document.getElementById("lang-pop");
+  if (!btn || !pop) return;
+  const q = document.getElementById("lang-q");
+  const status = document.getElementById("lang-n");
+  const items = [...pop.querySelectorAll(".lang-list li")];
+  const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+  const names = items.map((li) => li.querySelector("a").dataset.names.split("|").map(fold));
+  const visible = () => items.filter((li) => !li.hidden).map((li) => li.querySelector("a"));
+
+  const filter = () => {
+    const t = fold(q.value);
+    let n = 0;
+    items.forEach((li, i) => {
+      const hit = !t || names[i].some((name) => name.startsWith(t) || name.split(/[\s(-]+/).some((w) => w.startsWith(t)));
+      li.hidden = !hit;
+      if (hit) n++;
+    });
+    status.textContent = n ? "" : q.dataset.none || "No language starts with that.";
+  };
+  const open = (text = "") => {
+    pop.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    q.value = text;
+    filter();
+    q.focus();
+  };
+  const close = (focusBtn = true) => {
+    if (pop.hidden) return;
+    pop.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+    if (focusBtn) btn.focus();
+  };
+
+  btn.addEventListener("click", () => (pop.hidden ? open() : close()));
+  // a letter typed on the closed button opens the list already filtered
+  btn.addEventListener("keydown", (e) => {
+    if (e.key.length === 1 && /\p{L}/u.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); open(e.key); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); open(); }
+  });
+  q.addEventListener("input", filter);
+  pop.addEventListener("keydown", (e) => {
+    const links = visible();
+    const at = links.indexOf(document.activeElement);
+    if (e.key === "Escape") { e.preventDefault(); close(); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); links[Math.min(at + 1, links.length - 1)]?.focus(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); at <= 0 ? q.focus() : links[at - 1].focus(); }
+    else if (e.key === "Enter" && e.target === q && links[0]) { e.preventDefault(); links[0].click(); }
+    else if (e.target !== q && e.key.length === 1 && /\p{L}/u.test(e.key)) { q.focus(); }
+  });
+  document.addEventListener("pointerdown", (e) => { if (!pop.hidden && !e.target.closest("#lang")) close(false); });
+  document.addEventListener("focusin", (e) => { if (!pop.hidden && !e.target.closest("#lang")) close(false); });
 })();

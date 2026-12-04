@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="{{lang}}"><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet"><style>
+*{margin:0;box-sizing:border-box}body{width:390px;height:844px;font-family:Inter;overflow:hidden;color:#0d1650;background:linear-gradient(160deg,#e9eef8,#dbe5f8 60%,#d6e2f8)}
+.top{height:396px;background:url(coop-top.png) top/390px auto no-repeat}
+.card{margin:40px 20px 0;background:#eef3fd;border:1px solid #fff;border-radius:16px;padding:30px 28px 22px;box-shadow:0 18px 40px -20px rgba(13,22,80,.35)}
+.k{font-size:9px;font-weight:600;letter-spacing:.16em;color:#2b46c9}
+h1{font-size:23px;font-weight:800;letter-spacing:-.02em;margin-top:8px}
+.d{font-size:11px;color:#55607a;margin-top:8px}
+.st{display:flex;align-items:center;gap:7px;margin-top:16px;font-size:10px;font-weight:500}
+.st i{width:17px;height:17px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:9px;border:1px solid #c5cde0;color:#6a7390}
+.st i.on{background:#2b46c9;color:#fff;border-color:#2b46c9;box-shadow:0 0 0 3px rgba(43,70,201,.2)}
+.st hr{width:28px;border:0;border-top:1px solid #c5cde0;margin:0 4px}
+label{display:block;font-size:10.5px;font-weight:600;margin-top:16px}
+.in{margin-top:7px;border:1px solid #d3dbec;background:#f6f8fe;border-radius:9px;padding:11px 12px;font-size:11.5px;color:#6a7390;display:flex;gap:8px;align-items:center}
+.in b{width:13px;height:10px;border:1.4px solid #6a7390;border-radius:2px}
+.b{margin-top:14px;background:linear-gradient(#1b2a8c,#0e1660);color:#fff;border-radius:9px;padding:12px;text-align:center;font-weight:700;font-size:12px}
+.b span{color:#ffd84d}
+.h{margin-top:16px;padding-top:14px;border-top:1px solid #d6ddec;font-size:9.5px;color:#55607a;text-align:center}
+</style></head><body><div class="top"></div><div class="card">
+<p class="k">{{ps.cooperam.0}}</p><h1>{{ps.cooperam.1}}</h1><p class="d">{{ps.cooperam.2}}</p>
+<div class="st"><i class="on">1</i>E-mail<hr><i>2</i>{{ps.cooperam.4}}</div>
+<label>{{ps.cooperam.3}}</label><div class="in"><b></b>youremail@gmail.com</div>
+<div class="b"><span>➜</span>&nbsp; {{ps.cooperam.5}}</div>
+<p class="h">ⓘ {{ps.cooperam.6}}</p></div></body></html>

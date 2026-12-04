@@ -1,0 +1,897 @@
+pg000	<title>Natan Souza · Web developer</title>
+pg001	content="Natan Souza designs and builds websites and web systems, each with its own identity. Spin through the work and try every project live."
+pg002	<meta property="og:title" content="Natan Souza · Web developer">
+pg003	content="Ten projects, ten identities. Spin the wheel and try every website live."
+pg004	Skip to the project list
+pg005	<a href="#work">Work</a>
+pg006	<a href="#about">About</a>
+pg007	<a href="#contact">Contact</a>
+pg008	aria-label="Main"
+pg009	builds websites with personality.
+pg010	Drag, use the arrows, or click a phone.
+pg011	Swipe the phones.
+pg012	aria-label="Project wheel. Use the left and right arrow keys to turn it."
+pg013	aria-label="Previous project"
+pg014	aria-label="Next project"
+pg015	aria-label="Projects"
+pg016	<span class="tag">In production</span> Web system · Brazil
+pg017	Daily shifts, schedules and member payments for a workers' cooperative, behind a two-step sign-in with light and dark modes. Live and in use.
+pg018	Visit the system
+pg019	<span class="tag">Live</span> Company website · Brazil
+pg020	The website of a Brazilian company that builds and runs cloud computing and data resilience technology. Dark, precise and calm, built to earn the trust of big organisations.
+pg021	Visit the site
+pg022	<span class="tag">Coming soon</span> Web system · Brazil
+pg023	Financial management for Médicos do Pantanal. Sign in with e-mail or CPF, in the green and gold of the team's own badge. Launching soon.
+pg024	Not public yet
+pg025	Nepalese restaurant · Putney, London
+pg026	123 dishes rescued from a PDF. Every price, spice level and nut warning in one data file, a menu that shows one section at a time, and search.
+pg027	Patisserie · Roehampton, London
+pg028	A cake designer you play with: size, sponge, filling, topping. The cut-open cake changes live, and the design goes straight to the shop.
+pg029	Italian restaurant · Putney, London
+pg030	Navy and gold, the way the restaurant already dresses. Hand-drawn fresh pasta that animates, and a menu served course by course.
+pg031	Thai restaurant · Putney, London
+pg032	"Lila" means lilac and the dining room is a jungle. Deep green, orchid purple, an orchid that blooms on arrival and a live "open now" sign.
+pg033	Neighbourhood café · Roehampton, London
+pg034	The prices lived on a board behind the counter. Now they live in your pocket, with a drink picker that prices every size.
+pg035	Brazilian grill
+pg036	Charcoal, embers and slow fire. Floating sparks, a tabbed menu and table reservations with form validation.
+pg037	Dental clinic
+pg038	Booking in three taps: a service, a date, an open slot. A "next available" badge that updates itself, and an FAQ for the questions people call about.
+pg039	<p class="eyebrow">The developer</p>
+pg040	Hi, I'm Natan.<br><span>I build the whole thing.</span>
+pg041	Front end, back end, database and deploy. You talk to one person, from the first message to the day it goes live.
+pg042	aria-label="Skills"
+pg043	<span class="sk-k">Ship it</span>
+pg044	What I can build for you
+pg045	<span class="sv-t">Web systems</span><span class="sv-d">Logins, dashboards, schedules, payments.</span><span class="sv-see">See Cooperam
+pg046	<span class="sv-t">Redesigns</span><span class="sv-d">Keep everything you have. Make it work on a phone.</span><span class="sv-see">See Munal Tandoori
+pg047	<span class="sv-t">Business websites</span><span class="sv-d">An identity drawn from your shop, plus tools your customers use.</span><span class="sv-see">See Vanilla Patisserie
+pg048	<span class="sv-t">Landing pages</span><span class="sv-d">One page, one goal: a booking, a call, an order.</span><span class="sv-see">See Lumen Dental
+pg049	<p class="eyebrow">How it works</p>
+pg050	Clear quote. Written scope. <mark>No surprises.</mark>
+pg051	<h3>Discovery</h3><p>A short call or a few messages. What do your customers need to find, and what should they do next?</p>
+pg052	<h3>Identity</h3><p>Your colours, your logo, your story, turned into a look nobody else has.</p>
+pg053	<h3>Build</h3><p>Mobile first, accessible and fast, with short progress updates along the way.</p>
+pg054	<h3>Launch</h3><p>Live, tested on real phones, with a round of revisions included.</p>
+pg055	<p class="eyebrow">The rule</p>
+pg056	class="mf-title">No <span class="strike">templates
+pg057	</span>. Every business gets its own <span class="voice-wrap"><span class="voice" id="voice">voice.</span>
+pg058	Ten businesses, ten palettes, ten typefaces. Swipe to flip through them like a paint deck, or tap a colour to bring it to the front.
+pg059	aria-label="In numbers"
+pg060	<span>projects built</span>
+pg061	<span>identities, none alike</span>
+pg062	<span>average accessibility, out of 100</span>
+pg063	<span>to reply</span>
+pg064	id="fan-go">See <b
+pg065	aria-label="The ten identities"
+pg066	<p class="eyebrow">Contact</p>
+pg067	Wish your business was online?
+pg068	Tell me what you do and who your customers are. I reply within 24 hours, from Campo Grande, Brazil.
+pg069	CAMPO GRANDE · MS · BRAZIL ·
+pg070	<small>Email</small>
+pg071	subject=New%20project
+pg072	Live website</p>
+pg073	This is the real site, not a video. Scroll it, open the menu, tap the buttons.
+pg074	Back to the wheel
+pg075	aria-label="Close live view"
+pa0	text=Hi%20Natan%2C%20I%20saw%20your%20portfolio
+pa1	Open in a new tab
+pa2	Open site <span
+pa3	>Code</a>
+common.000	Skip to content
+common.001	Open menu
+common.002	Close menu
+common.003	Menu
+common.004	Visit
+common.005	Directions
+common.006	Open in Maps
+common.007	Opening hours
+common.008	Closed
+common.009	Date
+common.010	Time
+common.011	Guests
+common.012	Phone
+common.013	Email
+common.014	Call
+common.015	Telephone
+common.016	Takeaway
+common.017	Dine in
+common.018	Delivery
+common.019	Book a table
+common.020	Our story
+common.021	Reservations
+common.022	Lunch
+common.023	Dinner
+common.024	Concept project designed and built by
+common.025	Monday
+common.026	Tuesday
+common.027	Wednesday
+common.028	Thursday
+common.029	Friday
+common.030	Saturday
+common.031	Sunday
+common.032	today
+common.033	Tomorrow
+common.034	@aria-label:Main
+common.035	@aria-label:Open menu
+common.036	@aria-label:Close
+common.037	@aria-label:Close photo
+common.038	@aria-label:Photo
+ostuni.000	Italian restaurant
+ostuni.001	The menu
+ostuni.002	Putney · from 6pm
+ostuni.003	Fresh pasta.
+ostuni.004	Family recipes.
+ostuni.005	Long Italian evenings.
+ostuni.006	Recipes passed down through generations, ingredients from Italy and from local artisans, and a wine list chosen to go with every plate.
+ostuni.007	Discover the menu
+ostuni.008	4.8 on Google · 91 reviews
+ostuni.009	Tagliatelle, rolled fresh
+ostuni.010	A family table,
+ostuni.011	a new chapter.
+ostuni.012	Ostuni is a family restaurant. The recipes come from home and have been passed down through generations, cooked the way they were taught.
+ostuni.013	We bring ingredients from Italy and work with local artisans, so every plate tastes like it should. On Upper Richmond Road, this is where our new chapter begins.
+ostuni.014	Fresh
+ostuni.015	pasta
+ostuni.016	Italian
+ostuni.017	ingredients
+ostuni.018	Chosen
+ostuni.019	wines
+ostuni.020	An evening,
+ostuni.021	course by course.
+ostuni.022	Tap a course to see a taste of it.
+ostuni.023	To begin
+ostuni.024	Soft, creamy and simple, the way it should be
+ostuni.025	A favourite to share at the table
+ostuni.026	Made fresh
+ostuni.027	Rolled fresh, the heart of the menu
+ostuni.028	Fresh pasta of the day
+ostuni.029	Ask what the kitchen is making tonight
+ostuni.030	Main courses
+ostuni.031	From the kitchen
+ostuni.032	Main courses made with ingredients from Italy and local artisans
+ostuni.033	To finish
+ostuni.034	The Italian classic
+ostuni.035	Sicilian blood orange sorbet
+ostuni.036	Bright and refreshing
+ostuni.037	To drink
+ostuni.038	The perfect start to the evening
+ostuni.039	Bitter, bold, Italian
+ostuni.040	Wine list
+ostuni.041	Chosen to go with the food
+ostuni.042	Full menu and prices at the restaurant.
+ostuni.043	Book your
+ostuni.044	table.
+ostuni.045	Choose a night, a time and how many of you. We'll show you the quickest way to confirm.
+ostuni.046	Or call us:
+ostuni.047	Request this table
+ostuni.048	277 Upper Richmond Road,
+ostuni.049	London SW15 6SP. Evenings from 6pm. Dine in or take away.
+ostuni.050	Please choose a date from today onwards.
+ostuni.051	@aria-label:Courses
+ostuni.052	@alt:The Ostuni restaurant front on Upper Richmond Road, with its dark green awning and warm lights
+ostuni.053	@title:Map: 277 Upper Richmond Rd, London SW15 6SP
+lila.000	Welcome
+lila.001	Hours
+lila.002	Order online
+lila.003	Thai food,
+lila.004	among the orchids.
+lila.005	A cosy Thai restaurant on Upper Richmond Road, full of plants and flowers. Come in for lunch or dinner, take it home, or have it delivered.
+lila.006	4.4 on Google · 271 reviews
+lila.007	Pull up a chair.
+lila.008	Stay a while.
+lila.009	Warm wood, deep blue seats, golden cushions and plants all around. Lila Thai is the kind of place for a family dinner, a catch-up with friends or a quiet meal on your own.
+lila.010	Enjoy our selection of Thai and Asian dishes, for lunch or dinner.
+lila.011	Vegan options
+lila.012	Vegetarian
+lila.013	Halal options
+lila.014	Kids welcome
+lila.015	Hungry at home?
+lila.016	See the full menu and order online in a few taps.
+lila.017	See the menu and order
+lila.018	Lunch & dinner,
+lila.019	six days a week.
+lila.020	The gold marker shows where we are right now, in London time.
+lila.021	London SW15 6TL.
+lila.022	@aria-label:Lila Thai, home
+lila.023	@aria-label:Opening hours by day
+lila.024	@alt:Inside Lila Thai: wooden tables set with menus, dark blue banquettes, mustard cushions and plants
+lila.025	@title:Map: 320 Upper Richmond Rd, London SW15 6TL
+fogo.000	Brazilian grill · Austin, TX
+fogo.001	Cooked slow.
+fogo.002	Over real fire.
+fogo.003	Picanha, sausages and grilled pineapple, cooked over oak the way it's done in the south of Brazil. Come hungry.
+fogo.004	See the menu
+fogo.005	Open
+fogo.006	Tue to Sun
+fogo.007	5 PM to 11 PM
+fogo.008	Wood
+fogo.009	Texas post oak
+fogo.010	A little piece of
+fogo.011	, in Texas.
+fogo.012	In the south of Brazil, Sunday means churrasco: family around the fire, meat on long skewers, nobody in a hurry. Fogo Lento brings that same table to Austin.
+fogo.013	We salt our picanha with coarse salt only, let the fire do the work, and serve it straight from the skewer. Everything else, from the black beans to the pão de queijo, is made in-house every day.
+fogo.014	slow-cooked feijoada
+fogo.015	ingredients in our picanha: beef, salt, fire
+fogo.016	made from scratch
+fogo.017	From the fire
+fogo.018	Grill
+fogo.019	Starters
+fogo.020	Sides
+fogo.021	Desserts
+fogo.022	Top sirloin cap, coarse salt, sliced off the skewer
+fogo.023	Flank steak with garlic and chimichurri
+fogo.024	House-made pork sausage, grilled over oak
+fogo.025	Chicken thighs wrapped in bacon
+fogo.026	Churrasco for two
+fogo.027	Picanha, fraldinha, linguiça, chicken and all the sides
+fogo.028	Warm cheese bread, six pieces
+fogo.029	Crispy chicken croquettes with catupiry cheese
+fogo.030	Fried pastry filled with seasoned beef
+fogo.031	Grilled provolone
+fogo.032	With oregano and a drizzle of honey
+fogo.033	Black bean stew with pork, slow-cooked for 14 hours
+fogo.034	Toasted cassava flour with bacon and onion
+fogo.035	Tomato, onion and pepper salsa
+fogo.036	Grilled pineapple
+fogo.037	With cinnamon and brown sugar
+fogo.038	Chocolate truffles, four pieces
+fogo.039	Brazilian flan with caramel
+fogo.040	Guava paste with fresh cheese
+fogo.041	Save your seat by the fire.
+fogo.042	Book online in under a minute. For groups larger than 10, give us a call and we'll set up a long table for you.
+fogo.043	Name
+fogo.044	Choose
+fogo.045	Request reservation
+fogo.046	Visit us
+fogo.047	Find the smoke.
+fogo.048	Tue to Thu
+fogo.049	5 PM to 10 PM
+fogo.050	Fri and Sat
+fogo.051	12 PM to 9 PM
+fogo.052	. Fogo Lento is a fictional restaurant; the address and phone number are placeholders.
+fogo.053	1 to 10 guests. For more, please call us.
+fogo.054	Please choose a date.
+fogo.055	Please choose a future date.
+fogo.056	Please choose a time.
+fogo.057	Please enter a valid email.
+fogo.058	Please enter your name.
+fogo.059	@aria-label:Fogo Lento, home
+fogo.060	@aria-label:Menu categories
+fogo.061	@title:Map showing East Austin, Texas
+cafejoy.000	Pick a drink
+cafejoy.001	Photos
+cafejoy.002	Hours
+cafejoy.003	Find us
+cafejoy.004	A little cup of
+cafejoy.005	joy
+cafejoy.006	on Danebury Avenue.
+cafejoy.007	Coffee, tea and hot chocolate, breakfast and brunch, fresh sandwiches and cakes. Stay a while, or take it with you.
+cafejoy.008	See the menu
+cafejoy.009	185 Google reviews
+cafejoy.010	per person
+cafejoy.011	7 days
+cafejoy.012	a week
+cafejoy.013	fresh cakes daily
+cafejoy.014	vegan options too
+cafejoy.015	Hot chocolate
+cafejoy.016	Tea
+cafejoy.017	Breakfast
+cafejoy.018	Sandwiches
+cafejoy.019	Cakes
+cafejoy.020	What are you in the mood for?
+cafejoy.021	Pick a drink.
+cafejoy.022	We'll get the cup ready.
+cafejoy.023	Espresso, steamed milk and a thick cap of foam. The classic.
+cafejoy.024	Smooth espresso, lots of milk and a sweet ribbon of caramel.
+cafejoy.025	Rich, warm and comforting. Perfect for a grey London afternoon.
+cafejoy.026	A proper cup of tea, the way you like it. Milk on the side.
+cafejoy.027	Regular £3.70 · Large £4.50
+cafejoy.028	Regular £3.00 · Large £3.70
+cafejoy.029	Latte £3.70 + caramel flavouring 70p
+cafejoy.030	English breakfast £2.20 · Herbal £2.40
+cafejoy.031	Goes well with
+cafejoy.032	a slice of cake from the counter
+cafejoy.033	a sandwich at lunchtime
+cafejoy.034	something sweet, or a slow morning
+cafejoy.035	a cosy corner and a good book
+cafejoy.036	On the board
+cafejoy.037	Simple food,
+cafejoy.038	done with care.
+cafejoy.039	Coffee & tea
+cafejoy.040	Regular
+cafejoy.041	Large
+cafejoy.042	English breakfast tea
+cafejoy.043	Herbal tea
+cafejoy.044	Extra shot £1.00 · Extra flavouring 70p · Soya, almond or oat milk 60p
+cafejoy.045	Full English: bacon, sausage, beans, egg, hash brown & toast
+cafejoy.046	Scrambled egg on toast
+cafejoy.047	Beans on toast
+cafejoy.048	Toast, jam & butter
+cafejoy.049	Toasties
+cafejoy.050	Cheese melt
+cafejoy.051	Ham & cheese
+cafejoy.052	Ham, cheese, tomato & onion
+cafejoy.053	Croissant, cheese melt
+cafejoy.054	Croissant, ham & cheese melt
+cafejoy.055	Croissant, ham, cheese & tomato
+cafejoy.056	Ham, cheese & butter
+cafejoy.057	Bacon, chicken & mayo
+cafejoy.058	Chicken, tomato & salad
+cafejoy.059	Chicken, avocado & mayo
+cafejoy.060	Brie, sundried tomato & caramelised onion
+cafejoy.061	Mozzarella, tomato & pesto
+cafejoy.062	Mediterranean falafel & houmous
+cafejoy.063	Tuna, cucumber & mayo
+cafejoy.064	Ham & cheese melt
+cafejoy.065	Tuna cheese melt
+cafejoy.066	Hot plates
+cafejoy.067	Aberdeen Angus lasagne
+cafejoy.068	Vegetable pasta bake
+cafejoy.069	Prices in £, from the board in the café. Ask at the counter for today's cakes.
+cafejoy.070	Vegan & veggie options
+cafejoy.071	Indoor & outdoor seats
+cafejoy.072	Wheelchair accessible
+cafejoy.073	LGBTQ+ friendly
+cafejoy.074	Students welcome
+cafejoy.075	Fresh from the kitchen
+cafejoy.076	Come hungry.
+cafejoy.077	Leave happy.
+cafejoy.078	The cake counter
+cafejoy.079	Cakes, croissants and cookies, baked fresh
+cafejoy.080	from £3.70
+cafejoy.081	Chicken, avocado & mayo baguette
+cafejoy.082	from £3.00
+cafejoy.083	Hungry yet?
+cafejoy.084	Pop in at 49 Danebury Avenue.
+cafejoy.085	Early mornings.
+cafejoy.086	Every day.
+cafejoy.087	Come say hi
+cafejoy.088	London SW15 4DQ.
+cafejoy.089	Get directions
+cafejoy.090	@aria-label:Cafe Joy, home
+cafejoy.091	@aria-label:Choose a drink
+cafejoy.092	@aria-label:View larger: The cake counter
+cafejoy.093	@aria-label:View larger: Cappuccino
+cafejoy.094	@aria-label:View larger: Full English
+cafejoy.095	@aria-label:View larger: Croissant, ham & cheese melt
+cafejoy.096	@aria-label:View larger: Chicken, avocado & mayo baguette
+cafejoy.097	@aria-label:View larger: Aberdeen Angus lasagne
+cafejoy.098	@aria-label:View larger: Hot chocolate
+cafejoy.099	@alt:Cakes, croissants, cookies and brownies in a glass counter, with the espresso machine behind
+cafejoy.100	@alt:A cappuccino with latte art in a white cup by the window
+cafejoy.101	@alt:A full English breakfast with bacon, sausage, beans, egg, hash brown and toast, with a mug of tea
+cafejoy.102	@alt:A toasted croissant with melted ham and cheese, next to a flat white
+cafejoy.103	@alt:A chicken, avocado and mayo baguette cut in half, with a takeaway coffee
+cafejoy.104	@alt:A portion of beef lasagne with a side salad
+cafejoy.105	@alt:A mug of hot chocolate with whipped cream next to a slice of chocolate cake
+cafejoy.106	@title:Map: 49 Danebury Ave, London SW15 4DQ
+lumen.000	Services
+lumen.001	First visit
+lumen.002	Team
+lumen.003	FAQ
+lumen.004	Book online
+lumen.005	Accepting new patients in Denver
+lumen.006	Dental care that doesn't feel like a
+lumen.007	chore
+lumen.008	Gentle cleanings, honest advice and clear prices. We explain everything before we start, and we never rush you out of the chair.
+lumen.009	Book an appointment
+lumen.010	Evening hours
+lumen.011	Most PPO plans
+lumen.012	Same-day emergencies
+lumen.013	Next available
+lumen.014	Cleaning done
+lumen.015	See you in 6 months
+lumen.016	Everything your smile needs, in one place.
+lumen.017	Checkups and cleanings
+lumen.018	A full exam, X-rays when needed, and a gentle cleaning. Most visits take under an hour.
+lumen.019	Teeth whitening
+lumen.020	In-office whitening in one visit, or custom trays to use at home on your schedule.
+lumen.021	Clear aligners
+lumen.022	Straighter teeth without metal braces. We'll tell you honestly if you're a good fit.
+lumen.023	Fillings and crowns
+lumen.024	Tooth-colored fillings and same-week crowns that look and feel natural.
+lumen.025	Emergency visits
+lumen.026	Broken tooth or sudden pain? Call before noon and we'll do our best to see you today.
+lumen.027	Kids' dentistry
+lumen.028	Friendly first visits for kids from age 3, with lots of patience and zero lectures.
+lumen.029	Your first visit
+lumen.030	No surprises. Here's exactly what happens.
+lumen.031	Pick a time that works for you. It takes about a minute.
+lumen.032	Quick checkup
+lumen.033	We look, we listen, and we take X-rays only if they're needed.
+lumen.034	Clear plan
+lumen.035	You get a written plan with prices before any treatment starts.
+lumen.036	Easy follow-up
+lumen.037	We send reminders by text, so you never have to remember.
+lumen.038	The team
+lumen.039	Small team. Same faces every visit.
+lumen.040	General dentist
+lumen.041	Aligners and cosmetic
+lumen.042	Dental hygienist
+lumen.043	Pick a time. We'll handle the rest.
+lumen.044	Choose a service and a day. We'll send a confirmation by email and a reminder by text the day before.
+lumen.045	Mon to Thu
+lumen.046	8 AM to 7 PM
+lumen.047	8 AM to 3 PM
+lumen.048	Weekends
+lumen.049	Service
+lumen.050	Choose a service
+lumen.051	Checkup and cleaning
+lumen.052	Clear aligners consultation
+lumen.053	Filling or crown
+lumen.054	Emergency visit
+lumen.055	Kids' checkup
+lumen.056	Choose a date to see open times.
+lumen.057	Full name
+lumen.058	Confirm appointment
+lumen.059	Questions we hear a lot
+lumen.060	Do you take my insurance?
+lumen.061	We work with most PPO dental plans and file the claim for you. Send us your plan name and we'll check your coverage before your visit.
+lumen.062	What if I don't have insurance?
+lumen.063	We offer clear self-pay prices and a yearly membership plan that covers two cleanings, exams and X-rays.
+lumen.064	I'm nervous about the dentist. Can you help?
+lumen.065	Absolutely. Tell us when you book. We'll go slower, explain each step, and you can ask us to stop at any time.
+lumen.066	How do I cancel or move my appointment?
+lumen.067	Reply to your reminder text or give us a call. Please let us know at least 24 hours before.
+lumen.068	Come say hi.
+lumen.069	Downtown Denver, CO
+lumen.070	Free parking behind the building.
+lumen.071	. Lumen Dental Studio, its team and contact details are fictional.
+lumen.072	Please choose a date from tomorrow on.
+lumen.073	Please choose a date.
+lumen.074	Please choose a service.
+lumen.075	Please enter a phone number with area code.
+lumen.076	Please enter your full name.
+lumen.077	Please pick a time.
+lumen.078	We're closed that day.
+lumen.079	We're closed on weekends. Please pick a weekday.
+lumen.080	(booked)
+lumen.081	@aria-label:Lumen Dental Studio, home
+lumen.082	@title:Map of downtown Denver, Colorado
+vanilla.000	Our sweets
+vanilla.001	Cakes
+vanilla.002	Design a cake
+vanilla.003	Gallery
+vanilla.004	Order now
+vanilla.005	Handmade in Roehampton, London
+vanilla.006	Little works of art
+vanilla.007	you can eat.
+vanilla.008	Celebration cakes, fresh cream slices, Turkish and Arabic baklava and pastries, plus nuts and dried fruit. All in one shop on Vale Parade.
+vanilla.009	Order a cake
+vanilla.010	See our sweets
+vanilla.011	on Google · 300+ reviews
+vanilla.012	made
+vanilla.013	with
+vanilla.014	love
+vanilla.015	Pick your
+vanilla.016	favourite.
+vanilla.017	Or try them all.
+vanilla.018	Celebration cakes
+vanilla.019	Made to order
+vanilla.020	Turkish and Arabic
+vanilla.021	Cake slices
+vanilla.022	Fresh in the counter
+vanilla.023	Rolls and pastries
+vanilla.024	Sold by the kilo
+vanilla.025	Kids' cakes
+vanilla.026	Themes they will love
+vanilla.027	Nuts and dried fruit
+vanilla.028	Gift trays too
+vanilla.029	In our counter
+vanilla.030	More than cake.
+vanilla.031	A whole counter of treats.
+vanilla.032	Persian sweets, baklava, nuts and dried fruit, sold by the kilo or in gift trays. Ask in store for today's selection.
+vanilla.033	Persian sweets
+vanilla.034	Cream puffs
+vanilla.035	Danish cake
+vanilla.036	Turkish baklava
+vanilla.037	Arabic baklava
+vanilla.038	Bird's nest baklava
+vanilla.039	Pistachio baklava
+vanilla.040	Mixed trays for Eid, Nowruz and parties.
+vanilla.041	Nuts and seeds
+vanilla.042	Pistachios
+vanilla.043	Kernel pistachios
+vanilla.044	Almonds
+vanilla.045	Walnuts
+vanilla.046	Cashews
+vanilla.047	Raw and roasted hazelnuts
+vanilla.048	Mixed nuts
+vanilla.049	Pumpkin, sunflower and watermelon seeds
+vanilla.050	Dried fruit
+vanilla.051	Dried apricots
+vanilla.052	Barberries (zereshk)
+vanilla.053	Black raisins (maviz)
+vanilla.054	Golden, green and brown sultanas
+vanilla.055	The cake everyone
+vanilla.056	talks about.
+vanilla.057	Birthdays, engagements, Eid, baby showers and office parties. Tell us the flavour, the size and the theme, and we will make a cake that matches the moment.
+vanilla.058	Tell us the date, size and theme
+vanilla.059	We confirm the design and price
+vanilla.060	Collect it from Vale Parade
+vanilla.061	Order my cake
+vanilla.062	Design your cake
+vanilla.063	Dream it.
+vanilla.064	We'll bake it.
+vanilla.065	Pick the size, flavours and finish and watch your cake come together, cut open so you can see every layer. Send the design to the shop and they'll confirm the price and date.
+vanilla.066	Preview of your cake
+vanilla.067	Made in our shop
+vanilla.068	A caramel drip cake
+vanilla.069	A glazed cake with fresh berries
+vanilla.070	A mirror-glaze cake with chocolates
+vanilla.071	A two-tier birthday cake
+vanilla.072	An Oreo and berry drip cake
+vanilla.073	Our chocolate cake
+vanilla.074	Our red velvet layer cake
+vanilla.075	Size
+vanilla.076	1 tier · 8–12 people
+vanilla.077	2 tiers · 20–30
+vanilla.078	3 tiers · 40–60
+vanilla.079	Sponge
+vanilla.080	Chocolate
+vanilla.081	Red velvet
+vanilla.082	Pistachio
+vanilla.083	Filling
+vanilla.084	Fresh cream
+vanilla.085	Ganache
+vanilla.086	Chocolate ganache
+vanilla.087	Caramel
+vanilla.088	Salted caramel
+vanilla.089	Berry
+vanilla.090	Finish
+vanilla.091	White cream
+vanilla.092	Blush pink
+vanilla.093	Drip
+vanilla.094	None
+vanilla.095	Gold
+vanilla.096	Topping
+vanilla.097	Fresh berries
+vanilla.098	Chocolates
+vanilla.099	Macarons
+vanilla.100	Message on top
+vanilla.101	(optional, up to 20 letters)
+vanilla.102	Send my design
+vanilla.103	Surprise me
+vanilla.104	Opens an email to the shop with your design. Nothing is charged online.
+vanilla.105	Straight from
+vanilla.106	our counter.
+vanilla.107	Tap a photo to see it bigger. Love one? Tap the heart.
+vanilla.108	Order
+vanilla.109	Let's make your
+vanilla.110	next moment
+vanilla.111	sweeter.
+vanilla.112	Tell us what you need and when. We usually reply the same day with ideas and a price.
+vanilla.113	Your name
+vanilla.114	What would you like?
+vanilla.115	Choose one
+vanilla.116	Custom cake design
+vanilla.117	Something else
+vanilla.118	Date needed
+vanilla.119	Theme, colours or message
+vanilla.120	Send my request
+vanilla.121	Visit the shop
+vanilla.122	Come say
+vanilla.123	hello.
+vanilla.124	Shop
+vanilla.125	Mobile
+vanilla.126	In store you'll also find Turkish and Arabic baklava, nuts and dried fruits.
+vanilla.127	Order this
+vanilla.128	Open now
+vanilla.129	Between 1 and 500 guests.
+vanilla.130	Please add a phone number.
+vanilla.131	Please choose what you'd like.
+vanilla.132	Please tell us your name.
+vanilla.133	We need at least 2 days' notice.
+vanilla.134	@aria-label:Vanilla Patisseries, home
+vanilla.135	@aria-label:Photo viewer
+vanilla.136	@aria-label:Previous photo
+vanilla.137	@aria-label:Next photo
+vanilla.138	@aria-label:Love this photo
+vanilla.139	@placeholder:e.g. Happy 30th Maya
+vanilla.140	@placeholder:e.g. chocolate, 2 tiers, pink and gold, 'Happy 30th'
+vanilla.141	@alt:Cake with chocolate drip, Oreos and fresh berries
+vanilla.142	@alt:Pistachio baklava being cut into squares
+vanilla.143	@alt:Cream cake slices topped with strawberries and blackberries
+vanilla.144	@alt:Coconut, caramel and cream rolls in the display
+vanilla.145	@alt:Rainbow unicorn birthday cake
+vanilla.146	@alt:Almonds, cashews, walnuts and dried fruit on a wooden board
+vanilla.147	@alt:Two-tier rainbow unicorn birthday cake
+vanilla.148	@alt:Purple mirror-glaze cake with gold swirls, berries and chocolates
+vanilla.149	@alt:The shop on Vale Parade, with white and gold arches
+vanilla.150	@alt:Caramel drip cake on a white stand
+vanilla.151	@alt:Counter full of cream cakes and slices
+vanilla.152	@alt:Slice of chocolate cake with nuts and redcurrants
+vanilla.153	@alt:Purple mirror-glaze cake with gold swirls
+vanilla.154	@alt:Sponge biscuits filled with cream and pistachio
+vanilla.155	@alt:Red velvet layer cake, cut
+vanilla.156	@alt:Inside the shop, with baklava and pastries
+vanilla.157	@alt:Tiramisu squares with blackberries
+vanilla.158	@alt:Caramel cake with macarons and berries
+vanilla.159	@alt:Trays of baklava and pastries in the counter
+vanilla.160	@alt:Oreo and berry drip cake
+vanilla.161	@title:Map: 1 Vale Parade, London SW15 3PS
+munal.000	Cauliflower
+munal.001	Mushroom
+munal.002	Mixed Vegetable
+munal.003	Boiled Rice
+munal.004	Egg Fried Rice
+munal.005	Mushroom Fried Rice
+munal.006	About Us
+munal.007	Events
+munal.008	Vacancy
+munal.009	Contact Us
+munal.010	Book a Table
+munal.011	Order Online
+munal.012	Say hello to
+munal.013	Best Nepalese cuisine · Established 1990
+munal.014	Welcome to our family run tandoori restaurant. We specialise in Indian and Nepalese food.
+munal.015	520 Google reviews
+munal.016	years in Putney
+munal.017	per person
+munal.018	· FAMILY RUN · SINCE 1990 · PUTNEY · LONDON
+munal.019	Online ordering
+munal.020	Kerbside pickup
+munal.021	No-contact delivery
+munal.022	Private events
+munal.023	About us
+munal.024	Welcome to our family run tandoori restaurant
+munal.025	Munal Tandoori has been part of Putney since 1990. Over the years we have grown steadily and developed an enviable reputation within the local community, for our food and our service.
+munal.026	We specialise in Indian and Nepalese food, with a wide range of dishes to enjoy in the restaurant or to take home. Our menu has won numerous awards for best authentic cuisine.
+munal.027	Owners & Managing Directors
+munal.028	Why Munal?
+munal.029	The munal, or danphe, is the Himalayan monal: the national bird of Nepal, and the bird on our sign since day one.
+munal.030	Daily specials
+munal.031	Treat your tastebuds
+munal.032	A taste of the Nepalese delicacies our regulars come back for.
+munal.033	Steamed Nepalese dumplings with tomato chutney
+munal.034	Potato and cauliflower
+munal.035	Squid
+munal.036	Munal's special fried squid, Nepalese style
+munal.037	Sliced onion in a lightly spiced batter
+munal.038	Basmati with egg and green peas
+munal.039	Award winning menu
+munal.040	The full menu
+munal.041	Every dish from our menu, with prices. Pick a section or search for a dish.
+munal.042	Search the menu
+munal.043	Starters
+munal.044	Munal's Specials
+munal.045	Chicken
+munal.046	Lamb
+munal.047	Seafood
+munal.048	Vegetable
+munal.049	Sides
+munal.050	Rice
+munal.051	Breads
+munal.052	Sauces
+munal.053	Hot
+munal.054	Very hot
+munal.055	Contains cashew nuts
+munal.056	Plain or spicy
+munal.057	Sliced onion in a lightly spiced batter, deep fried
+munal.058	Lentil soup
+munal.059	Pastry triangle with a vegetable filling
+munal.060	Pastry triangle filled with minced lamb
+munal.061	Boneless chicken in a spiced batter, served with Nepalese tomato chutney
+munal.062	Steamed dumplings filled with minced lamb, served with tomato chutney
+munal.063	Steamed dumplings filled with minced chicken, served with tomato chutney
+munal.064	Chopped chicken cooked in the tandoor with herbs, spices and onion, on a bed of salad
+munal.065	Chopped lamb cooked in the tandoor with herbs, spices and onion, on a bed of salad
+munal.066	Herb-marinated squid in batter, Nepalese style
+munal.067	Chicken breast marinated in yogurt and medium spices, cooked in the clay oven
+munal.068	Lamb marinated in yogurt and medium spices, cooked in the clay oven
+munal.069	King prawn in crispy breadcrumbs
+munal.070	Tandoori Dishes
+munal.071	Cooked in the clay oven
+munal.072	Chicken breast marinated in yogurt and medium spices
+munal.073	Lamb marinated in yogurt and medium spices
+munal.074	Minced meat with spices
+munal.075	Spiced chicken skewered with onion, capsicum and tomato
+munal.076	Spiced lamb skewered with onion, capsicum and tomato
+munal.077	Spring chicken marinated in yogurt and mild spices
+munal.078	Tandoori chicken, chicken tikka, lamb tikka, sheek kebab and king prawn
+munal.079	King prawns with a blend of spices
+munal.080	Munal's Special Varieties
+munal.081	House favourites
+munal.082	Chicken breast cooked with spices and curry leaves
+munal.083	Chicken with garlic, green pepper, onion, cashew nuts and coriander
+munal.084	Chicken with cumin seeds, green pepper, onion, chilli and coriander
+munal.085	Clay-oven chicken in a rich butter sauce
+munal.086	Lamb in a creamy sauce with cashew nuts
+munal.087	Deep-fried lamb with green pepper and onion in a sweet and sour sauce
+munal.088	Chicken in a thick masala sauce
+munal.089	Lamb in a thick masala sauce
+munal.090	With green chilli, green pepper, onion and coriander
+munal.091	Chicken with green pepper and onion
+munal.092	Lamb with garlic and ginger in a mild mushroom and pea sauce
+munal.093	Nepalese herbs and spices in a thick gravy
+munal.094	Nepalese herbs and spices
+munal.095	Chicken Dishes
+munal.096	Curry sauce
+munal.097	Hot curry sauce
+munal.098	Very hot sauce with potatoes
+munal.099	Mild cream sauce with cashew nut powder, cream and sugar
+munal.100	Onion and green pepper in a thick sauce
+munal.101	Sweet and sour with lentils
+munal.102	With spinach
+munal.103	Green pepper and onion in a gravy
+munal.104	With sautéed mushrooms
+munal.105	Tomato and spices in a fresh tomato sauce
+munal.106	Creamy masala sauce
+munal.107	Medium, with fenugreek leaves
+munal.108	Lamb Dishes
+munal.109	Very hot curry sauce
+munal.110	Ask us
+munal.111	Mild cream sauce with cashew nuts, cream and sugar
+munal.112	With fenugreek leaves
+munal.113	Seafood Dishes
+munal.114	Mild curry sauce
+munal.115	Highly spiced, with green pepper and onion
+munal.116	Highly spiced, in a sweet and sour sauce
+munal.117	Cod fillet in a special medium spicy gravy
+munal.118	Marinated cod, deep fried, in a special masala sauce
+munal.119	Special hot gravy
+munal.120	Highly spiced, with green pepper and onion in a gravy
+munal.121	Sweet and sour sauce
+munal.122	With green pepper, onion and green chilli
+munal.123	Grilled in the clay oven, in a rich butter sauce
+munal.124	Karahi Dishes
+munal.125	Cooked on a fresh onion base
+munal.126	Mixed vegetables on a fresh onion base
+munal.127	Chicken breast with spices on a fresh onion base
+munal.128	Lamb with green pepper and onion
+munal.129	Prawns with green pepper and onion
+munal.130	Chopped king prawns with herbs, spices and coriander
+munal.131	Vegetable Curries
+munal.132	Lentils
+munal.133	Homemade cottage cheese with spinach
+munal.134	Homemade cottage cheese with peas
+munal.135	With pepper, onion and green chilli
+munal.136	Mixed vegetables in a masala sauce
+munal.137	Cottage cheese in a masala sauce
+munal.138	Dry Vegetable Side Dishes
+munal.139	Lady's fingers (okra)
+munal.140	Aubergine
+munal.141	Potatoes with Nepalese seasoning
+munal.142	Spiced cauliflower
+munal.143	Chickpeas with Nepalese seasoning
+munal.144	Seasoned mixed vegetables
+munal.145	Sliced mushrooms
+munal.146	Spinach
+munal.147	Potato and spinach
+munal.148	Biryanis
+munal.149	All served with a curry sauce
+munal.150	Mixed vegetables with rice, a large dish
+munal.151	Chicken breast with rice
+munal.152	Tender lamb with rice
+munal.153	Prawns with rice
+munal.154	Chopped chicken tikka with rice
+munal.155	Chopped lamb tikka with rice
+munal.156	King prawns with rice
+munal.157	Rice & Sundries
+munal.158	Steamed basmati
+munal.159	Seasoned basmati
+munal.160	Basmati with mushrooms
+munal.161	Basmati with chicken, lamb, prawns, peas and light spices
+munal.162	Yogurt with cucumber and cumin
+munal.163	Freshly Baked Breads
+munal.164	Plain unleavened bread
+munal.165	Plain leavened bread
+munal.166	Leavened bread with garlic
+munal.167	Stuffed with minced lamb
+munal.168	Stuffed with raisins, coconut and cashew nuts
+munal.169	Unleavened bread with butter
+munal.170	Sauces & Pickles
+munal.171	Mint Sauce
+munal.172	Mango Chutney
+munal.173	Mixed Pickles
+munal.174	Chopped Onions
+munal.175	No dishes match your search. Try another word, or call us on 020 8876 3083.
+munal.176	Allergens:
+munal.177	some of our food contains dairy, eggs, nuts, vegetable oil, mustard oil, onion, ginger, garlic, peanuts, celery, sesame, soya, gluten and herbs and spices. Please ask a member of staff about ingredients when ordering.
+munal.178	Download the menu (PDF)
+munal.179	From the clay oven
+munal.180	Tandoori chicken, chicken tikka, lamb tikka, sheek kebab and king prawn.
+munal.181	Kind words
+munal.182	What our guests say
+munal.183	“An excellent restaurant with excellent services. I surely will come back to have more from your menu.”
+munal.184	“Good curry, very busy as a result so book for busier weekday evenings. Can be slow if busy but worth the wait and the beers cold.”
+munal.185	Book an event
+munal.186	Planning a personal or business event?
+munal.187	Host your event with the best restaurant in town. From a table for two to a full party, tell us what you have in mind and we will get back to you.
+munal.188	Corporate Party
+munal.189	School Function
+munal.190	Engagement
+munal.191	Baby Shower
+munal.192	Birthday Party
+munal.193	Social Gathering
+munal.194	Wedding
+munal.195	Prefer to talk? Call
+munal.196	or
+munal.197	Table & event request
+munal.198	Event type
+munal.199	-- Event Type --
+munal.200	Table booking
+munal.201	Other
+munal.202	Your name
+munal.203	Anything else?
+munal.204	Send request
+munal.205	This opens your email app with the details ready to send to info@munaltandoori.co.uk.
+munal.206	Holiday opening hours
+munal.207	Christmas & New Year
+munal.208	24 December
+munal.209	25 December
+munal.210	26 December
+munal.211	27 December
+munal.212	1 January
+munal.213	Join the team
+munal.214	Available vacancies
+munal.215	2 positions
+munal.216	Kitchen Helper
+munal.217	Full time
+munal.218	1 position
+munal.219	Delivery Driver
+munal.220	Full time · own bike required
+munal.221	How to apply
+munal.222	Come and see us in person, or send your CV to
+munal.223	, for the attention of the Manager.
+munal.224	Mobile:
+munal.225	Contact us
+munal.226	Address
+munal.227	Putney, London SW15 5QL
+munal.228	Opening
+munal.229	Evenings from 5pm
+munal.230	Call us for today's hours
+munal.231	We have a wide range of dishes available, so why not take a look at
+munal.232	our menu
+munal.233	and see for yourself.
+munal.234	Scan to order
+munal.235	Point your phone camera here to order direct, for collection or delivery.
+munal.236	Find us on
+munal.237	Follow us on
+munal.238	Please fill in the highlighted fields.
+munal.239	Your email app should open now. If it doesn't, call us on 020 8876 3083.
+munal.240	@aria-label:Quick contact
+munal.241	@alt:Munal Tandoori, best Nepalese cuisine, established 1990
+munal.242	@alt:Butter chicken, lamb curry, pilau rice, garlic naan and poppadoms on a white tablecloth
+munal.243	@aria-label:Services
+munal.244	@aria-label:The Himalayan monal
+munal.245	@placeholder:Search: korma, naan, momo…
+munal.246	@aria-label:Menu sections
+munal.247	@aria-label:Contains cashew nuts
+munal.248	@title:Contains cashew nuts
+munal.249	@aria-label:Hot
+munal.250	@title:Hot
+munal.251	@aria-label:Very hot
+munal.252	@title:Very hot
+munal.253	@alt:A sizzling tandoori mixed grill with chicken, lamb tikka, sheek kebab and king prawn
+munal.254	@placeholder:Time, dietary needs, occasion…
+munal.255	@alt:QR code linking to munal-tandoori.co.uk
+munal.256	@title:Map: Munal Tandoori, 393 Upper Richmond Road
+munal.257	@aria-label:Call Munal Tandoori on 020 8876 3083
+ps.alma.0	FINANCIAL MANAGEMENT
+ps.alma.1	Welcome back
+ps.alma.2	Sign in with your e-mail or CPF and your password to access the system.
+ps.alma.3	E-mail/CPF
+ps.alma.4	Enter your e-mail or CPF
+ps.alma.5	Password
+ps.alma.6	Enter your password
+ps.alma.7	Forgot your password?
+ps.alma.8	Sign in
+ps.alma.9	Trouble signing in? Contact the system administrator.
+ps.paladsys.0	Technology
+ps.paladsys.1	as it should be
+ps.paladsys.2	We develop and operate cloud computing and data resilience technologies for organisations that demand performance, availability and control.
+ps.paladsys.3	Technological autonomy
+ps.paladsys.4	National R&D,<br>led by Brazilians.
+ps.paladsys.5	Technology architecture
+ps.paladsys.6	National domain.<br>International standards.
+ps.paladsys.7	Operational continuity
+ps.paladsys.8	Data preserved.<br>Operations that survive.
+ps.cooperam.0	DAILY SHIFTS MANAGEMENT
+ps.cooperam.1	Welcome back
+ps.cooperam.2	Enter your registered e-mail to access the system.
+ps.cooperam.3	E-mail
+ps.cooperam.4	Password
+ps.cooperam.5	Continue
+ps.cooperam.6	Trouble signing in? Contact the office.
