@@ -278,6 +278,10 @@
   const top = document.querySelector(".top");
   new IntersectionObserver(([e]) => top.classList.toggle("is-solid", !e.isIntersecting), { rootMargin: "-60px 0px 0px 0px" })
     .observe($("work"));
+  // as soon as the page moves, the header gets a backdrop so it stays readable over the wheel
+  const onScroll = () => top.classList.toggle("is-scrolled", scrollY > 8);
+  addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
   /* ================= "voice." in each project's typeface ================= */
   const VOICES = [
