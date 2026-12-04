@@ -139,7 +139,7 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
   display: flex; width: max-content; white-space: nowrap;
   font-family: var(--name-font); font-style: var(--name-style); font-weight: var(--name-weight);
   text-transform: var(--name-case); letter-spacing: var(--name-track);
-  font-size: clamp(5.5rem, 22vw, 20rem); line-height: 1;
+  font-size: clamp(5rem, 20vw, 18rem); line-height: 1;
   color: var(--mq1, var(--accent)); opacity: .9;
   animation: marquee 38s linear infinite;
   transition: opacity .3s; will-change: transform;
