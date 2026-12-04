@@ -306,35 +306,93 @@
   const avatar = $("avatar");
   if (orbit && sats.length) {
     let angle = 0, running = false, last = 0;
-    const place = () => {
-      const R = orbit.clientWidth * 0.78;
+    // Each chip floats like a balloon on a soft string: it can be flicked or dragged anywhere
+    // inside the outer blue ring, then drifts slowly back to its orbit.
+    const body = sats.map(() => ({ ox: 0, oy: 0, vx: 0, vy: 0, drag: null, phase: Math.random() * 6.28 }));
+    const base = [];
+    const place = (dt = 0) => {
+      const size = orbit.clientWidth;
+      const R = size * 0.78;
+      const LIMIT = size * 0.86;                             // the outer blue ring
       sats.forEach((s, i) => {
         const a = angle + (i / sats.length) * Math.PI * 2;
         const tilt = i % 2 ? 0.34 : -0.22;                 // two tilted orbits
-        const x = Math.cos(a) * R;
-        const z = Math.sin(a);
-        const y = Math.sin(a) * R * tilt;
-        const scale = 0.78 + (z + 1) * 0.16;
-        s.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${scale.toFixed(3)})`;
-        s.style.opacity = (0.35 + (z + 1) * 0.33).toFixed(2);
-        s.style.zIndex = z > 0 ? 3 : 0;
+        const bx = Math.cos(a) * R, z = Math.sin(a), by = Math.sin(a) * R * tilt;
+        base[i] = [bx, by];
+        const b = body[i];
+        if (!b.drag && dt) {
+          // soft spring back to the orbit, light damping, a little buoyant wobble while loose
+          const loose = Math.min(1, Math.hypot(b.ox, b.oy) / 40);
+          b.phase += dt * 2.2;
+          b.vx += (-2.2 * b.ox - 1.15 * b.vx + Math.sin(b.phase) * 30 * loose) * dt;
+          b.vy += (-2.2 * b.oy - 1.15 * b.vy + Math.cos(b.phase * 0.8) * 22 * loose) * dt;
+          b.ox += b.vx * dt; b.oy += b.vy * dt;
+        }
+        // keep it inside the outer ring, bouncing softly off the edge
+        let x = bx + b.ox, y = by + b.oy;
+        const hw = s.offsetWidth / 2, d = Math.hypot(x, y), max = LIMIT - hw;
+        if (d > max) {
+          const nx = x / d, ny = y / d;
+          x = nx * max; y = ny * max; b.ox = x - bx; b.oy = y - by;
+          const vn = b.vx * nx + b.vy * ny;
+          if (vn > 0) { b.vx -= 1.6 * vn * nx; b.vy -= 1.6 * vn * ny; }
+        }
+        const lift = Math.min(1, Math.hypot(b.ox, b.oy) / 60);
+        const scale = (0.78 + (z + 1) * 0.16) * (1 - lift) + 1.08 * lift;
+        const tiltDeg = Math.max(-25, Math.min(25, b.vx * 0.05));
+        s.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${tiltDeg.toFixed(1)}deg) scale(${scale.toFixed(3)})`;
+        s.style.opacity = Math.max(0.35 + (z + 1) * 0.33, lift).toFixed(2);
+        s.style.zIndex = lift > 0.2 || b.drag ? 6 : z > 0 ? 3 : 0;
       });
     };
     let speed = 1;                                         // slows down while a chip is under the pointer
-    sats.forEach((s) => {
+    sats.forEach((s, i) => {
+      const b = body[i];
       s.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") speed = 0.15; });
       s.addEventListener("pointerleave", () => { speed = 1; });
-      s.addEventListener("click", () => {
-        s.classList.remove("is-sway"); void s.offsetWidth; s.classList.add("is-sway", "is-hot");
-        clearTimeout(s._t); s._t = setTimeout(() => s.classList.remove("is-hot"), 1800);
+      s.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        s.setPointerCapture?.(e.pointerId);
+        b.drag = { x: e.clientX, y: e.clientY, ox: b.ox, oy: b.oy, moved: false, samples: [] };
+        b.vx = b.vy = 0;
+        s.classList.add("is-hot");
       });
-      s.addEventListener("animationend", () => s.classList.remove("is-sway"));
+      s.addEventListener("pointermove", (e) => {
+        if (!b.drag) return;
+        const dx = e.clientX - b.drag.x, dy = e.clientY - b.drag.y;
+        if (Math.hypot(dx, dy) > 4) b.drag.moved = true;
+        b.ox = b.drag.ox + dx; b.oy = b.drag.oy + dy;
+        const now = performance.now();
+        b.drag.samples.push([e.clientX, e.clientY, now]);
+        while (b.drag.samples.length > 2 && now - b.drag.samples[0][2] > 100) b.drag.samples.shift();
+        if (!running) place();
+      });
+      const release = () => {
+        if (!b.drag) return;
+        const sm = b.drag.samples;
+        if (b.drag.moved && sm.length > 1) {
+          // let go: it keeps the speed of the throw
+          const [x0, y0, t0] = sm[0], [x1, y1, t1] = sm[sm.length - 1], dt = Math.max(16, t1 - t0) / 1000;
+          b.vx = (x1 - x0) / dt; b.vy = (y1 - y0) / dt;
+        } else {
+          // a tap: a gentle push away from the portrait, like flicking a balloon
+          const [bx, by] = base[i], d = Math.hypot(bx, by) || 1, k = 380 + Math.random() * 160;
+          const j = (Math.random() - 0.5) * 0.9;
+          b.vx = (bx / d) * k * Math.cos(j) - (by / d) * k * Math.sin(j);
+          b.vy = (by / d) * k * Math.cos(j) + (bx / d) * k * Math.sin(j) - 120;
+        }
+        b.drag = null;
+        clearTimeout(s._t); s._t = setTimeout(() => s.classList.remove("is-hot"), 2200);
+      };
+      s.addEventListener("pointerup", release);
+      s.addEventListener("pointercancel", release);
     });
     const loop = (t) => {
       if (!running) return;
+      const dt = last ? Math.min(0.05, (t - last) / 1000) : 0;
       if (last) angle += (t - last) * 0.00028 * speed;
       last = t;
-      place();
+      place(dt);
       requestAnimationFrame(loop);
     };
     place();
