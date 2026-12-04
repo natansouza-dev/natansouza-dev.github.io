@@ -100,15 +100,14 @@ for code in [c for c in sys.argv[1:] or available if c != "en"]:
         ('<link rel="canonical" href="https://natansouza-dev.github.io/">', f'<link rel="canonical" href="{SITE}/{code}/">'),
         ('<meta property="og:url" content="https://natansouza-dev.github.io/">', f'<meta property="og:url" content="{SITE}/{code}/">'),
         ('<meta property="og:type" content="website">', f'<meta property="og:type" content="website">\n  <meta property="og:locale" content="{m.OG_LOCALE}">'),
-        ('href="favicon.svg"', 'href="../favicon.svg"'),
+        ('href="favicon.png"', 'href="../favicon.png"'),
+        ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
         ('href="styles.css"', 'href="../styles.css"'),
         ('<script src="script.js" defer></script>',
          f'<script>window.I18N = {json.dumps(m.JS, ensure_ascii=False)};</script>\n  <script src="../live.js" defer></script>\n  <script src="../script.js" defer></script>'),
         ('title="Language">', f'title="{ui["language"]}">'),
         ('<span class="lang-code" aria-hidden="true">EN</span><span class="sr">Language: English</span>',
          f'<span class="lang-code" aria-hidden="true">{code.upper()}</span><span class="sr">{ui["language"]}: {L["NAME"]}</span>'),
-        ('for="lang-q">Find a language</label>', f'for="lang-q">{ui["find"]}</label>'),
-        ('placeholder="Type a letter…"', f'placeholder="{ui["placeholder"]}" data-none="{ui["none"]}"'),
     ]
     for en, t in infra:
         if out.count(en) != 1:

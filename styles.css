@@ -86,13 +86,6 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
   box-shadow: 0 18px 40px -12px rgba(0,0,0,.55);
 }
 .lang-pop[hidden] { display: none; }
-.lang-q {
-  width: 100%; height: 38px; padding: 0 .7rem; margin-bottom: .3rem;
-  font: 500 .85rem var(--mono); color: inherit; background: rgba(255,255,255,.06);
-  border: 1px solid rgba(255,255,255,.14); border-radius: 5px;
-}
-.lang-q::placeholder { color: rgba(239,235,226,.6); }
-.lang-q:focus-visible { outline: 2px solid var(--ipe); outline-offset: 0; }
 .lang-list { list-style: none; margin: 0; padding: 0; max-height: min(60vh, 22rem); overflow-y: auto; overscroll-behavior: contain; }
 .lang-list a {
   display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; padding: .55rem .6rem;
@@ -103,12 +96,11 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 .lang-list a:hover, .lang-list a:focus-visible { background: rgba(255,255,255,.08); outline: none; }
 .lang-list a:focus-visible { box-shadow: inset 0 0 0 2px var(--ipe); }
 .lang-list a[aria-current="page"] b::after { content: " ✓"; color: var(--ipe); }
-.lang-list li[hidden] { display: none; }
-.lang-none:empty { display: none; }
-.lang-none { padding: .5rem .6rem; font: .78rem var(--mono); color: rgba(239,235,226,.7); }
 .lang + .top-cta { margin-left: .4rem; }
 .mark-name { white-space: nowrap; }
-@media (max-width: 379px) { .mark-name { display: none; } .top-cta span { display: none; } .top-cta { padding: 0 .7rem; } }
+/* Small phones: WhatsApp shows only its icon, so the name, language and WhatsApp fit on one line */
+@media (max-width: 459px) { .top-cta span { display: none; } .top-cta { width: 36px; padding: 0; justify-content: center; } }
+@media (max-width: 339px) { .mark-name { display: none; } }
 @media (max-width: 699px) { .top { gap: .5rem; } .lang + .top-cta { margin-left: 0; } }
 
 /* ---------------- The wheel ---------------- */

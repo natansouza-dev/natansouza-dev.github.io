@@ -599,36 +599,31 @@
   }
 })();
 
-// Language picker: type the first letters of a language (in its own name, in English
-// or in the page's language) and the list narrows to it. Enter opens the first match.
+// Language picker: a plain list. With a keyboard, a letter jumps to the next language
+// whose name (its own, in English or in the page's language) starts with it.
 (() => {
   "use strict";
   const btn = document.getElementById("lang-btn");
   const pop = document.getElementById("lang-pop");
   if (!btn || !pop) return;
-  const q = document.getElementById("lang-q");
-  const status = document.getElementById("lang-n");
-  const items = [...pop.querySelectorAll(".lang-list li")];
+  const links = [...pop.querySelectorAll(".lang-list a")];
   const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
-  const names = items.map((li) => li.querySelector("a").dataset.names.split("|").map(fold));
-  const visible = () => items.filter((li) => !li.hidden).map((li) => li.querySelector("a"));
+  const names = links.map((a) => a.dataset.names.split("|").map(fold));
+  const isLetter = (e) => e.key.length === 1 && /\p{L}/u.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey;
 
-  const filter = () => {
-    const t = fold(q.value);
-    let n = 0;
-    items.forEach((li, i) => {
-      const hit = !t || names[i].some((name) => name.startsWith(t) || name.split(/[\s(-]+/).some((w) => w.startsWith(t)));
-      li.hidden = !hit;
-      if (hit) n++;
-    });
-    status.textContent = n ? "" : q.dataset.none || "No language starts with that.";
+  const jump = (key) => {
+    const k = fold(key);
+    const from = links.indexOf(document.activeElement);
+    for (let step = 1; step <= links.length; step++) {
+      const i = (from + step + links.length) % links.length;
+      if (names[i].some((n) => n.startsWith(k))) { links[i].focus(); return; }
+    }
   };
-  const open = (text = "") => {
+  const open = (key) => {
     pop.hidden = false;
     btn.setAttribute("aria-expanded", "true");
-    q.value = text;
-    filter();
-    q.focus();
+    if (key) jump(key);
+    else (pop.querySelector('[aria-current="page"]') || links[0]).focus({ preventScroll: true });
   };
   const close = (focusBtn = true) => {
     if (pop.hidden) return;
@@ -638,20 +633,16 @@
   };
 
   btn.addEventListener("click", () => (pop.hidden ? open() : close()));
-  // a letter typed on the closed button opens the list already filtered
   btn.addEventListener("keydown", (e) => {
-    if (e.key.length === 1 && /\p{L}/u.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); open(e.key); }
+    if (isLetter(e)) { e.preventDefault(); open(e.key); }
     else if (e.key === "ArrowDown") { e.preventDefault(); open(); }
   });
-  q.addEventListener("input", filter);
   pop.addEventListener("keydown", (e) => {
-    const links = visible();
     const at = links.indexOf(document.activeElement);
     if (e.key === "Escape") { e.preventDefault(); close(); }
-    else if (e.key === "ArrowDown") { e.preventDefault(); links[Math.min(at + 1, links.length - 1)]?.focus(); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); at <= 0 ? q.focus() : links[at - 1].focus(); }
-    else if (e.key === "Enter" && e.target === q && links[0]) { e.preventDefault(); links[0].click(); }
-    else if (e.target !== q && e.key.length === 1 && /\p{L}/u.test(e.key)) { q.focus(); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); links[Math.min(at + 1, links.length - 1)].focus(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); at <= 0 ? close() : links[at - 1].focus(); }
+    else if (isLetter(e)) { e.preventDefault(); jump(e.key); }
   });
   document.addEventListener("pointerdown", (e) => { if (!pop.hidden && !e.target.closest("#lang")) close(false); });
   document.addEventListener("focusin", (e) => { if (!pop.hidden && !e.target.closest("#lang")) close(false); });
