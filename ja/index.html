@@ -38,7 +38,16 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Libre+Caslon+Display&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Marcellus&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="../styles.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    document.documentElement.classList.add("js");
+    // night mode before first paint: the visitor's saved choice, otherwise the system setting
+    (function () {
+      var m = null;
+      try { m = localStorage.getItem("mode"); } catch (e) {}
+      if (m !== "dark" && m !== "light") m = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.mode = m;
+    })();
+  </script>
 </head>
 <body data-theme="cooperam">
   <a class="skip" href="#projects">プロジェクト一覧へスキップ</a>
@@ -73,6 +82,10 @@
         <!-- /langs -->
       </div>
     </div>
+    <button class="mode-btn" id="mode-btn" type="button" aria-pressed="false" aria-label="ダークモード">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+    </button>
     <a class="top-cta" href="https://wa.me/5567996277029?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Natan%E3%81%95%E3%82%93%E3%80%82%E3%83%9D%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA%E3%82%92%E8%A6%8B%E3%81%BE%E3%81%97%E3%81%9F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
   </header>
 
@@ -82,7 +95,7 @@
       <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
 
       <div class="wheel-head">
-        <h1 id="wheel-title" class="wheel-title">Natan Souza <span>が作る、お客様を呼ぶWebサイトとシステム。</span></h1>
+        <h1 id="wheel-title" class="wheel-title">お客様を呼ぶ <span>Webサイトとシステム。</span></h1>
         <p class="wheel-hint" aria-hidden="true"><span class="hint-desk">ドラッグ、矢印キー、またはスマホをクリック。</span><span class="hint-mob">スマホをスワイプしてください。</span><span class="hint-mac">矢印キーを使うか、Macの横をスワイプ。</span></p>
       </div>
 

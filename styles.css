@@ -84,6 +84,19 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 }
 .top-cta:hover, .lang-btn:hover, .lang-btn[aria-expanded="true"] { background: color-mix(in srgb, currentColor 15%, transparent); border-color: color-mix(in srgb, currentColor 60%, transparent); }
 .top-cta:active, .lang-btn:active { transform: translateY(1px); }
+.mode-btn {
+  flex: none; display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; color: inherit; cursor: pointer;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent); border-radius: 50%;
+  transition: background-color .2s, border-color .2s, transform .2s var(--ease);
+}
+.mode-btn:hover { background: color-mix(in srgb, currentColor 15%, transparent); border-color: color-mix(in srgb, currentColor 60%, transparent); }
+.mode-btn:active { transform: translateY(1px); }
+.mode-btn svg { grid-area: 1 / 1; width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: opacity .3s, transform .45s var(--ease); }
+.mode-btn .i-sun { opacity: 0; transform: rotate(-90deg) scale(.6); }
+[data-mode="dark"] .mode-btn .i-moon { opacity: 0; transform: rotate(90deg) scale(.6); }
+[data-mode="dark"] .mode-btn .i-sun { opacity: 1; transform: none; }
+@media (max-width: 459px) { .top { gap: .6rem; } }
 .top-cta { margin-left: auto; }
 .top-cta svg { width: 15px; height: 15px; fill: #25d366; flex: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -453,7 +466,7 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
 .strike path { fill: none; stroke: var(--ipe); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 340; stroke-dashoffset: 340; transition: stroke-dashoffset 1s var(--ease) .3s; vector-effect: non-scaling-stroke; }
 .manifesto.is-in .strike path { stroke-dashoffset: 0; }
 .voice-wrap { display: inline-block; vertical-align: bottom; }
-.voice { display: inline-block; color: #7a5a00; transition: opacity .25s ease, transform .25s ease; }
+.voice { display: inline-block; color: var(--v-day, #7a5a00); transition: opacity .25s ease, transform .25s ease; }
 .voice.is-out { opacity: .15; transform: translateY(20%); }
 .mf-sub { margin-top: 1.4rem; max-width: 30rem; font-size: 1.08rem; color: #4a463e; }
 
@@ -711,3 +724,44 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
 [data-view="desktop"] .hint-mob { display: none; }
 [data-view="desktop"] .hint-mac { display: inline; }
 .desk { touch-action: pan-y; }
+
+/* ================= Night mode =================
+   Set on <html data-mode="dark"> before first paint. The light project themes get a night version of
+   their own palette; the paint chips keep the real brand colours. Live sites inside the phone and the Mac
+   are the projects themselves and keep their own look. */
+[data-mode="dark"] { color-scheme: dark; }
+[data-mode="dark"] [data-theme="cooperam"]:not(.chip) { --bg:#050d33; --bg2:#13247a; }
+[data-mode="dark"] [data-theme="alma"]:not(.chip)     { --bg:#0e3a1e; --bg2:#1d6136; --soft:#cfe6d6; }
+[data-mode="dark"] [data-theme="munal"]:not(.chip)    { --bg:#0b1734; --bg2:#1a3266; --fg:#fff3e3; --soft:#c5cce0; --line:rgba(255,243,227,.18); --accent:#f6dcb8; --on-accent:#0b1734; --mq1:#f6dcb8; }
+[data-mode="dark"] [data-theme="vanilla"]:not(.chip)  { --bg:#22150f; --bg2:#4a2233; --fg:#f8ece2; --soft:#d8c6bb; --line:rgba(248,236,226,.16); --accent:#e07a9a; --on-accent:#22150f; --mq1:#e07a9a; }
+[data-mode="dark"] [data-theme="ostuni"]:not(.chip)   { --bg:#111a28; --bg2:#22324a; }
+[data-mode="dark"] [data-theme="lila"]:not(.chip)     { --bg:#0f271f; --bg2:#2e1f42; }
+[data-mode="dark"] [data-theme="cafejoy"]:not(.chip)  { --bg:#21140d; --bg2:#5a3410; --fg:#fff1cf; --soft:#e8d0a4; --line:rgba(255,241,207,.18); --accent:#ffc93c; --on-accent:#21140d; --mq1:#ffc93c; }
+[data-mode="dark"] [data-theme="fogo"]:not(.chip)     { --bg:#0d0b0a; --bg2:#3a1409; }
+[data-mode="dark"] [data-theme="lumen"]:not(.chip)    { --bg:#0b2324; --bg2:#14484a; --fg:#e3f6ee; --soft:#abd0c7; --line:rgba(227,246,238,.16); --accent:#7fd8c0; --on-accent:#0b2324; --mq1:#e3f6ee; --mq2:#5cc3cf; }
+
+/* manifesto: paper turns to night paper */
+[data-mode="dark"] .manifesto { background: #131210; color: var(--paper); }
+[data-mode="dark"] .strike { color: #8f897d; }
+[data-mode="dark"] .voice { color: var(--v-night, var(--ipe)); }
+[data-mode="dark"] .mf-sub, [data-mode="dark"] .proof span { color: #bfb8aa; }
+[data-mode="dark"] .proof li { border-top-color: var(--paper); }
+[data-mode="dark"] .proof-note { color: #a8a194; }
+[data-mode="dark"] .fan-go { border-color: var(--paper); background: #131210; color: var(--paper); }
+[data-mode="dark"] .fan-go:hover { background: var(--paper); color: var(--ink); }
+[data-mode="dark"] .fan-pin { background: var(--paper); box-shadow: 0 0 0 4px #131210; }
+[data-mode="dark"] .chip { border-color: rgba(255,255,255,.12); }
+
+/* contact: the postcard at night */
+[data-mode="dark"] .contact { background: radial-gradient(60% 50% at 80% 0%, #1c2947, transparent 70%), #0d1424; }
+[data-mode="dark"] .postcard { background: #1e1c18; color: #e9e2d3; box-shadow: 0 40px 80px -30px #000, inset 0 0 0 1px rgba(255,255,255,.06); }
+[data-mode="dark"] .postcard .eyebrow { color: #aaa293; }
+[data-mode="dark"] .pc-title { color: #f3e6c4; }
+[data-mode="dark"] .pc-sig { color: #ef7d6b; }
+[data-mode="dark"] .pc-postmark { color: rgba(239,125,107,.85); }
+[data-mode="dark"] .pc-addr { border-color: #3b362d; }
+[data-mode="dark"] .pc-lines a { color: #f1e9dc; border-bottom-color: #3b362d; }
+[data-mode="dark"] .pc-lines a:hover { border-color: #f1e9dc; }
+[data-mode="dark"] .pc-lines small { color: #aaa293; }
+[data-mode="dark"] .pc-lines .pc-wa { color: #062b14; }
+[data-mode="dark"] .pc-lines .pc-wa small { color: #0b4a24; }

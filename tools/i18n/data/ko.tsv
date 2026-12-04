@@ -7,7 +7,7 @@ pg005	<a href="#work">작업</a>
 pg006	<a href="#about">소개</a>
 pg007	<a href="#contact">연락처</a>
 pg008	aria-label="메인"
-pg009	는 고객을 불러오는 웹사이트와 시스템을 만듭니다.
+pg009	웹사이트와 시스템.
 pg010	드래그하거나 화살표를 쓰거나 휴대폰을 클릭하세요.
 pg011	휴대폰을 넘겨 보세요.
 pg012	aria-label="프로젝트 휠. 왼쪽과 오른쪽 화살표 키로 돌릴 수 있습니다."
@@ -84,6 +84,8 @@ pg082	aria-label="미리보기 크기"
 pg083	<span>모바일</span>
 pg084	<span>데스크톱</span>
 pg085	화살표를 쓰거나 Mac 옆을 넘겨 보세요.
+pg086	<h1 id="wheel-title" class="wheel-title">고객을 불러오는
+pg087	aria-label="다크 모드"
 pa0	text=안녕하세요 Natan, 포트폴리오를 봤어요
 pa1	새 탭에서 열기
 pa2	사이트 열기 <span
