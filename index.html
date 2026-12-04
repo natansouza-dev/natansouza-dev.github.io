@@ -85,8 +85,28 @@
         <p class="wheel-hint" aria-hidden="true"><span class="hint-desk">Drag, use the arrows, or click a phone.</span><span class="hint-mob">Swipe the phones.</span></p>
       </div>
 
-      <div class="scene" id="scene" tabindex="0" aria-label="Project wheel. Use the left and right arrow keys to turn it.">
-        <div class="ring" id="ring"></div>
+      <div class="stage" id="stage">
+        <div class="view-switch" id="view-switch" role="group" aria-label="Preview size">
+          <button type="button" data-view="mobile" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg><span>Mobile</span></button>
+          <button type="button" data-view="desktop" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M1.5 19.5h21"/></svg><span>Desktop</span></button>
+        </div>
+        <div class="scene" id="scene" tabindex="0" aria-label="Project wheel. Use the left and right arrow keys to turn it.">
+          <div class="ring" id="ring"></div>
+        </div>
+        <div class="desk" id="desk" hidden>
+          <div class="mac" id="mac">
+            <div class="mac-lid">
+              <span class="mac-cam" aria-hidden="true"></span>
+              <div class="mac-screen" id="mac-screen">
+                <div class="mac-view" id="mac-view">
+                  <div class="mac-bar" aria-hidden="true"><i></i><i></i><i></i><span class="mac-url" id="mac-url"></span></div>
+                  <div class="mac-page" id="mac-page"></div>
+                </div>
+              </div>
+            </div>
+            <div class="mac-base" aria-hidden="true"><span></span></div>
+          </div>
+        </div>
       </div>
 
       <div class="wheel-nav">

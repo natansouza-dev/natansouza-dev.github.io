@@ -49,6 +49,94 @@
     return b;
   });
 
+  /* ================= Desktop view: a laptop running the real site ================= */
+  // The switch above the wheel swaps the phones for a laptop. The site inside is live and can be used;
+  // each time the project changes, the laptop turns on itself and comes back with the next site.
+  let desktop = false;
+  let macToken = 0;
+  const stage = $("stage");
+  const desk = $("desk");
+  const mac = $("mac");
+  const macScreen = $("mac-screen");
+  const macPage = $("mac-page");
+  const macUrl = $("mac-url");
+  const sameOrigin = (src) => new URL(src, location.href).origin === location.origin;
+  const fitMac = () => macScreen.style.setProperty("--ds", (macScreen.clientWidth / 1440).toFixed(4));
+  new ResizeObserver(fitMac).observe(macScreen);
+
+  const fillMac = (p) => {
+    macPage.innerHTML = "";
+    if (p.src) {
+      const f = document.createElement("iframe");
+      f.src = p.src;
+      f.title = `${p.name}, ${T.live}`;
+      f.loading = "eager";
+      if (window.translateLive && sameOrigin(p.src)) {
+        f.style.opacity = "0";
+        f.addEventListener("load", async () => {
+          try { await window.translateLive(f, p.key); } finally { f.style.opacity = ""; }
+        });
+      }
+      macPage.appendChild(f);
+      macUrl.textContent = new URL(p.src, location.href).host + new URL(p.src, location.href).pathname;
+    } else {
+      // private systems: their phone screen, centred on the laptop
+      macPage.innerHTML = `<div class="mac-private"><img src="${p.poster}" alt="" width="464" height="1004"></div>`;
+      macUrl.textContent = p.site ? new URL(p.site).host : p.name;
+    }
+  };
+
+  const spin = (el, from, to, ms, easing) => el.animate(
+    [{ transform: `rotateY(${from}deg)` }, { transform: `rotateY(${to}deg)` }],
+    { duration: ms, easing, fill: "forwards" }).finished.catch(() => {});
+
+  // Turn the laptop edge-on, swap the site, and turn it back, always in the direction the wheel went
+  let macDir = 1;
+  const showOnMac = async (p) => {
+    const token = ++macToken;
+    if (reduce) { fillMac(p); return; }
+    await spin(mac, 0, 90 * macDir, 260, "cubic-bezier(.5,0,.9,.4)");
+    if (token !== macToken) return;
+    fillMac(p);
+    await spin(mac, -90 * macDir, 0, 520, "cubic-bezier(.15,.75,.25,1)");
+  };
+
+  const setView = async (toDesktop) => {
+    if (toDesktop === desktop) return;
+    desktop = toDesktop;
+    document.querySelectorAll("#view-switch button").forEach((b) =>
+      b.setAttribute("aria-pressed", String((b.dataset.view === "desktop") === toDesktop)));
+    stopAuto();
+    const token = ++macToken;
+    if (toDesktop) {
+      if (!reduce) await spin(scene, 0, 90, 300, "cubic-bezier(.5,0,.9,.4)");
+      if (token !== macToken) return;
+      stage.classList.add("is-desk");
+      desk.hidden = false;
+      fitMac();
+      fillMac(projects[current]);
+      if (!reduce) await spin(mac, -120, 0, 900, "cubic-bezier(.15,.75,.25,1)");
+    } else {
+      if (!reduce) await spin(mac, 0, 120, 360, "cubic-bezier(.5,0,.9,.4)");
+      if (token !== macToken) return;
+      desk.hidden = true;
+      stage.classList.remove("is-desk");
+      macPage.innerHTML = "";
+      scene.getAnimations().forEach((a) => a.cancel());
+      if (!reduce) {
+        // the phones spin back into place
+        ring.classList.add("is-intro");
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          ring.style.transition = "transform 1.4s cubic-bezier(.16,.84,.2,1)";
+          ring.classList.remove("is-intro");
+          setTimeout(() => (ring.style.transition = ""), 1500);
+        }));
+      }
+    }
+  };
+  document.querySelectorAll("#view-switch button").forEach((b) =>
+    b.addEventListener("click", () => setView(b.dataset.view === "desktop")));
+
   /* ================= State ================= */
   let pos = 0;            // unbounded position so the ring always takes the short way round
   let current = 0;        // 0..N-1
@@ -100,6 +188,7 @@
     ring.style.transitionDuration = duration ? `${duration}s` : "";
     if (duration) ring.style.transitionTimingFunction = "cubic-bezier(.12,.78,.16,1)";
     else ring.style.transitionTimingFunction = "";
+    if (newPos !== pos) macDir = newPos > pos ? 1 : -1;
     pos = newPos;
     current = mod(pos);
     ring.style.setProperty("--rot", `${-pos * STEP}deg`);
@@ -113,6 +202,7 @@
     count.textContent = `${String(current + 1).padStart(2, "0")} / ${String(N).padStart(2, "0")}`;
     renderInfo(p);
     renderMarquee(p);
+    if (desktop) showOnMac(p);
     if (!silent) stopAuto();
   };
 
@@ -187,7 +277,7 @@
   const startAuto = () => {
     if (reduce || auto) return;
     auto = setInterval(() => {
-      if (document.hidden || !$("live").hidden) return;
+      if (document.hidden || !$("live").hidden || desktop) return;
       const r = scene.getBoundingClientRect();
       if (r.bottom < 0 || r.top > innerHeight) return;
       goTo(pos + 1, { silent: true });
