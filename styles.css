@@ -230,7 +230,7 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
 .ctrl:hover { background: var(--fg); color: var(--bg); }
 .ctrl svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .dots { flex: 1; display: flex; gap: 5px; justify-content: center; }
-.dots button { flex: 1; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; position: relative; }
+.dots button { flex: 1; max-width: 34px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; position: relative; }
 .dots button::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 4px; margin-top: -2px; border-radius: 4px; background: var(--line); transition: background-color .4s, transform .4s var(--ease); }
 .dots button[aria-current="true"]::before { background: var(--accent); transform: scaleY(1.5); }
 .dots button:hover::before { background: var(--soft); }
@@ -426,7 +426,7 @@ html:not(.js) .scene, html:not(.js) .controls { display: none; }
 .chip.is-flying { animation: fly-back .6s var(--ease); }
 @keyframes fly-back { 40% { translate: 0 -46px; } }
 @media (hover: hover) { .chip:hover { --lift: -18px; transition-delay: 0s; box-shadow: 0 24px 40px -14px rgba(0,0,0,.5); } }
-.chip:focus-visible { --lift: -18px; }
+.chip:focus-visible { --lift: -18px; z-index: 20; }
 .fan-wrap { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .fan-go { position: absolute; left: 50%; bottom: -2.6rem; translate: -50% 0; white-space: nowrap; z-index: 20; display: inline-flex; gap: .35rem; align-items: center; padding: .6rem .95rem; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink); font: 500 .78rem var(--mono); cursor: pointer; transition: background-color .2s, color .2s; }
 .fan-go b { font-weight: 600; }

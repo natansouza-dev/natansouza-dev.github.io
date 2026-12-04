@@ -9,6 +9,10 @@
 
   /* ================= Data from the project list ================= */
   const list = [...document.querySelectorAll("#projects > li")];
+  // The list stays for screen readers, but its links are hidden on screen, so Tab skips them:
+  // keyboard users get the same links in the info card. The skip link goes to the wheel.
+  list.forEach((li) => li.querySelectorAll("a, button").forEach((el) => { el.tabIndex = -1; }));
+  document.querySelector('.skip[href="#projects"]')?.setAttribute("href", "#scene");
   const projects = list.map((li) => ({
     li,
     key: li.dataset.key,
@@ -243,6 +247,10 @@
         try { await window.translateLive(f, p.key); } finally { f.style.opacity = ""; }
       });
     }
+    // Escape pressed inside the site in the phone also closes the live view
+    f.addEventListener("load", () => {
+      try { f.contentDocument.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLive(); }); } catch { /* other origin */ }
+    });
     liveScreen.appendChild(f);
     $("live-name").textContent = p.name;
     $("live-open").href = p.src;
@@ -660,4 +668,16 @@
   });
   document.addEventListener("pointerdown", (e) => { if (!pop.hidden && !e.target.closest("#lang")) close(false); });
   document.addEventListener("focusin", (e) => { if (!pop.hidden && !e.target.closest("#lang")) close(false); });
+})();
+
+// Keep punctuation that follows the struck-out word on the same line ("templates." never breaks before the dot)
+(() => {
+  const strike = document.querySelector(".mf-title .strike");
+  const next = strike?.nextSibling;
+  if (!next || next.nodeType !== 3 || !/^[.,;:!?]/.test(next.data)) return;
+  const keep = document.createElement("span");
+  keep.style.whiteSpace = "nowrap";
+  strike.before(keep);
+  keep.append(strike, next.data[0]);
+  next.data = next.data.slice(1);
 })();
