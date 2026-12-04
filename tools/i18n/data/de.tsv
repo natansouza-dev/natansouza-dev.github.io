@@ -74,9 +74,15 @@ pg072	Live-Website</p>
 pg073	Das ist die echte Website, kein Video. Scrolle, öffne das Menü, tippe auf die Buttons.
 pg074	Zurück zum Rad
 pg075	aria-label="Live-Ansicht schließen"
+pg076	>Ruhmeshalle</p>
+pg077	class="fame-title">Immer am Lernen.<br><span>Fünf Zertifikate, und es werden mehr.</span>
+pg078	Kurse, die ich neben den Projekten oben abgeschlossen habe. Öffne einen Rahmen, um das Zertifikat zu sehen.
+pg079	<span>40 Stunden</span>
+pg080	aria-label="Zertifikat schließen"
 pa0	text=Hallo Natan, ich habe dein Portfolio gesehen
 pa1	In neuem Tab öffnen
 pa2	Website öffnen <span
+pa3	aria-label="Zertifikat ansehen: 
 common.000	Zum Inhalt springen
 common.001	Menü öffnen
 common.002	Menü schließen

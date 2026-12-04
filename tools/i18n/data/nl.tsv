@@ -74,9 +74,15 @@ pg072	Live website</p>
 pg073	Dit is de echte website, geen video. Scroll, open het menu, tik op de knoppen.
 pg074	Terug naar het wiel
 pg075	aria-label="Liveweergave sluiten"
+pg076	>Eregalerij</p>
+pg077	class="fame-title">Altijd aan het leren.<br><span>Vijf certificaten, en er komen er meer.</span>
+pg078	Cursussen die ik naast de projecten hierboven heb afgerond. Open een lijst om het certificaat te zien.
+pg079	<span>40 uur</span>
+pg080	aria-label="Certificaat sluiten"
 pa0	text=Hoi Natan, ik zag je portfolio
 pa1	Openen in nieuw tabblad
 pa2	Website openen <span
+pa3	aria-label="Certificaat bekijken: 
 common.000	Naar de inhoud
 common.001	Menu openen
 common.002	Menu sluiten

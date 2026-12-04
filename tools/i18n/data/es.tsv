@@ -74,9 +74,15 @@ pg072	Sitio en vivo</p>
 pg073	Este es el sitio real, no un video. Desplázate, abre el menú, toca los botones.
 pg074	Volver a la rueda
 pg075	aria-label="Cerrar la vista en vivo"
+pg076	>Salón de la fama</p>
+pg077	class="fame-title">Siempre aprendiendo.<br><span>Cinco certificados, y sumando.</span>
+pg078	Cursos que terminé mientras construía los proyectos de arriba. Abre un cuadro para ver el certificado.
+pg079	<span>40 horas</span>
+pg080	aria-label="Cerrar certificado"
 pa0	text=Hola Natan, vi tu portafolio
 pa1	Abrir en una pestaña nueva
 pa2	Abrir sitio <span
+pa3	aria-label="Ver certificado: 
 common.000	Saltar al contenido
 common.001	Abrir menú
 common.002	Cerrar menú

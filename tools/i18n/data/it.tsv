@@ -74,9 +74,15 @@ pg072	Sito dal vivo</p>
 pg073	Questo è il sito vero, non un video. Scorrilo, apri il menu, tocca i pulsanti.
 pg074	Torna alla ruota
 pg075	aria-label="Chiudi la vista dal vivo"
+pg076	>Hall of fame</p>
+pg077	class="fame-title">Sempre in formazione.<br><span>Cinque certificati, e non è finita.</span>
+pg078	Corsi che ho completato insieme ai progetti qui sopra. Apri una cornice per vedere il certificato.
+pg079	<span>40 ore</span>
+pg080	aria-label="Chiudi certificato"
 pa0	text=Ciao Natan, ho visto il tuo portfolio
 pa1	Apri in una nuova scheda
 pa2	Apri il sito <span
+pa3	aria-label="Vedi certificato: 
 common.000	Vai al contenuto
 common.001	Apri il menu
 common.002	Chiudi il menu

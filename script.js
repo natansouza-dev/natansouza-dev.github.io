@@ -681,3 +681,24 @@
   keep.append(strike, next.data[0]);
   next.data = next.data.slice(1);
 })();
+
+// Hall of fame: localised dates, and each frame opens its certificate full size
+(() => {
+  const view = document.getElementById("fame-view");
+  if (!view) return;
+  const locale = (window.I18N && window.I18N.locale) || "en-GB";
+  const fmt = new Intl.DateTimeFormat(locale, { month: "long", year: "numeric", timeZone: "UTC" });
+  document.querySelectorAll(".fame-plaque time").forEach((t) => { t.textContent = fmt.format(new Date(t.dateTime)); });
+  const img = document.getElementById("fame-img");
+  const cap = document.getElementById("fame-view-name");
+  document.querySelectorAll(".fame-frame").forEach((b) => b.addEventListener("click", () => {
+    const item = b.closest(".fame-item");
+    const name = item.querySelector("h3").textContent;
+    img.src = b.dataset.full;
+    img.alt = b.getAttribute("aria-label");
+    cap.textContent = `${name} · ${item.querySelector("p").textContent} · ${item.querySelector("time").textContent}`;
+    view.showModal();
+  }));
+  document.getElementById("fame-x").addEventListener("click", () => view.close());
+  view.addEventListener("click", (e) => { if (e.target === view) view.close(); });
+})();

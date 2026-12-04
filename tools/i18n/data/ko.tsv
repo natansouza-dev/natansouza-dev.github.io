@@ -74,9 +74,15 @@ pg072	라이브 사이트</p>
 pg073	영상이 아니라 실제 사이트입니다. 스크롤하고, 메뉴를 열고, 버튼을 눌러 보세요.
 pg074	휠로 돌아가기
 pg075	aria-label="라이브 보기 닫기"
+pg076	>명예의 전당</p>
+pg077	class="fame-title">늘 배우는 중.<br><span>수료증 5개, 계속 늘어나는 중.</span>
+pg078	위의 프로젝트와 함께 마친 강좌들입니다. 액자를 열면 수료증을 볼 수 있습니다.
+pg079	<span>40시간</span>
+pg080	aria-label="수료증 닫기"
 pa0	text=안녕하세요 Natan, 포트폴리오를 봤어요
 pa1	새 탭에서 열기
 pa2	사이트 열기 <span
+pa3	aria-label="수료증 보기: 
 common.000	본문으로 건너뛰기
 common.001	메뉴 열기
 common.002	메뉴 닫기

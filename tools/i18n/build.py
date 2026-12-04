@@ -133,6 +133,7 @@ for code in [c for c in sys.argv[1:] or available if c != "en"]:
         return f'data-poster="../{loc if (ROOT / loc).exists() else path}"'
     out = re.sub(r'data-poster="([^"]+)"', poster, out)
     out = out.replace('src="img/', 'src="../img/')
+    out = out.replace('data-full="img/', 'data-full="../img/')
     (ROOT / code / "i18n").mkdir(parents=True, exist_ok=True)
     (ROOT / code / "index.html").write_text(out, encoding="utf-8")
 
