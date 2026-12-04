@@ -372,89 +372,149 @@ cafejoy.103	Uma baguete de frango, abacate e maionese cortada ao meio, com um ca
 cafejoy.104	Uma porção de lasanha de carne com salada
 cafejoy.105	Uma caneca de chocolate quente com chantili ao lado de uma fatia de bolo de chocolate
 cafejoy.106	Mapa: 49 Danebury Ave, Londres SW15 4DQ
-lumen.000	Serviços
-lumen.001	Primeira consulta
-lumen.002	Equipe
-lumen.003	Dúvidas
-lumen.004	Agende online
-lumen.005	Aceitando novos pacientes em Denver
-lumen.006	Cuidado odontológico que não parece uma
-lumen.007	obrigação
-lumen.008	Limpezas suaves, conselhos honestos e preços claros. Explicamos tudo antes de começar e nunca apressamos você na cadeira.
-lumen.009	Agendar consulta
-lumen.010	Horário noturno
-lumen.011	Maioria dos convênios
-lumen.012	Emergências no mesmo dia
+lumen.000	Lumen Dental Studio, início
+lumen.001	Tratamentos
+lumen.002	App do paciente
+lumen.003	Equipe
+lumen.004	Avaliações
+lumen.005	Agendar consulta
+lumen.006	Aceitando novos pacientes · Centro de Denver
+lumen.007	Odontologia calma e moderna.
+lumen.008	Finalmente.
+lumen.009	Cuidado gentil, conselhos honestos e preços que você vê antes de começar. Agende em menos de um minuto, receba lembretes por mensagem e nunca espere mais de dez minutos na recepção.
+lumen.010	em 312 avaliações no Google
+lumen.011	Consulta e limpeza · 50 min
+lumen.012	Confirmar 10:00
 lumen.013	Próximo horário
-lumen.014	Limpeza feita
-lumen.015	Até daqui a 6 meses
-lumen.016	Tudo o que o seu sorriso precisa, num só lugar.
-lumen.017	Check-ups e limpezas
-lumen.018	Exame completo, raio-X quando necessário e uma limpeza suave. A maioria das consultas leva menos de uma hora.
-lumen.019	Clareamento dental
-lumen.020	Clareamento no consultório numa só visita, ou moldeiras sob medida para usar em casa no seu tempo.
-lumen.021	Alinhadores transparentes
-lumen.022	Dentes alinhados sem aparelho de metal. Dizemos com sinceridade se é indicado para você.
-lumen.023	Restaurações e coroas
-lumen.024	Restaurações da cor do dente e coroas na mesma semana, com aparência e sensação naturais.
-lumen.025	Atendimento de emergência
-lumen.026	Dente quebrado ou dor repentina? Ligue antes do meio-dia e faremos o possível para atender você hoje.
-lumen.027	Odontopediatria
-lumen.028	Primeiras consultas tranquilas para crianças a partir de 3 anos, com muita paciência e zero sermão.
-lumen.029	Sua primeira consulta
-lumen.030	Sem surpresas. Veja exatamente o que acontece.
-lumen.031	Escolha um horário bom para você. Leva cerca de um minuto.
-lumen.032	Check-up rápido
-lumen.033	Examinamos, ouvimos e só fazemos raio-X se for necessário.
-lumen.034	Plano claro
-lumen.035	Você recebe um plano por escrito com os preços antes de qualquer tratamento.
-lumen.036	Acompanhamento fácil
-lumen.037	Enviamos lembretes por mensagem, para você não precisar lembrar.
-lumen.038	A equipe
-lumen.039	Equipe pequena. Os mesmos rostos em toda consulta.
-lumen.040	Clínica geral
-lumen.041	Alinhadores e estética
-lumen.042	Higienista dental
-lumen.043	Escolha um horário. A gente cuida do resto.
-lumen.044	Escolha um serviço e um dia. Enviamos a confirmação por e-mail e um lembrete por mensagem na véspera.
-lumen.045	Seg a qui
-lumen.046	8h às 19h
-lumen.047	8h às 15h
-lumen.048	Fins de semana
-lumen.049	Serviço
-lumen.050	Escolha um serviço
-lumen.051	Check-up e limpeza
-lumen.052	Consulta de alinhadores
-lumen.053	Restauração ou coroa
-lumen.054	Emergência
-lumen.055	Check-up infantil
-lumen.056	Escolha uma data para ver os horários livres.
-lumen.057	Nome completo
-lumen.058	Confirmar consulta
-lumen.059	Perguntas que ouvimos muito
-lumen.060	Vocês aceitam o meu convênio?
-lumen.061	Trabalhamos com a maioria dos planos odontológicos PPO e cuidamos do pedido para você. Mande o nome do seu plano e verificamos a cobertura antes da consulta.
-lumen.062	E se eu não tiver convênio?
-lumen.063	Temos preços claros para pagamento particular e um plano anual que cobre duas limpezas, exames e raio-X.
-lumen.064	Tenho medo de dentista. Vocês podem ajudar?
-lumen.065	Com certeza. Avise ao agendar. Vamos mais devagar, explicamos cada etapa e você pode pedir para parar a qualquer momento.
-lumen.066	Como cancelo ou remarco minha consulta?
-lumen.067	Responda a mensagem de lembrete ou ligue para nós. Avise com pelo menos 24 horas de antecedência.
-lumen.068	Venha nos visitar.
-lumen.069	Centro de Denver, CO
-lumen.070	Estacionamento grátis atrás do prédio.
-lumen.071	. O Lumen Dental Studio, sua equipe e seus contatos são fictícios.
-lumen.072	Escolha uma data a partir de amanhã.
-lumen.073	Escolha uma data.
-lumen.074	Escolha um serviço.
-lumen.075	Digite um telefone com DDD.
-lumen.076	Digite seu nome completo.
-lumen.077	Escolha um horário.
-lumen.078	Estamos fechados nesse dia.
-lumen.079	Fechamos nos fins de semana. Escolha um dia útil.
-lumen.080	(ocupado)
-lumen.081	Lumen Dental Studio, início
-lumen.082	Mapa do centro de Denver, Colorado
+lumen.014	Lembrete enviado por mensagem
+lumen.015	“Até amanhã, Ana!”
+lumen.016	Limpeza, particular
+lumen.017	12 anos
+lumen.018	no centro de Denver
+lumen.019	8 min
+lumen.020	de espera média
+lumen.021	No mesmo dia
+lumen.022	atendimento de urgência
+lumen.023	Principais convênios
+lumen.024	e nós cuidamos do reembolso
+lumen.025	Tudo o que o seu sorriso precisa,
+lumen.026	com o preço antes.
+lumen.027	Mais agendado
+lumen.028	Consulta e limpeza
+lumen.029	Exame completo, raio-X digital só quando necessário e uma limpeza suave. A maioria das consultas leva menos de uma hora.
+lumen.030	a partir de
+lumen.031	ou US$ 0 com a maioria dos convênios
+lumen.032	Clareamento dental
+lumen.033	No consultório em uma sessão, ou com moldeiras para usar em casa.
+lumen.034	Alinhadores transparentes
+lumen.035	Dentes alinhados, sem metal. Dizemos com sinceridade se é indicado para você.
+lumen.036	avaliação
+lumen.037	grátis
+lumen.038	Restaurações e coroas
+lumen.039	Restaurações da cor do dente e coroas na mesma semana, com aparência natural.
+lumen.040	Atendimento de emergência
+lumen.041	Dente quebrado ou dor repentina? Ligue antes do meio-dia e atendemos você hoje.
+lumen.042	Ligar agora
+lumen.043	Odontopediatria
+lumen.044	Primeiras consultas acolhedoras a partir dos 3 anos. Muita paciência, zero sermão.
+lumen.045	Sem convênio? Assine o plano Lumen.
+lumen.046	Duas limpezas, duas consultas e todos os raios-X de rotina por ano, mais 15% de desconto em qualquer tratamento.
+lumen.047	/ mês
+lumen.048	O app do paciente Lumen
+lumen.049	Todo o seu tratamento,
+lumen.050	no seu bolso.
+lumen.051	Sem fichas de papel, sem ficar ligando. Tudo sobre o seu tratamento fica em um só lugar, e o seu celular lembra você antes de cada consulta.
+lumen.052	Agende, remarque ou cancele
+lumen.053	em dois toques, a qualquer hora.
+lumen.054	Lembretes por mensagem e e-mail
+lumen.055	na véspera, para você nunca perder uma consulta.
+lumen.056	Seu plano de tratamento
+lumen.057	com cada etapa e o seu preço, antes de tudo começar.
+lumen.058	Fichas e faturas
+lumen.059	assinadas e pagas online. Nós cuidamos do convênio.
+lumen.060	Oi, Ana
+lumen.061	Próxima consulta
+lumen.062	Consulta e limpeza com a Dra. Reyes
+lumen.063	Remarcar
+lumen.064	Adicionar à agenda
+lumen.065	Plano de tratamento
+lumen.066	2 de 3 feitos
+lumen.067	Exame e raio-X
+lumen.068	Restauração, inferior esquerda
+lumen.069	Clareamento
+lumen.070	Lembrete: até amanhã às 10:00. Responda C para confirmar.
+lumen.071	Sua primeira consulta
+lumen.072	Sem surpresas.
+lumen.073	Veja exatamente o que acontece.
+lumen.074	Agende online
+lumen.075	Escolha um horário bom para você. Leva cerca de um minuto.
+lumen.076	Check-up rápido
+lumen.077	Examinamos, ouvimos e só fazemos raio-X se for necessário.
+lumen.078	Plano claro
+lumen.079	Um plano por escrito com preços, no seu app, antes de qualquer tratamento.
+lumen.080	Acompanhamento fácil
+lumen.081	Lembretes por mensagem, para você não precisar lembrar.
+lumen.082	A equipe
+lumen.083	Equipe pequena.
+lumen.084	Os mesmos rostos em toda consulta.
+lumen.085	Clínica geral · DDS
+lumen.086	Fundou a Lumen em 2014. Conhecida por explicar tudo duas vezes e nunca ter pressa.
+lumen.087	Alinhadores e estética · DMD
+lumen.088	Já planejou mais de 600 casos de alinhadores. E diz quando você não precisa deles.
+lumen.089	Higienista dental · RDH
+lumen.090	As limpezas mais suaves de Denver, segundo nossas avaliações. E segundo a mãe dela.
+lumen.091	O que os pacientes dizem
+lumen.092	depois da cadeira.
+lumen.093	312 avaliações no Google
+lumen.094	“Fazia seis anos que eu não ia ao dentista por ansiedade. Eles foram devagar, explicaram cada etapa, e eu já marquei a próxima limpeza antes de sair.”
+lumen.095	Paciente desde 2023
+lumen.096	“Agendei online às 23h, recebi o lembrete no dia seguinte e em 45 minutos estava liberado. O preço foi exatamente o que o app mostrou.”
+lumen.097	Paciente desde 2021
+lumen.098	“Quebrei um dente numa segunda de manhã, liguei às 9 e na hora do almoço já estava com uma coroa provisória. Recomendo demais.”
+lumen.099	Paciente desde 2019
+lumen.100	Escolha um horário.
+lumen.101	Nós cuidamos do resto.
+lumen.102	Escolha um tratamento e um horário. Você recebe a confirmação por e-mail e um lembrete por mensagem na véspera.
+lumen.103	Seg a qui
+lumen.104	8h – 19h
+lumen.105	8h – 15h
+lumen.106	Fins de semana
+lumen.107	Prefere conversar? Ligue para
+lumen.108	Tratamento
+lumen.109	Escolha um tratamento
+lumen.110	Check-up e limpeza
+lumen.111	Consulta de alinhadores
+lumen.112	Restauração ou coroa
+lumen.113	Emergência
+lumen.114	Check-up infantil
+lumen.115	Dia
+lumen.116	Escolha um dia para ver os horários livres.
+lumen.117	Nome completo
+lumen.118	Celular
+lumen.119	Confirmar consulta
+lumen.120	Perguntas que
+lumen.121	ouvimos muito.
+lumen.122	Vocês aceitam o meu convênio?
+lumen.123	Trabalhamos com a maioria dos planos odontológicos PPO e cuidamos do pedido para você. Mande o nome do seu plano e verificamos a cobertura antes da consulta.
+lumen.124	E se eu não tiver convênio?
+lumen.125	Todo tratamento tem um preço particular claro, nesta página e no seu app. Também temos um plano anual que cobre duas limpezas, consultas e raios-X.
+lumen.126	Tenho medo de dentista. Vocês podem ajudar?
+lumen.127	Com certeza. Avise ao agendar. Vamos mais devagar, explicamos cada etapa e você pode pedir para parar a qualquer momento.
+lumen.128	Como cancelo ou remarco minha consulta?
+lumen.129	Pelo app do paciente, respondendo à mensagem de lembrete ou com uma ligação rápida. Avise com pelo menos 24 horas de antecedência.
+lumen.130	Visite-nos
+lumen.131	Venha
+lumen.132	dar um oi.
+lumen.133	Centro de Denver, CO
+lumen.134	Estacionamento gratuito atrás do prédio. Entrada sem degraus.
+lumen.135	Mapa do centro de Denver, Colorado
+lumen.136	. A Lumen Dental Studio, sua equipe, avaliações e contatos são fictícios.
+lumen.137	Escolha um tratamento.
+lumen.138	Escolha um dia.
+lumen.139	Escolha um horário.
+lumen.140	Digite seu nome completo.
+lumen.141	Digite um telefone com DDD.
+lumen.142	(ocupado)
 vanilla.000	Nossos doces
 vanilla.001	Bolos
 vanilla.002	Monte um bolo

@@ -372,89 +372,149 @@ cafejoy.103	@alt:A chicken, avocado and mayo baguette cut in half, with a takeaw
 cafejoy.104	@alt:A portion of beef lasagne with a side salad
 cafejoy.105	@alt:A mug of hot chocolate with whipped cream next to a slice of chocolate cake
 cafejoy.106	@title:Map: 49 Danebury Ave, London SW15 4DQ
-lumen.000	Services
-lumen.001	First visit
-lumen.002	Team
-lumen.003	FAQ
-lumen.004	Book online
-lumen.005	Accepting new patients in Denver
-lumen.006	Dental care that doesn't feel like a
-lumen.007	chore
-lumen.008	Gentle cleanings, honest advice and clear prices. We explain everything before we start, and we never rush you out of the chair.
-lumen.009	Book an appointment
-lumen.010	Evening hours
-lumen.011	Most PPO plans
-lumen.012	Same-day emergencies
+lumen.000	@aria-label:Lumen Dental Studio, home
+lumen.001	Treatments
+lumen.002	Patient app
+lumen.003	Team
+lumen.004	Reviews
+lumen.005	Book a visit
+lumen.006	Accepting new patients · Downtown Denver
+lumen.007	Calm, modern dentistry.
+lumen.008	Finally.
+lumen.009	Gentle care, honest advice and prices you see before we start. Book in under a minute, get reminders by text, and never wait more than ten minutes in our lobby.
+lumen.010	from 312 Google reviews
+lumen.011	Checkup & cleaning · 50 min
+lumen.012	Confirm 10:00 AM
 lumen.013	Next available
-lumen.014	Cleaning done
-lumen.015	See you in 6 months
-lumen.016	Everything your smile needs, in one place.
-lumen.017	Checkups and cleanings
-lumen.018	A full exam, X-rays when needed, and a gentle cleaning. Most visits take under an hour.
-lumen.019	Teeth whitening
-lumen.020	In-office whitening in one visit, or custom trays to use at home on your schedule.
-lumen.021	Clear aligners
-lumen.022	Straighter teeth without metal braces. We'll tell you honestly if you're a good fit.
-lumen.023	Fillings and crowns
-lumen.024	Tooth-colored fillings and same-week crowns that look and feel natural.
-lumen.025	Emergency visits
-lumen.026	Broken tooth or sudden pain? Call before noon and we'll do our best to see you today.
-lumen.027	Kids' dentistry
-lumen.028	Friendly first visits for kids from age 3, with lots of patience and zero lectures.
-lumen.029	Your first visit
-lumen.030	No surprises. Here's exactly what happens.
-lumen.031	Pick a time that works for you. It takes about a minute.
-lumen.032	Quick checkup
-lumen.033	We look, we listen, and we take X-rays only if they're needed.
-lumen.034	Clear plan
-lumen.035	You get a written plan with prices before any treatment starts.
-lumen.036	Easy follow-up
-lumen.037	We send reminders by text, so you never have to remember.
-lumen.038	The team
-lumen.039	Small team. Same faces every visit.
-lumen.040	General dentist
-lumen.041	Aligners and cosmetic
-lumen.042	Dental hygienist
-lumen.043	Pick a time. We'll handle the rest.
-lumen.044	Choose a service and a day. We'll send a confirmation by email and a reminder by text the day before.
-lumen.045	Mon to Thu
-lumen.046	8 AM to 7 PM
-lumen.047	8 AM to 3 PM
-lumen.048	Weekends
-lumen.049	Service
-lumen.050	Choose a service
-lumen.051	Checkup and cleaning
-lumen.052	Clear aligners consultation
-lumen.053	Filling or crown
-lumen.054	Emergency visit
-lumen.055	Kids' checkup
-lumen.056	Choose a date to see open times.
-lumen.057	Full name
-lumen.058	Confirm appointment
-lumen.059	Questions we hear a lot
-lumen.060	Do you take my insurance?
-lumen.061	We work with most PPO dental plans and file the claim for you. Send us your plan name and we'll check your coverage before your visit.
-lumen.062	What if I don't have insurance?
-lumen.063	We offer clear self-pay prices and a yearly membership plan that covers two cleanings, exams and X-rays.
-lumen.064	I'm nervous about the dentist. Can you help?
-lumen.065	Absolutely. Tell us when you book. We'll go slower, explain each step, and you can ask us to stop at any time.
-lumen.066	How do I cancel or move my appointment?
-lumen.067	Reply to your reminder text or give us a call. Please let us know at least 24 hours before.
-lumen.068	Come say hi.
-lumen.069	Downtown Denver, CO
-lumen.070	Free parking behind the building.
-lumen.071	. Lumen Dental Studio, its team and contact details are fictional.
-lumen.072	Please choose a date from tomorrow on.
-lumen.073	Please choose a date.
-lumen.074	Please choose a service.
-lumen.075	Please enter a phone number with area code.
-lumen.076	Please enter your full name.
-lumen.077	Please pick a time.
-lumen.078	We're closed that day.
-lumen.079	We're closed on weekends. Please pick a weekday.
-lumen.080	(booked)
-lumen.081	@aria-label:Lumen Dental Studio, home
-lumen.082	@title:Map of downtown Denver, Colorado
+lumen.014	Text reminder sent
+lumen.015	“See you tomorrow, Ana!”
+lumen.016	Cleaning, self-pay
+lumen.017	12 yrs
+lumen.018	in downtown Denver
+lumen.019	8 min
+lumen.020	average wait time
+lumen.021	Same day
+lumen.022	emergency visits
+lumen.023	Most PPO
+lumen.024	plans, filed for you
+lumen.025	Everything your smile needs,
+lumen.026	with the price up front.
+lumen.027	Most booked
+lumen.028	Checkup & cleaning
+lumen.029	A full exam, digital X-rays only when needed, and a gentle cleaning. Most visits take under an hour.
+lumen.030	from
+lumen.031	or $0 with most PPO plans
+lumen.032	Teeth whitening
+lumen.033	In-office in one visit, or custom trays to use at home.
+lumen.034	Clear aligners
+lumen.035	Straighter teeth, no metal. We tell you honestly if you're a good fit.
+lumen.036	free
+lumen.037	consult
+lumen.038	Fillings & crowns
+lumen.039	Tooth-colored fillings and same-week crowns that look natural.
+lumen.040	Emergency visits
+lumen.041	Broken tooth or sudden pain? Call before noon and we'll see you today.
+lumen.042	Call now
+lumen.043	Kids' dentistry
+lumen.044	Friendly first visits from age 3. Lots of patience, zero lectures.
+lumen.045	No insurance? Join the Lumen membership.
+lumen.046	Two cleanings, two exams and all routine X-rays every year, plus 15% off any treatment.
+lumen.047	/ month
+lumen.048	The Lumen patient app
+lumen.049	Your whole treatment,
+lumen.050	in your pocket.
+lumen.051	No paper forms, no phone tag. Everything about your care lives in one simple place, and your phone reminds you before every visit.
+lumen.052	Book, move or cancel
+lumen.053	in two taps, any time of day.
+lumen.054	Text and email reminders
+lumen.055	the day before, so you never miss a visit.
+lumen.056	Your treatment plan
+lumen.057	with every step and its price, before anything starts.
+lumen.058	Forms and invoices
+lumen.059	signed and paid online. Insurance claims filed for you.
+lumen.060	Hi, Ana
+lumen.061	Next visit
+lumen.062	Checkup & cleaning with Dr. Reyes
+lumen.063	Reschedule
+lumen.064	Add to calendar
+lumen.065	Treatment plan
+lumen.066	2 of 3 done
+lumen.067	Exam & X-rays
+lumen.068	Filling, lower left
+lumen.069	Whitening
+lumen.070	Reminder: see you tomorrow at 10:00. Reply C to confirm.
+lumen.071	Your first visit
+lumen.072	No surprises.
+lumen.073	Here's exactly what happens.
+lumen.074	Book online
+lumen.075	Pick a time that works for you. It takes about a minute.
+lumen.076	Quick checkup
+lumen.077	We look, we listen, and take X-rays only if they're needed.
+lumen.078	Clear plan
+lumen.079	A written plan with prices, in your app, before any treatment.
+lumen.080	Easy follow-up
+lumen.081	Reminders by text, so you never have to remember.
+lumen.082	The team
+lumen.083	Small team.
+lumen.084	Same faces every visit.
+lumen.085	General dentist · DDS
+lumen.086	Founded Lumen in 2014. Known for explaining everything twice and never rushing.
+lumen.087	Aligners & cosmetic · DMD
+lumen.088	Has planned over 600 aligner cases. Will tell you when you don't need them.
+lumen.089	Dental hygienist · RDH
+lumen.090	The gentlest cleanings in Denver, according to our reviews. And to her mom.
+lumen.091	What patients say
+lumen.092	after the chair.
+lumen.093	312 Google reviews
+lumen.094	“I hadn't been to a dentist in six years because of anxiety. They went slow, explained every step, and I actually booked my next cleaning before leaving.”
+lumen.095	Patient since 2023
+lumen.096	“Booked online at 11 PM, got a text reminder the next day, and was in and out in 45 minutes. The price was exactly what the app said.”
+lumen.097	Patient since 2021
+lumen.098	“Cracked a tooth on a Monday morning, called at 9 and had a temporary crown by lunch. Can't recommend them enough.”
+lumen.099	Patient since 2019
+lumen.100	Pick a time.
+lumen.101	We'll handle the rest.
+lumen.102	Choose a treatment and a time. You'll get a confirmation by email and a text reminder the day before.
+lumen.103	Mon to Thu
+lumen.104	8 AM – 7 PM
+lumen.105	8 AM – 3 PM
+lumen.106	Weekends
+lumen.107	Prefer to talk? Call
+lumen.108	Treatment
+lumen.109	Choose a treatment
+lumen.110	Checkup and cleaning
+lumen.111	Clear aligners consultation
+lumen.112	Filling or crown
+lumen.113	Emergency visit
+lumen.114	Kids' checkup
+lumen.115	Day
+lumen.116	Choose a day to see open times.
+lumen.117	Full name
+lumen.118	Mobile phone
+lumen.119	Confirm appointment
+lumen.120	Questions we
+lumen.121	hear a lot.
+lumen.122	Do you take my insurance?
+lumen.123	We work with most PPO dental plans and file the claim for you. Send us your plan name and we'll check your coverage before your visit.
+lumen.124	What if I don't have insurance?
+lumen.125	Every treatment has a clear self-pay price, shown on this page and in your app. We also offer a yearly membership that covers two cleanings, exams and X-rays.
+lumen.126	I'm nervous about the dentist. Can you help?
+lumen.127	Absolutely. Tell us when you book. We'll go slower, explain each step, and you can ask us to stop at any time.
+lumen.128	How do I cancel or move my appointment?
+lumen.129	In the patient app, by replying to your reminder text, or with a quick call. Please let us know at least 24 hours before.
+lumen.130	Visit us
+lumen.131	Come
+lumen.132	say hi.
+lumen.133	Downtown Denver, CO
+lumen.134	Free parking behind the building. Step-free entrance.
+lumen.135	@title:Map of downtown Denver, Colorado
+lumen.136	. Lumen Dental Studio, its team, reviews and contact details are fictional.
+lumen.137	Please choose a treatment.
+lumen.138	Please choose a day.
+lumen.139	Please pick a time.
+lumen.140	Please enter your full name.
+lumen.141	Please enter a phone number with area code.
+lumen.142	(booked)
 vanilla.000	Our sweets
 vanilla.001	Cakes
 vanilla.002	Design a cake
