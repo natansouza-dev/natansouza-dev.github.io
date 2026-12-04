@@ -22,7 +22,7 @@ PAIRS = [
     ('<meta property="og:type" content="website">', '<meta property="og:type" content="website">\n  <meta property="og:locale" content="pt_BR">'),
     ('href="favicon.svg"', 'href="../favicon.svg"'),
     ('href="styles.css"', 'href="../styles.css"'),
-    ('src="script.js"', 'src="../script.js"'),
+    ('<script src="script.js" defer></script>', '<script src="live-pt.js" defer></script>\n  <script src="../script.js" defer></script>'),
     # header
     ("Skip to the project list", "Pular para a lista de projetos"),
     ('<a href="#work">Work</a>', '<a href="#work">Projetos</a>'),

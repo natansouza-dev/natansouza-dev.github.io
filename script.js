@@ -228,6 +228,13 @@
     const f = document.createElement("iframe");
     f.src = p.src;
     f.title = `${p.name}, ${T.live}`;
+    if (PT && window.translateLive) {
+      // Portuguese page: show the project translated inside the phone (it stays English in its own tab)
+      f.style.opacity = "0";
+      f.addEventListener("load", async () => {
+        try { await window.translateLive(f, p.key); } finally { f.style.opacity = ""; }
+      });
+    }
     liveScreen.appendChild(f);
     $("live-name").textContent = p.name;
     $("live-open").href = p.src;
