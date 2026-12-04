@@ -7,7 +7,7 @@ pg005	<a href="#work">Projekte</a>
 pg006	<a href="#about">Über mich</a>
 pg007	<a href="#contact">Kontakt</a>
 pg008	aria-label="Hauptmenü"
-pg009	baut Websites mit Charakter.
+pg009	baut Websites und Systeme, die Kunden bringen.
 pg010	Ziehen, Pfeile benutzen oder auf ein Handy klicken.
 pg011	Wische über die Handys.
 pg012	aria-label="Projektrad. Mit den Pfeiltasten links und rechts drehen."
@@ -83,6 +83,7 @@ pg081	<span>50 Stunden</span>
 pg082	aria-label="Vorschaugröße"
 pg083	<span>Handy</span>
 pg084	<span>Desktop</span>
+pg085	Pfeile benutzen oder neben dem Mac wischen.
 pa0	text=Hallo Natan, ich habe dein Portfolio gesehen
 pa1	In neuem Tab öffnen
 pa2	Website öffnen <span

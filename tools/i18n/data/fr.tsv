@@ -7,7 +7,7 @@ pg005	<a href="#work">Projets</a>
 pg006	<a href="#about">À propos</a>
 pg007	<a href="#contact">Contact</a>
 pg008	aria-label="Principal"
-pg009	crée des sites qui ont du caractère.
+pg009	crée des sites et des systèmes qui attirent des clients.
 pg010	Faites glisser, utilisez les flèches ou cliquez sur un téléphone.
 pg011	Faites glisser les téléphones.
 pg012	aria-label="Roue des projets. Utilisez les flèches gauche et droite pour la faire tourner."
@@ -83,6 +83,7 @@ pg081	<span>50 heures</span>
 pg082	aria-label="Taille de l'aperçu"
 pg083	<span>Mobile</span>
 pg084	<span>Ordinateur</span>
+pg085	Utilisez les flèches ou faites glisser à côté du Mac.
 pa0	text=Bonjour Natan, j'ai vu votre portfolio
 pa1	Ouvrir dans un nouvel onglet
 pa2	Ouvrir le site <span
