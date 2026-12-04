@@ -278,9 +278,19 @@
   const top = document.querySelector(".top");
   new IntersectionObserver(([e]) => top.classList.toggle("is-solid", !e.isIntersecting), { rootMargin: "-60px 0px 0px 0px" })
     .observe($("work"));
-  // as soon as the page moves, the header gets a backdrop so it stays readable over the wheel
-  const onScroll = () => top.classList.toggle("is-scrolled", scrollY > 8);
+  // The header hides while the page scrolls down and comes back as soon as it scrolls up.
+  // It stays put near the top, while the language list is open, or while it has keyboard focus.
+  let lastY = scrollY;
+  const onScroll = () => {
+    const y = scrollY;
+    top.classList.toggle("is-scrolled", y > 8);
+    const busy = top.contains(document.activeElement) || document.getElementById("lang-btn")?.getAttribute("aria-expanded") === "true";
+    if (y < 80 || busy) top.classList.remove("is-away");
+    else if (Math.abs(y - lastY) > 6) top.classList.toggle("is-away", y > lastY);
+    lastY = y;
+  };
   addEventListener("scroll", onScroll, { passive: true });
+  top.addEventListener("focusin", () => top.classList.remove("is-away"));
   onScroll();
 
   /* ================= "voice." in each project's typeface ================= */
