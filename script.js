@@ -285,8 +285,8 @@
     const y = scrollY;
     top.classList.toggle("is-scrolled", y > 8);
     const busy = top.contains(document.activeElement) || document.getElementById("lang-btn")?.getAttribute("aria-expanded") === "true";
-    if (y < 80 || busy) top.classList.remove("is-away");
-    else if (Math.abs(y - lastY) > 6) top.classList.toggle("is-away", y > lastY);
+    if (y < 10 || busy) top.classList.remove("is-away");
+    else if (y !== lastY) top.classList.toggle("is-away", y > lastY);
     lastY = y;
   };
   addEventListener("scroll", onScroll, { passive: true });
