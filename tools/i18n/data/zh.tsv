@@ -7,7 +7,7 @@ pg005	<a href="#work">作品</a>
 pg006	<a href="#about">关于</a>
 pg007	<a href="#contact">联系</a>
 pg008	aria-label="主导航"
-pg009	打造能带来客户的网站和系统。
+pg009	网站和系统。
 pg010	拖动、使用方向键，或点击一部手机。
 pg011	滑动手机。
 pg012	aria-label="项目轮盘。用左右方向键转动。"
@@ -84,6 +84,8 @@ pg082	aria-label="预览尺寸"
 pg083	<span>手机</span>
 pg084	<span>桌面</span>
 pg085	使用方向键，或在 Mac 旁边滑动。
+pg086	<h1 id="wheel-title" class="wheel-title">能带来客户的
+pg087	aria-label="深色模式"
 pa0	text=你好 Natan，我看了你的作品集
 pa1	在新标签页打开
 pa2	打开网站 <span

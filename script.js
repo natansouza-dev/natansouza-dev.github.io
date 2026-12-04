@@ -7,6 +7,29 @@
   // Translated pages set window.I18N (see tools/i18n/build.py); English is the default.
   const T = window.I18N || { scores: ["Speed", "Accessi\u00adbility", "Best practices"], scoresLabel: "Google Lighthouse mobile scores", try: "Try it live", live: "live website", locale: "en-GB" };
 
+  /* ================= Night mode ================= */
+  // The first paint already has the mode (inline script in <head>); this only handles the switch.
+  const modeBtn = $("mode-btn");
+  const root = document.documentElement;
+  const savedMode = () => { try { return localStorage.getItem("mode"); } catch (e) { return null; } };
+  const syncMode = () => {
+    const dark = root.dataset.mode === "dark";
+    modeBtn?.setAttribute("aria-pressed", String(dark));
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#0b0b0d" : "#08154c");
+  };
+  modeBtn?.addEventListener("click", () => {
+    root.dataset.mode = root.dataset.mode === "dark" ? "light" : "dark";
+    try { localStorage.setItem("mode", root.dataset.mode); } catch (e) {}
+    syncMode();
+  });
+  // follow the system setting until the visitor picks a mode
+  matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", (e) => {
+    if (savedMode()) return;
+    root.dataset.mode = e.matches ? "dark" : "light";
+    syncMode();
+  });
+  syncMode();
+
   /* ================= Data from the project list ================= */
   const list = [...document.querySelectorAll("#projects > li")];
   // The list stays for screen readers, but its links are hidden on screen, so Tab skips them:
@@ -470,17 +493,18 @@
   onScroll();
 
   /* ================= "voice." in each project's typeface ================= */
+  // font, colour on paper, style, weight, stretch, colour at night
   const VOICES = [
-    ['"Archivo", sans-serif', "#7a5a00", "normal", 850, "118%"],
-    ['"Libre Caslon Display", Georgia, serif', "#092a65", "normal", 400, "100%"],
-    ['"Fraunces", Georgia, serif', "#a5405f", "italic", 400, "100%"],
-    ['"Cormorant Garamond", Georgia, serif', "#1c283a", "italic", 500, "100%"],
-    ['"Marcellus", Georgia, serif', "#173a2f", "normal", 400, "100%"],
-    ['"Bricolage Grotesque", sans-serif', "#a62c50", "normal", 800, "100%"],
-    ['"Fraunces", Georgia, serif', "#a8461a", "normal", 600, "100%"],
-    ['"Montserrat", sans-serif', "#08154c", "normal", 800, "100%"],
-    ['"Montserrat", sans-serif', "#0b6f7d", "normal", 400, "100%"],
-    ['"Plus Jakarta Sans", sans-serif', "#1e7a3e", "normal", 800, "100%"],
+    ['"Archivo", sans-serif', "#7a5a00", "normal", 850, "118%", "#f2c230"],
+    ['"Libre Caslon Display", Georgia, serif', "#092a65", "normal", 400, "100%", "#f6dcb8"],
+    ['"Fraunces", Georgia, serif', "#a5405f", "italic", 400, "100%", "#e07a9a"],
+    ['"Cormorant Garamond", Georgia, serif', "#1c283a", "italic", 500, "100%", "#c9a961"],
+    ['"Marcellus", Georgia, serif', "#173a2f", "normal", 400, "100%", "#d6b3f2"],
+    ['"Bricolage Grotesque", sans-serif', "#a62c50", "normal", 800, "100%", "#ffb37a"],
+    ['"Fraunces", Georgia, serif', "#a8461a", "normal", 600, "100%", "#f08a4b"],
+    ['"Montserrat", sans-serif', "#08154c", "normal", 800, "100%", "#ffd84d"],
+    ['"Montserrat", sans-serif', "#0b6f7d", "normal", 400, "100%", "#1fb8cc"],
+    ['"Plus Jakarta Sans", sans-serif', "#1e7a3e", "normal", 800, "100%", "#4fd17c"],
   ];
   const voice = $("voice");
   if (voice && !reduce) {
@@ -490,8 +514,10 @@
       voice.classList.add("is-out");
       setTimeout(() => {
         v = (v + 1) % VOICES.length;
-        const [f, c, s, w, x] = VOICES[v];
-        Object.assign(voice.style, { fontFamily: f, color: c, fontStyle: s, fontWeight: w, fontStretch: x });
+        const [f, c, s, w, x, n] = VOICES[v];
+        Object.assign(voice.style, { fontFamily: f, fontStyle: s, fontWeight: w, fontStretch: x });
+        voice.style.setProperty("--v-day", c);
+        voice.style.setProperty("--v-night", n);
         voice.classList.remove("is-out");
       }, 250);
     }, 1600);

@@ -7,7 +7,7 @@ pg005	<a href="#work">Proyectos</a>
 pg006	<a href="#about">Sobre mí</a>
 pg007	<a href="#contact">Contacto</a>
 pg008	aria-label="Principal"
-pg009	crea sitios web y sistemas que atraen clientes.
+pg009	que atraen clientes.
 pg010	Arrastra, usa las flechas o haz clic en un teléfono.
 pg011	Desliza los teléfonos.
 pg012	aria-label="Rueda de proyectos. Usa las flechas izquierda y derecha para girarla."
@@ -84,6 +84,8 @@ pg082	aria-label="Tamaño de la vista previa"
 pg083	<span>Móvil</span>
 pg084	<span>Escritorio</span>
 pg085	Usa las flechas o desliza junto al Mac.
+pg086	<h1 id="wheel-title" class="wheel-title">Sitios web y sistemas
+pg087	aria-label="Modo oscuro"
 pa0	text=Hola Natan, vi tu portafolio
 pa1	Abrir en una pestaña nueva
 pa2	Abrir sitio <span

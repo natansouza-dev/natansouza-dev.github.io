@@ -7,7 +7,7 @@ pg005	<a href="#work">実績</a>
 pg006	<a href="#about">プロフィール</a>
 pg007	<a href="#contact">お問い合わせ</a>
 pg008	aria-label="メイン"
-pg009	が作る、お客様を呼ぶWebサイトとシステム。
+pg009	Webサイトとシステム。
 pg010	ドラッグ、矢印キー、またはスマホをクリック。
 pg011	スマホをスワイプしてください。
 pg012	aria-label="プロジェクトホイール。左右の矢印キーで回せます。"
@@ -84,6 +84,8 @@ pg082	aria-label="プレビューのサイズ"
 pg083	<span>スマホ</span>
 pg084	<span>PC</span>
 pg085	矢印キーを使うか、Macの横をスワイプ。
+pg086	<h1 id="wheel-title" class="wheel-title">お客様を呼ぶ
+pg087	aria-label="ダークモード"
 pa0	text=こんにちは、Natanさん。ポートフォリオを見ました
 pa1	新しいタブで開く
 pa2	サイトを開く <span
