@@ -18,6 +18,7 @@
     key: li.dataset.key,
     theme: li.dataset.theme,
     poster: li.dataset.poster,
+    desk: li.dataset.desk || null,
     src: li.dataset.src || null,
     site: li.dataset.site || li.dataset.src,
     isPrivate: li.hasAttribute("data-private"),
@@ -64,27 +65,66 @@
   const fitMac = () => macScreen.style.setProperty("--ds", (macScreen.clientWidth / 1440).toFixed(4));
   new ResizeObserver(fitMac).observe(macScreen);
 
-  const fillMac = (p) => {
-    macPage.innerHTML = "";
-    if (p.src) {
-      const f = document.createElement("iframe");
-      f.src = p.src;
-      f.title = `${p.name}, ${T.live}`;
-      f.loading = "eager";
-      if (window.translateLive && sameOrigin(p.src)) {
-        f.style.opacity = "0";
-        f.addEventListener("load", async () => {
-          try { await window.translateLive(f, p.key); } finally { f.style.opacity = ""; }
-        });
-      }
-      macPage.appendChild(f);
-      macUrl.textContent = new URL(p.src, location.href).host + new URL(p.src, location.href).pathname;
-    } else {
-      // private systems: their phone screen, centred on the laptop
-      macPage.innerHTML = `<div class="mac-private"><img src="${p.poster}" alt="" width="464" height="1004"></div>`;
-      macUrl.textContent = p.site ? new URL(p.site).host : p.name;
-    }
+  // Show a same-origin site as soon as its HTML is parsed (translated first on translated pages),
+  // instead of waiting for every image to load.
+  const revealWhenReady = (f, key) => {
+    f.style.opacity = "0";
+    let done = false;
+    const show = async () => {
+      if (done) return;
+      done = true;
+      clearInterval(timer);
+      try { if (window.translateLive) await window.translateLive(f, key); } finally { f.style.opacity = ""; }
+    };
+    const timer = setInterval(() => {
+      try {
+        const d = f.contentDocument;
+        if (d && d.URL !== "about:blank" && d.readyState !== "loading" && d.body) show();
+      } catch { show(); }
+    }, 40);
+    f.addEventListener("load", show);
+    setTimeout(show, 4000); // never leave a blank screen
   };
+
+  const buildFrame = (p, title) => {
+    const f = document.createElement("iframe");
+    f.src = p.src;
+    f.title = `${p.name}, ${title}`;
+    if (sameOrigin(p.src)) revealWhenReady(f, p.key);
+    return f;
+  };
+
+  // Warm the cache with the neighbours, so the next turn has its page ready
+  const prefetched = new Set();
+  const prefetchAround = () => {
+    [1, -1].forEach((d) => {
+      const src = projects[mod(current + d)].src;
+      if (!src || prefetched.has(src)) return;
+      prefetched.add(src);
+      const l = document.createElement("link");
+      l.rel = "prefetch"; l.href = src;
+      document.head.appendChild(l);
+    });
+  };
+
+  // Builds the next screen; it starts loading at once, while the laptop is still turning
+  const buildMac = (p) => {
+    const el = document.createElement("div");
+    el.className = "mac-layer";
+    if (p.src) el.appendChild(buildFrame(p, T.live));
+    else el.innerHTML = p.desk
+      // private systems: a desktop screenshot when there is one, otherwise the phone screen centred on the laptop
+      ? `<img class="mac-shot" src="${p.desk}" alt="" width="1600" height="826" decoding="async">`
+      : `<div class="mac-private"><img src="${p.poster}" alt="" width="464" height="1004"></div>`;
+    const url = p.src ? new URL(p.src, location.href) : null;
+    return { el, url: url ? url.host + url.pathname : p.site ? new URL(p.site).host : p.name };
+  };
+  const swapMac = ({ el, url }) => {
+    [...macPage.children].forEach((c) => c !== el && c.remove());
+    el.classList.remove("is-next");
+    macUrl.textContent = url;
+  };
+  const fillMac = (p) => { const next = buildMac(p); macPage.appendChild(next.el); swapMac(next); prefetchAround(); };
 
   const spin = (el, from, to, ms, easing) => el.animate(
     [{ transform: `rotateY(${from}deg)` }, { transform: `rotateY(${to}deg)` }],
@@ -95,10 +135,14 @@
   const showOnMac = async (p) => {
     const token = ++macToken;
     if (reduce) { fillMac(p); return; }
-    await spin(mac, 0, 90 * macDir, 260, "cubic-bezier(.5,0,.9,.4)");
-    if (token !== macToken) return;
-    fillMac(p);
-    await spin(mac, -90 * macDir, 0, 520, "cubic-bezier(.15,.75,.25,1)");
+    const next = buildMac(p);
+    next.el.classList.add("is-next");
+    macPage.appendChild(next.el);
+    await spin(mac, 0, 90 * macDir, 180, "cubic-bezier(.5,0,.9,.4)");
+    if (token !== macToken) { next.el.remove(); return; }
+    swapMac(next);
+    prefetchAround();
+    await spin(mac, -90 * macDir, 0, 420, "cubic-bezier(.15,.75,.25,1)");
   };
 
   const setView = async (toDesktop) => {
@@ -109,15 +153,15 @@
     stopAuto();
     const token = ++macToken;
     if (toDesktop) {
-      if (!reduce) await spin(scene, 0, 90, 300, "cubic-bezier(.5,0,.9,.4)");
+      if (!reduce) await spin(scene, 0, 90, 220, "cubic-bezier(.5,0,.9,.4)");
       if (token !== macToken) return;
       stage.classList.add("is-desk");
       desk.hidden = false;
       fitMac();
       fillMac(projects[current]);
-      if (!reduce) await spin(mac, -120, 0, 900, "cubic-bezier(.15,.75,.25,1)");
+      if (!reduce) await spin(mac, -120, 0, 650, "cubic-bezier(.15,.75,.25,1)");
     } else {
-      if (!reduce) await spin(mac, 0, 120, 360, "cubic-bezier(.5,0,.9,.4)");
+      if (!reduce) await spin(mac, 0, 120, 260, "cubic-bezier(.5,0,.9,.4)");
       if (token !== macToken) return;
       desk.hidden = true;
       stage.classList.remove("is-desk");
@@ -326,17 +370,7 @@
     stopAuto();
     lastFocus = document.activeElement;
     liveScreen.innerHTML = "";
-    const f = document.createElement("iframe");
-    f.src = p.src;
-    f.title = `${p.name}, ${T.live}`;
-    // only same-origin projects can be translated inside the phone; a client's own site is shown as it is
-    if (window.translateLive && new URL(p.src, location.href).origin === location.origin) {
-      // translated page: show the project translated inside the phone (it stays English in its own tab)
-      f.style.opacity = "0";
-      f.addEventListener("load", async () => {
-        try { await window.translateLive(f, p.key); } finally { f.style.opacity = ""; }
-      });
-    }
+    const f = buildFrame(p, T.live);
     // Escape pressed inside the site in the phone also closes the live view
     f.addEventListener("load", () => {
       try { f.contentDocument.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLive(); }); } catch { /* other origin */ }
