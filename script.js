@@ -402,6 +402,54 @@
     wide.addEventListener("change", cycle);
   }
 
+  /* ================= Paint-chip fan: swipe to send the front colour to the back, tap to bring one forward ================= */
+  const fan = $("fan");
+  if (fan) {
+    const chips = [...fan.querySelectorAll(".chip")];
+    let order = chips.map((_, i) => i);          // order[k] = chip at place k (last = front)
+    const goName = $("fan-go-name");
+    const render = () => {
+      order.forEach((c, k) => chips[c].style.setProperty("--p", k));
+      const front = chips[order[order.length - 1]];
+      goName.textContent = front.querySelector(".c-name").textContent;
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === front)));
+    };
+    const fly = (chip) => { fan.classList.add("is-ready"); chip.classList.remove("is-flying"); void chip.offsetWidth; chip.classList.add("is-flying"); };
+    const next = (dir) => {
+      if (dir > 0) { const f = order.pop(); order.unshift(f); fly(chips[f]); }   // front goes to the back
+      else { const b = order.shift(); order.push(b); fly(chips[b]); }          // back comes to the front
+      render();
+    };
+    // a swipe anywhere on the fan flips one colour; a tap brings that colour to the front
+    let sx = null, sy = 0, swiped = false;
+    const wrap = fan.parentElement;
+    wrap.addEventListener("pointerdown", (e) => { sx = e.clientX; sy = e.clientY; swiped = false; });
+    wrap.addEventListener("pointermove", (e) => {
+      if (sx === null || swiped) return;
+      const dx = e.clientX - sx;
+      if (Math.abs(dx) > 30 && Math.abs(dx) > Math.abs(e.clientY - sy)) { swiped = true; next(dx < 0 ? 1 : -1); }
+    });
+    addEventListener("pointerup", () => { sx = null; });
+    addEventListener("pointercancel", () => { sx = null; });
+    chips.forEach((chip, i) => chip.addEventListener("click", () => {
+      if (swiped) return;
+      const k = order.indexOf(i);
+      if (k === order.length - 1) return;
+      order.splice(k, 1); order.push(i); fly(chip); render();
+    }));
+    fan.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { e.preventDefault(); next(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); next(-1); }
+    });
+    $("fan-go").addEventListener("click", () => {
+      const key = chips[order[order.length - 1]].dataset.key;
+      const i = projects.findIndex((p) => p.key === key);
+      $("work").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+      setTimeout(() => goTo(nearest(i), { duration: 1.4 }), reduce ? 0 : 500);
+    });
+    render();
+  }
+
   /* ================= Manifesto + contact: animate in once ================= */
   document.querySelectorAll(".manifesto, .contact").forEach((sec) => {
     if (reduce) { sec.classList.add("is-in"); return; }
