@@ -43,7 +43,7 @@
   <a class="skip" href="#projects">Naar de projectenlijst</a>
 
   <header class="top">
-    <a class="mark" href="#top"><span class="mark-ns" aria-hidden="true">ns</span><span class="mark-name">Natan Souza</span></a>
+    <a class="mark" href="#top"><img class="mark-ph" src="../img/natan-72.webp" alt="" width="32" height="32"><span class="mark-name">Natan Souza</span></a>
     <nav class="top-nav" aria-label="Hoofdmenu">
       <a href="#work">Projecten</a>
       <a href="#about">Over mij</a>
@@ -53,6 +53,7 @@
       <button class="lang-btn" id="lang-btn" type="button" aria-expanded="false" aria-controls="lang-pop" title="Taal">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>
         <span class="lang-code" aria-hidden="true">NL</span><span class="sr">Taal: Nederlands</span>
+        <svg class="lang-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>
       </button>
       <div class="lang-pop" id="lang-pop" hidden>
         <label class="sr" for="lang-q">Zoek een taal</label>
@@ -91,13 +92,16 @@
         <div class="ring" id="ring"></div>
       </div>
 
+      <div class="wheel-nav">
+        <button class="ctrl" type="button" id="prev" aria-label="Vorig project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="ctrl" type="button" id="next" aria-label="Volgend project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+
       <div class="wheel-foot">
         <div class="info" id="info" aria-live="polite"></div>
         <div class="controls">
-          <button class="ctrl" type="button" id="prev" aria-label="Vorig project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
           <div class="dots" id="dots" role="group" aria-label="Jump to a project"></div>
           <p class="count" id="count" aria-hidden="true">01 / 10</p>
-          <button class="ctrl" type="button" id="next" aria-label="Volgend project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         </div>
       </div>
 

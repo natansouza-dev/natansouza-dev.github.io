@@ -181,7 +181,7 @@
   /* ================= Auto-turn until the visitor takes over ================= */
   let auto = null;
   const startAuto = () => {
-    if (reduce) return;
+    if (reduce || auto) return;
     auto = setInterval(() => {
       if (document.hidden || !$("live").hidden) return;
       const r = scene.getBoundingClientRect();
@@ -190,7 +190,16 @@
     }, 4200);
   };
   const stopAuto = () => { clearInterval(auto); auto = null; };
-  ["pointerenter", "focusin"].forEach((ev) => $("work").addEventListener(ev, stopAuto, { once: true }));
+  // Pause while the visitor is on the wheel; carry on a few seconds after they leave it
+  let resume = null;
+  const pauseAuto = () => { clearTimeout(resume); stopAuto(); };
+  const resumeAuto = () => {
+    clearTimeout(resume);
+    resume = setTimeout(() => { if (!$("work").contains(document.activeElement)) startAuto(); }, 3000);
+  };
+  ["pointerenter", "focusin"].forEach((ev) => $("work").addEventListener(ev, pauseAuto));
+  $("work").addEventListener("pointerleave", resumeAuto);
+  $("work").addEventListener("focusout", (e) => { if (!$("work").contains(e.relatedTarget)) resumeAuto(); });
 
   /* ================= Intro: the ring spins into place ================= */
   goTo(0, { silent: true });
