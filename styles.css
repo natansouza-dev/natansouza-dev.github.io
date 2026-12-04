@@ -218,7 +218,7 @@ mark { color: inherit; background: linear-gradient(100deg, transparent 0 1%, var
   background: radial-gradient(closest-side, color-mix(in srgb, var(--bg) 92%, var(--fg)) 79%, transparent 81%), conic-gradient(var(--accent) calc(var(--v) * 1%), var(--line) 0);
 }
 .i-scores dt { font-family: var(--mono); font-size: .62rem; line-height: 1.25; color: var(--soft); text-transform: uppercase; letter-spacing: .04em; }
-.p-links { position: relative; display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.1rem; }
+.p-links { position: relative; display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-top: 1.1rem; }
 .p-links a, .p-links button {
   font: 500 .8rem var(--mono); text-decoration: none; cursor: pointer;
   padding: .66rem 1.05rem; border-radius: 999px; border: 1.5px solid var(--line); background: transparent; color: var(--fg);
