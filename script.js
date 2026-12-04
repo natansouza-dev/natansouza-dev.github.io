@@ -179,7 +179,10 @@
     }
   };
   document.querySelectorAll("#view-switch button").forEach((b) =>
-    b.addEventListener("click", () => setView(b.dataset.view === "desktop")));
+    b.addEventListener("click", async () => {
+      await setView(b.dataset.view === "desktop");
+      if (!busy()) { restartMarquee(); startAuto(); }
+    }));
 
   /* ================= State ================= */
   let pos = 0;            // unbounded position so the ring always takes the short way round
@@ -220,12 +223,22 @@
     info.querySelector(".try")?.addEventListener("click", () => openLive(p));
   };
 
+  // restart the scroll so the desktop auto-turn lines up with "one name has passed"
+  const restartMarquee = () => {
+    marquee.style.animation = "none";
+    void marquee.offsetWidth;
+    marquee.style.animation = "";
+  };
   const MARQUEE_SPLIT = { paladsys: ["palad", "sys"], lila: ["Lila ", "Thai"], lumen: ["Lumen ", "Dental"] };
   const renderMarquee = (p) => {
     // the name behind the phones, filled with the brand's own colours (two-colour logos keep both)
     const split = MARQUEE_SPLIT[p.key];
     const one = split ? `<span>${split[0]}<b>${split[1]}</b></span>` : `<span>${p.name}</span>`;
-    const apply = () => { marquee.innerHTML = one.repeat(4); marquee.classList.remove("is-swapping"); };
+    const apply = () => {
+      marquee.innerHTML = one.repeat(4);
+      marquee.classList.remove("is-swapping");
+      restartMarquee();
+    };
     if (reduce || !marquee.innerHTML) return apply();
     marquee.classList.add("is-swapping");
     setTimeout(apply, 300);
@@ -321,25 +334,40 @@
 
   /* ================= Auto-turn until the visitor takes over ================= */
   let auto = null;
+  // Phones turn every 4.2s; on the Mac, the next project comes once its name has scrolled past.
+  // The track holds 4 copies and moves half its width per cycle, so one name = half the cycle.
+  const nameTime = () => (parseFloat(getComputedStyle(marquee).animationDuration) || 38) * 1000 / 2;
   const startAuto = () => {
     if (reduce || auto) return;
-    auto = setInterval(() => {
-      if (document.hidden || !$("live").hidden || desktop) return;
-      const r = scene.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > innerHeight) return;
-      goTo(pos + 1, { silent: true });
-    }, 4200);
+    const tick = () => {
+      auto = setTimeout(() => {
+        const r = scene.getBoundingClientRect();
+        const visible = !document.hidden && $("live").hidden && r.bottom >= 0 && r.top <= innerHeight;
+        if (visible) goTo(pos + 1, { silent: true });
+        tick();
+      }, desktop ? nameTime() : 4200);
+    };
+    tick();
   };
-  const stopAuto = () => { clearInterval(auto); auto = null; };
-  // Pause while the visitor is on the wheel; carry on a few seconds after they leave it
+  const stopAuto = () => { clearTimeout(auto); auto = null; };
+  // Pause while the visitor is on the wheel (on the Mac screen in desktop view);
+  // carry on a few seconds after they leave it
   let resume = null;
+  const busy = () => {
+    const a = document.activeElement;
+    const focused = $("work").contains(a) && !$("view-switch").contains(a);
+    return focused || (desktop ? $("mac-screen") : $("work")).matches(":hover");
+  };
   const pauseAuto = () => { clearTimeout(resume); stopAuto(); };
   const resumeAuto = () => {
     clearTimeout(resume);
-    resume = setTimeout(() => { if (!$("work").contains(document.activeElement)) startAuto(); }, 3000);
+    resume = setTimeout(() => { if (!busy()) startAuto(); }, 3000);
   };
-  ["pointerenter", "focusin"].forEach((ev) => $("work").addEventListener(ev, pauseAuto));
-  $("work").addEventListener("pointerleave", resumeAuto);
+  $("work").addEventListener("pointerenter", () => { if (!desktop) pauseAuto(); });
+  $("work").addEventListener("pointerleave", () => { if (!desktop) resumeAuto(); });
+  $("mac-screen").addEventListener("pointerenter", pauseAuto);
+  $("mac-screen").addEventListener("pointerleave", resumeAuto);
+  $("work").addEventListener("focusin", (e) => { if (!$("view-switch").contains(e.target)) pauseAuto(); });
   $("work").addEventListener("focusout", (e) => { if (!$("work").contains(e.relatedTarget)) resumeAuto(); });
 
   /* ================= Intro: the ring spins into place ================= */
