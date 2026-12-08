@@ -1,7 +1,7 @@
 pg000	<title>Natan Souza · Webentwickler</title>
 pg001	content="Natan Souza gestaltet und entwickelt Websites und Websysteme, jede mit eigener Identität. Dreh das Rad und probier jedes Projekt live aus."
 pg002	<meta property="og:title" content="Natan Souza · Webentwickler">
-pg003	content="Zehn Projekte, zehn Identitäten. Dreh das Rad und probier jede Website live aus."
+pg003	content="Zwölf Projekte, zwölf Identitäten. Dreh das Rad und probier jede Website live aus."
 pg004	Zur Projektliste springen
 pg005	<a href="#work">Projekte</a>
 pg006	<a href="#about">Über mich</a>
@@ -37,6 +37,10 @@ pg035	Brasilianischer Grill
 pg036	Holzkohle, Glut und langsames Feuer. Schwebende Funken, eine Karte mit Tabs und Tischreservierungen mit Formularprüfung.
 pg037	Zahnarztpraxis
 pg038	Termin in drei Schritten: eine Behandlung, ein Datum, ein freier Slot. Ein Hinweis „nächster freier Termin“, der sich selbst aktualisiert, und FAQ für die Fragen, wegen denen Leute anrufen.
+pg100	Brasilianische Bäckerei · Framingham, MA
+pg101	143 Artikel, jeder mit portugiesischem und englischem Namen und der Aussprache. Eine Suche, die Akzente ignoriert, eine Tortengalerie mit Filtern und Englisch oder Portugiesisch mit einem Tipp.
+pg102	Malatang-Restaurant · Holborn, London
+pg103	Gelb und Schwarz, wie das Schild über der Tür. Brühe, Zutaten und Schärfe wählen, zusehen, wie sich die Schüssel füllt, und die Bestellung per SMS an den Laden schicken.
 pg039	<p class="eyebrow">Der Entwickler</p>
 pg040	Hallo, ich bin Natan.<br><span>Ich baue das Ganze.</span>
 pg041	Frontend, Backend, Datenbank und Deployment. Du sprichst mit einer einzigen Person, von der ersten Nachricht bis zum Tag, an dem die Seite live geht.
@@ -56,14 +60,14 @@ pg054	<h3>Launch</h3><p>Live, auf echten Handys getestet, mit einer Korrekturrun
 pg055	<p class="eyebrow">Die Regel</p>
 pg056	class="mf-title">Keine <span class="strike">Templates
 pg057	</span>. Jedes Geschäft bekommt seine eigene <span class="voice-wrap"><span class="voice" id="voice">Stimme.</span>
-pg058	Zehn Geschäfte, zehn Paletten, zehn Schriften. Wische, um sie wie einen Farbfächer durchzublättern, oder tippe auf eine Farbe, um sie nach vorn zu holen.
+pg058	Zwölf Geschäfte, zwölf Paletten, zwölf Schriften. Wische, um sie wie einen Farbfächer durchzublättern, oder tippe auf eine Farbe, um sie nach vorn zu holen.
 pg059	aria-label="In Zahlen"
 pg060	<span>Projekte gebaut</span>
 pg061	<span>Identitäten, keine gleich</span>
 pg062	<span>Barrierefreiheit im Schnitt, von 100</span>
 pg063	<span>bis zur Antwort</span>
 pg064	id="fan-go">Zu <b
-pg065	aria-label="Die zehn Identitäten"
+pg065	aria-label="Die zwölf Identitäten"
 pg066	<p class="eyebrow">Kontakt</p>
 pg067	Dein Geschäft online sehen?
 pg068	Erzähl mir, was du machst und wer deine Kunden sind. Ich antworte innerhalb von 24 Stunden, aus Campo Grande, Brasilien.
@@ -90,6 +94,7 @@ pa0	text=Hallo Natan, ich habe dein Portfolio gesehen
 pa1	In neuem Tab öffnen
 pa2	Website öffnen <span
 pa3	aria-label="Zertifikat ansehen: 
+pa4	<span class="tag">Konzept</span>
 common.000	Zum Inhalt springen
 common.001	Menü öffnen
 common.002	Menü schließen

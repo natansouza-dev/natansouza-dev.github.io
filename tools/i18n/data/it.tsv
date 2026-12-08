@@ -1,7 +1,7 @@
 pg000	<title>Natan Souza · Sviluppatore web</title>
 pg001	content="Natan Souza progetta e sviluppa siti e sistemi web, ognuno con la propria identità. Gira la ruota e prova ogni progetto dal vivo."
 pg002	<meta property="og:title" content="Natan Souza · Sviluppatore web">
-pg003	content="Dieci progetti, dieci identità. Gira la ruota e prova ogni sito dal vivo."
+pg003	content="Dodici progetti, dodici identità. Gira la ruota e prova ogni sito dal vivo."
 pg004	Vai all'elenco dei progetti
 pg005	<a href="#work">Progetti</a>
 pg006	<a href="#about">Chi sono</a>
@@ -37,6 +37,10 @@ pg035	Griglieria brasiliana
 pg036	Carbone, brace e fuoco lento. Scintille che fluttuano, un menu a schede e prenotazioni con validazione del modulo.
 pg037	Studio dentistico
 pg038	Prenotazione in tre tocchi: un servizio, una data, un orario libero. Un badge "primo disponibile" che si aggiorna da solo, e le FAQ per le domande per cui la gente telefona.
+pg100	Panetteria brasiliana · Framingham, MA
+pg101	143 prodotti, ognuno con il nome portoghese, quello inglese e come si pronuncia. Una ricerca che ignora gli accenti, una galleria di torte con filtri, e inglese o portoghese con un tocco.
+pg102	Ristorante di malatang · Holborn, Londra
+pg103	Giallo e nero, come l'insegna sopra la porta. Scegli il brodo, gli ingredienti e il piccante, guarda la ciotola riempirsi e manda l'ordine al locale via SMS.
 pg039	<p class="eyebrow">Lo sviluppatore</p>
 pg040	Ciao, sono Natan.<br><span>Costruisco tutto io.</span>
 pg041	Front-end, back-end, database e deploy. Parli con una sola persona, dal primo messaggio al giorno in cui il sito va online.
@@ -56,14 +60,14 @@ pg054	<h3>Lancio</h3><p>Online, testato su telefoni veri, con un giro di modific
 pg055	<p class="eyebrow">La regola</p>
 pg056	class="mf-title">Niente <span class="strike">template
 pg057	</span>. Ogni attività ha la sua <span class="voice-wrap"><span class="voice" id="voice">voce.</span>
-pg058	Dieci attività, dieci palette, dieci caratteri. Scorri per sfogliarle come una mazzetta di colori, o tocca un colore per portarlo davanti.
+pg058	Dodici attività, dodici palette, dodici caratteri. Scorri per sfogliarle come una mazzetta di colori, o tocca un colore per portarlo davanti.
 pg059	aria-label="In numeri"
 pg060	<span>progetti realizzati</span>
 pg061	<span>identità, nessuna uguale</span>
 pg062	<span>di accessibilità media, su 100</span>
 pg063	<span>per rispondere</span>
 pg064	id="fan-go">Vedi <b
-pg065	aria-label="Le dieci identità"
+pg065	aria-label="Le dodici identità"
 pg066	<p class="eyebrow">Contatti</p>
 pg067	Vorresti la tua attività online?
 pg068	Raccontami cosa fai e chi sono i tuoi clienti. Rispondo entro 24 ore, da Campo Grande, in Brasile.
@@ -90,6 +94,7 @@ pa0	text=Ciao Natan, ho visto il tuo portfolio
 pa1	Apri in una nuova scheda
 pa2	Apri il sito <span
 pa3	aria-label="Vedi certificato: 
+pa4	<span class="tag">Concept</span>
 common.000	Vai al contenuto
 common.001	Apri il menu
 common.002	Chiudi il menu

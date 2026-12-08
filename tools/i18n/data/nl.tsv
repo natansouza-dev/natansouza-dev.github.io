@@ -1,7 +1,7 @@
 pg000	<title>Natan Souza · Webontwikkelaar</title>
 pg001	content="Natan Souza ontwerpt en bouwt websites en websystemen, elk met een eigen identiteit. Draai aan het wiel en probeer elk project live."
 pg002	<meta property="og:title" content="Natan Souza · Webontwikkelaar">
-pg003	content="Tien projecten, tien identiteiten. Draai aan het wiel en probeer elke website live."
+pg003	content="Twaalf projecten, twaalf identiteiten. Draai aan het wiel en probeer elke website live."
 pg004	Naar de projectenlijst
 pg005	<a href="#work">Projecten</a>
 pg006	<a href="#about">Over mij</a>
@@ -37,6 +37,10 @@ pg035	Braziliaanse grill
 pg036	Houtskool, gloeiende kolen en langzaam vuur. Zwevende vonken, een menu met tabbladen en tafelreserveringen met formuliercontrole.
 pg037	Tandartspraktijk
 pg038	Afspraak in drie tikken: een behandeling, een datum, een vrij tijdslot. Een label "eerstvolgende plek" dat zichzelf bijwerkt, en een FAQ voor de vragen waarvoor mensen bellen.
+pg100	Braziliaanse bakkerij · Framingham, MA
+pg101	143 producten, elk met de Portugese naam, een Engelse naam en hoe je het uitspreekt. Zoeken dat accenten negeert, een taartengalerij met filters, en Engels of Portugees met één tik.
+pg102	Malatang-restaurant · Holborn, Londen
+pg103	Geel en zwart, zoals het bord boven de deur. Kies de bouillon, de ingrediënten en hoe pittig, zie de kom vollopen en sms de bestelling naar de zaak.
 pg039	<p class="eyebrow">De ontwikkelaar</p>
 pg040	Hoi, ik ben Natan.<br><span>Ik bouw het hele ding.</span>
 pg041	Front-end, back-end, database en deploy. Je praat met één persoon, van het eerste bericht tot de dag dat het live gaat.
@@ -56,14 +60,14 @@ pg054	<h3>Lancering</h3><p>Live, getest op echte telefoons, met een correctieron
 pg055	<p class="eyebrow">De regel</p>
 pg056	class="mf-title">Geen <span class="strike">templates
 pg057	</span>. Elke zaak krijgt een eigen <span class="voice-wrap"><span class="voice" id="voice">stem.</span>
-pg058	Tien zaken, tien paletten, tien lettertypes. Veeg om ze door te bladeren als een kleurenwaaier, of tik op een kleur om hem naar voren te halen.
+pg058	Twaalf zaken, twaalf paletten, twaalf lettertypes. Veeg om ze door te bladeren als een kleurenwaaier, of tik op een kleur om hem naar voren te halen.
 pg059	aria-label="In cijfers"
 pg060	<span>projecten gebouwd</span>
 pg061	<span>identiteiten, geen enkele gelijk</span>
 pg062	<span>gemiddelde toegankelijkheid, van 100</span>
 pg063	<span>om te antwoorden</span>
 pg064	id="fan-go">Bekijk <b
-pg065	aria-label="De tien identiteiten"
+pg065	aria-label="De twaalf identiteiten"
 pg066	<p class="eyebrow">Contact</p>
 pg067	Je zaak graag online?
 pg068	Vertel me wat je doet en wie je klanten zijn. Ik antwoord binnen 24 uur, vanuit Campo Grande, Brazilië.
@@ -90,6 +94,7 @@ pa0	text=Hoi Natan, ik zag je portfolio
 pa1	Openen in nieuw tabblad
 pa2	Website openen <span
 pa3	aria-label="Certificaat bekijken: 
+pa4	<span class="tag">Concept</span>
 common.000	Naar de inhoud
 common.001	Menu openen
 common.002	Menu sluiten
