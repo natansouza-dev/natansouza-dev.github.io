@@ -1,7 +1,7 @@
 pg000	<title>Natan Souza · Web developer</title>
 pg001	content="Natan Souza designs and builds websites and web systems, each with its own identity. Spin through the work and try every project live."
 pg002	<meta property="og:title" content="Natan Souza · Web developer">
-pg003	content="Ten projects, ten identities. Spin the wheel and try every website live."
+pg003	content="Twelve projects, twelve identities. Spin the wheel and try every website live."
 pg004	Skip to the project list
 pg005	<a href="#work">Work</a>
 pg006	<a href="#about">About</a>
@@ -37,6 +37,10 @@ pg035	Brazilian grill
 pg036	Charcoal, embers and slow fire. Floating sparks, a tabbed menu and table reservations with form validation.
 pg037	Dental clinic
 pg038	Booking in three taps: a service, a date, an open slot. A "next available" badge that updates itself, and an FAQ for the questions people call about.
+pg100	Brazilian bakery · Framingham, MA
+pg101	143 items, each with its Portuguese name, an English one and how to say it. Search that ignores accents, a cake gallery with filters, and English or Portuguese in one tap.
+pg102	Malatang restaurant · Holborn, London
+pg103	Yellow and black, like the sign over the door. Pick a broth, the ingredients and the heat, watch the bowl fill up, then text the order to the shop.
 pg039	<p class="eyebrow">The developer</p>
 pg040	Hi, I'm Natan.<br><span>I build the whole thing.</span>
 pg041	Front end, back end, database and deploy. You talk to one person, from the first message to the day it goes live.
@@ -56,14 +60,14 @@ pg054	<h3>Launch</h3><p>Live, tested on real phones, with a round of revisions i
 pg055	<p class="eyebrow">The rule</p>
 pg056	class="mf-title">No <span class="strike">templates
 pg057	</span>. Every business gets its own <span class="voice-wrap"><span class="voice" id="voice">voice.</span>
-pg058	Ten businesses, ten palettes, ten typefaces. Swipe to flip through them like a paint deck, or tap a colour to bring it to the front.
+pg058	Twelve businesses, twelve palettes, twelve typefaces. Swipe to flip through them like a paint deck, or tap a colour to bring it to the front.
 pg059	aria-label="In numbers"
 pg060	<span>projects built</span>
 pg061	<span>identities, none alike</span>
 pg062	<span>average accessibility, out of 100</span>
 pg063	<span>to reply</span>
 pg064	id="fan-go">See <b
-pg065	aria-label="The ten identities"
+pg065	aria-label="The twelve identities"
 pg066	<p class="eyebrow">Contact</p>
 pg067	Wish your business was online?
 pg068	Tell me what you do and who your customers are. I reply within 24 hours, from Campo Grande, Brazil.
@@ -90,6 +94,7 @@ pa0	text=Hi%20Natan%2C%20I%20saw%20your%20portfolio
 pa1	Open in a new tab
 pa2	Open site <span
 pa3	aria-label="View certificate: 
+pa4	<span class="tag">Concept</span>
 common.000	Skip to content
 common.001	Open menu
 common.002	Close menu

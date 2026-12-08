@@ -27,6 +27,8 @@
 [data-theme="lila"]     { --bg:#173a2f; --bg2:#3d2a55; --fg:#fbf8f2; --soft:#cdd9d3; --line:rgba(251,248,242,.2); --accent:#d6b3f2; --on-accent:#173a2f; --name-font:"Marcellus",Georgia,serif; --name-style:normal; --name-weight:400; --name-case:none; --name-track:0; }
 [data-theme="cafejoy"]  { --bg:#ffc93c; --bg2:#ff9f6b; --fg:#2b1a12; --soft:#4a3226; --line:rgba(43,26,18,.22); --accent:#2b1a12; --on-accent:#ffc93c; --name-font:"Bricolage Grotesque",var(--display); --name-style:normal; --name-weight:800; --name-case:none; --name-track:-.03em; }
 [data-theme="fogo"]     { --bg:#14110f; --bg2:#4a1a0c; --fg:#f4ead9; --soft:#c9bba5; --line:rgba(244,234,217,.16); --accent:#f08a4b; --on-accent:#14110f; --name-font:"Fraunces",Georgia,serif; --name-style:normal; --name-weight:600; --name-case:none; --name-track:-.02em; }
+[data-theme="padaria"]  { --bg:#145c2b; --bg2:#197a33; --fg:#f7f4e8; --soft:#d9e4d2; --line:rgba(247,244,232,.2); --accent:#f7a919; --on-accent:#3c2c14; --name-font:"Fraunces",Georgia,serif; --name-style:normal; --name-weight:600; --name-case:none; --name-track:-.02em; }
+[data-theme="mrwong"]   { --bg:#0d0b08; --bg2:#5a1610; --fg:#fbf4e6; --soft:#cfc4b0; --line:rgba(255,196,20,.28); --accent:#ffc414; --on-accent:#0d0b08; --name-font:"Archivo",var(--display); --name-style:normal; --name-weight:900; --name-case:uppercase; --name-track:-.01em; }
 [data-theme="lumen"]    { --bg:#e3f6ee; --bg2:#b8ead3; --fg:#0f3d3e; --soft:#35595a; --line:rgba(15,61,62,.18); --accent:#0f3d3e; --on-accent:#e3f6ee; --name-font:"Plus Jakarta Sans",var(--display); --name-style:normal; --name-weight:800; --name-case:none; --name-track:-.03em; }
 
 /* brand colours for the name behind the phones */
@@ -40,6 +42,8 @@
 [data-theme="cafejoy"]  { --mq1:#2b1a12; }
 [data-theme="fogo"]     { --mq1:#f08a4b; }
 [data-theme="lumen"]    { --mq1:#0f3d3e; --mq2:#2a8c99; }
+[data-theme="padaria"]  { --mq1:#f7a919; }
+[data-theme="mrwong"]   { --mq1:#ffc414; --mq2:#d8261b; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -488,7 +492,7 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
   .fan-wrap { order: 1; margin-bottom: 3.6rem; }
 }
 
-.fan-wrap { --ch: 300px; --cw: 96px; --step: 6.6deg; position: relative; height: calc(var(--ch) + 2.5rem); margin-top: 2.5rem; }
+.fan-wrap { --ch: 300px; --cw: 96px; --step: 5.4deg; position: relative; height: calc(var(--ch) + 2.5rem); margin-top: 2.5rem; }
 .fan { list-style: none; margin: 0; padding: 0; position: absolute; left: 50%; bottom: 1.2rem; width: 0; height: 0; }
 .chip {
   position: absolute; left: calc(var(--cw) / -2); bottom: 0; width: var(--cw); height: var(--ch);
@@ -496,9 +500,9 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
   border: 1px solid rgba(0,0,0,.1); border-radius: 14px; cursor: pointer; font: inherit;
   background: var(--bg); color: var(--fg); box-shadow: 0 12px 30px -14px rgba(0,0,0,.45);
   transform-origin: 50% calc(100% - 18px);
-  /* --p is the chip's place in the deck: 0 at the back, 9 at the front */
+  /* --p is the chip's place in the deck: 0 at the back, 11 at the front */
   z-index: var(--p);
-  transform: rotate(calc((var(--p) - 4.5) * var(--step) * var(--open, 0))) translateY(var(--lift, 0));
+  transform: rotate(calc((var(--p) - 5.5) * var(--step) * var(--open, 0))) translateY(var(--lift, 0));
   transition: transform .9s var(--ease) calc(var(--i) * 60ms), box-shadow .3s;
 }
 .manifesto.is-in .chip { --open: 1; }
@@ -569,7 +573,7 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
 @media (min-width: 700px) {
   .pr-row { grid-template-columns: repeat(2, 1fr); gap: 3.5rem 2rem; }
   .proof { grid-template-columns: repeat(4, 1fr); }
-  .fan-wrap { --ch: 420px; --cw: 132px; --step: 8.4deg; }
+  .fan-wrap { --ch: 420px; --cw: 132px; --step: 6.9deg; }
   .c-aa { font-size: 3.6rem; }
   .c-name { font-size: .7rem; }
   .postcard { grid-template-columns: 1fr 1fr; gap: 0; padding: 3rem; }
@@ -587,7 +591,7 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
   .manifesto { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: end; gap: 2rem; padding-bottom: 0; }
   .mf-copy { padding-bottom: 5rem; }
   .mf-title { font-size: clamp(2.8rem, 4.6vw, 4.6rem); max-width: 14ch; }
-  .fan-wrap { --ch: 520px; --cw: 150px; --step: 9deg; height: 640px; margin: 0; }
+  .fan-wrap { --ch: 520px; --cw: 150px; --step: 7.4deg; height: 640px; margin: 0; }
   .fan-go { left: auto; right: 0; top: 3rem; bottom: auto; translate: none; }
   .c-aa { font-size: 4.2rem; }
 }
@@ -744,6 +748,8 @@ html:not(.js) .scene, html:not(.js) .controls, html:not(.js) .view-switch { disp
 [data-mode="dark"] [data-theme="lila"]:not(.chip)     { --bg:#0f271f; --bg2:#2e1f42; }
 [data-mode="dark"] [data-theme="cafejoy"]:not(.chip)  { --bg:#21140d; --bg2:#5a3410; --fg:#fff1cf; --soft:#e8d0a4; --line:rgba(255,241,207,.18); --accent:#ffc93c; --on-accent:#21140d; --mq1:#ffc93c; }
 [data-mode="dark"] [data-theme="fogo"]:not(.chip)     { --bg:#0d0b0a; --bg2:#3a1409; }
+[data-mode="dark"] [data-theme="padaria"]:not(.chip)  { --bg:#0c3a1b; --bg2:#145c2b; }
+[data-mode="dark"] [data-theme="mrwong"]:not(.chip)   { --bg:#080705; --bg2:#3e0f0b; }
 [data-mode="dark"] [data-theme="lumen"]:not(.chip)    { --bg:#0b2324; --bg2:#14484a; --fg:#e3f6ee; --soft:#abd0c7; --line:rgba(227,246,238,.16); --accent:#7fd8c0; --on-accent:#0b2324; --mq1:#e3f6ee; --mq2:#5cc3cf; }
 
 /* manifesto: paper turns to night paper */

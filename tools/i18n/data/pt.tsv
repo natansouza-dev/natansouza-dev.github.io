@@ -1,7 +1,7 @@
 pg000	<title>Natan Souza · Desenvolvedor web</title>
 pg001	content="Natan Souza cria sites e sistemas web, cada um com identidade própria. Gire a roda e teste cada projeto ao vivo."
 pg002	<meta property="og:title" content="Natan Souza · Desenvolvedor web">
-pg003	content="Dez projetos, dez identidades. Gire a roda e teste cada site ao vivo."
+pg003	content="Doze projetos, doze identidades. Gire a roda e teste cada site ao vivo."
 pg004	Pular para a lista de projetos
 pg005	<a href="#work">Projetos</a>
 pg006	<a href="#about">Sobre</a>
@@ -37,6 +37,10 @@ pg035	Churrascaria brasileira
 pg036	Carvão, brasa e fogo baixo. Faíscas flutuando, cardápio em abas e reserva de mesa com validação de formulário.
 pg037	Clínica odontológica
 pg038	Agendamento em três toques: um serviço, uma data, um horário livre. Um selo de "próximo horário" que se atualiza sozinho e perguntas frequentes para o que as pessoas mais ligam para saber.
+pg100	Padaria brasileira · Framingham, MA
+pg101	143 itens, cada um com o nome em português, o nome em inglês e como se pronuncia. Busca que ignora acentos, galeria de bolos com filtros, e inglês ou português com um toque.
+pg102	Restaurante de malatang · Holborn, Londres
+pg103	Amarelo e preto, como a placa da porta. Escolha o caldo, os ingredientes e a pimenta, veja a tigela encher e mande o pedido por SMS para a loja.
 pg039	<p class="eyebrow">O desenvolvedor</p>
 pg040	Oi, eu sou o Natan.<br><span>Eu construo tudo.</span>
 pg041	Front-end, back-end, banco de dados e deploy. Você fala com uma só pessoa, da primeira mensagem até o dia em que o site vai ao ar.
@@ -56,14 +60,14 @@ pg054	<h3>Lançamento</h3><p>No ar, testado em celulares de verdade, com uma rod
 pg055	<p class="eyebrow">A regra</p>
 pg056	class="mf-title">Nada de <span class="strike">templates
 pg057	</span>. Cada negócio tem a sua própria <span class="voice-wrap"><span class="voice" id="voice">voz.</span>
-pg058	Dez negócios, dez paletas, dez fontes. Deslize para folhear como um mostruário de tintas, ou toque numa cor para trazê-la para a frente.
+pg058	Doze negócios, doze paletas, doze fontes. Deslize para folhear como um mostruário de tintas, ou toque numa cor para trazê-la para a frente.
 pg059	aria-label="Em números"
 pg060	<span>projetos entregues</span>
 pg061	<span>identidades, nenhuma igual</span>
 pg062	<span>de acessibilidade em média, de 100</span>
 pg063	<span>para responder</span>
 pg064	id="fan-go">Ver <b
-pg065	aria-label="As dez identidades"
+pg065	aria-label="As doze identidades"
 pg066	<p class="eyebrow">Contato</p>
 pg067	Vamos colocar seu negócio na internet?
 pg068	Me conte o que você faz e quem são seus clientes. Respondo em até 24 horas, direto de Campo Grande, MS.
@@ -90,6 +94,7 @@ pa0	text=Ol%C3%A1%20Natan%2C%20vi%20seu%20portf%C3%B3lio
 pa1	Abrir em nova aba
 pa2	Abrir site <span
 pa3	aria-label="Ver certificado: 
+pa4	<span class="tag">Conceito</span>
 common.000	Pular para o conteúdo
 common.001	Abrir menu
 common.002	Fechar menu
